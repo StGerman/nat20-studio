@@ -8,5 +8,5 @@ people are here, the party and the goblin stay with the page).
 
 CC BY-NC 4.0, credit "nat20-table contributors", like the rest of the world.
 
-A new person is drawn the same way and cut the same way; the pack check (`nat20-dev pack check`) fails on a record
+A new person is drawn the same way and cut the same way; the pack load (`nat20-dev pack load`) fails on a record
 whose `portrait` names no file here.

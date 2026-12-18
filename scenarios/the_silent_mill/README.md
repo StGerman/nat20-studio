@@ -25,10 +25,10 @@ Everything in this folder is for the DM. Players see only what the DM narrates a
 ## Check it
 
 ```bash
-cargo run --release --locked -p nat20-devkit -- pack check scenarios/the_silent_mill
+NAT20_STUDIO=<this checkout> cargo run --release --locked -p nat20-devkit -- pack load <this checkout>/scenarios/the_silent_mill   # from a nat20-table checkout
 ```
 
-The check validates the skeleton against its schema and `format_version`, every file and id it names against the pack, and then loads every scene in the engine in order with the party carried in. CI runs it on every pack in `scenarios/`.
+The load reads the pack with the table's own reader, finds every file its records name, and then loads every scene in the engine in order with the party carried in. CI runs it on every pack in `scenarios/`.
 
 ## Licence
 

@@ -26,8 +26,11 @@ in a nat20-table checkout. A change of format lands in nat20-table first, readin
 
 ## Licences
 
-- **Content** (text, records, pictures, the bible, the map's drawings): [CC BY-NC 4.0](LICENSE), credit "nat20-table contributors".
-- **The map generator's code** in `tools/mapgen/`: [MIT](tools/mapgen/LICENSE). Its fonts stay under the SIL Open Font License 1.1, each with its `OFL.txt` beside it.
+Licences go by what a file is, wherever it lies:
+
+- **Content** (text, records, pictures, the bible, the map's drawings and inputs, `tools/mapgen/input/` included): [CC BY-NC 4.0](LICENSE), credit "nat20-table contributors".
+- **The map generator's code** (its scripts in `tools/mapgen/`, and the root `package.json` that runs them): [MIT](tools/mapgen/LICENSE).
+- **Fonts** in `tools/mapgen/fonts/`: the SIL Open Font License 1.1, each with its `OFL.txt` beside it.
 - Rules material from the SRD keeps its own terms: see [NOTICE.md](NOTICE.md).
 - Copies of this content published earlier in nat20-table keep the terms they were published under there (CC-BY-4.0 for most of it).
 

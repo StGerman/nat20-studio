@@ -2,7 +2,7 @@
   "name": "nat20-studio-mapgen",
   "private": true,
   "type": "module",
-  "description": "The party map's generator in tools/mapgen/ (MIT): Node and Playwright.",
+  "description": "Runs the party map's generator in tools/mapgen/ (Node and Playwright). Code MIT, content CC BY-NC 4.0, fonts OFL 1.1: see README.md.",
   "engines": {
     "node": ">=22.6"
   },
@@ -14,5 +14,5 @@
   "devDependencies": {
     "playwright": "1.65.2"
   },
-  "license": "MIT"
+  "license": "SEE LICENSE IN README.md"
 }

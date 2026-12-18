@@ -24,7 +24,7 @@ Everything in this folder is for the DM. Players see only what the DM narrates, 
 ## Play and check it
 
 ```bash
-cargo run --release --locked -p nat20-devkit -- pack check scenarios/the_way_back
+NAT20_STUDIO=<this checkout> cargo run --release --locked -p nat20-devkit -- pack load <this checkout>/scenarios/the_way_back   # from a nat20-table checkout
 cargo run --release --locked -p nat20-devkit -- play fair_in_wend --roster <name>
 cargo run --release --locked -p nat20-devkit -- play the_way_back --roster <name>
 ```
