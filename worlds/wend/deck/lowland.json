@@ -1,5 +1,5 @@
 {
-    "_comment": "Road cards for the Wend valley floor (MAP-6, API-43): the river road from the Millbeck bridge to Saltmouth and the mill lane. Our own text, CC-BY-4.0, credit 'nat20-table contributors'. Variant rule (D2): the road event deck is ours, not the SRD's. Checks use the SRD DC ladder; fights use SRD 5.2.1 stat blocks. Text the players read never names a DC, a number of hit points or a stat block. Faces of the Road (MAP-10): the peddler moved up to the slopes, so his news comes before the bridge.",
+    "_comment": "Road cards for the Wend valley floor (MAP-6, API-43): the river road from the Millbeck bridge to Saltmouth and the mill lane. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Variant rule (D2): the road event deck is ours, not the SRD's. Checks use the SRD DC ladder; fights use SRD 5.2.1 stat blocks. Text the players read never names a DC, a number of hit points or a stat block. Faces of the Road (MAP-10): the peddler moved up to the slopes, so his news comes before the bridge.",
     "cards": [
         {
             "id": "rutted_road",

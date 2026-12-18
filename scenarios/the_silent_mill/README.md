@@ -25,11 +25,13 @@ Everything in this folder is for the DM. Players see only what the DM narrates a
 ## Check it
 
 ```bash
-cargo run --release --locked -p nat20-devkit -- pack check scenarios/the_silent_mill
+# from a nat20-table checkout; the table then plays this checkout's content
+export NAT20_STUDIO=<this checkout>
+cargo run --release --locked -p nat20-devkit -- pack load "$NAT20_STUDIO/scenarios/the_silent_mill"
 ```
 
-The check validates the skeleton against its schema and `format_version`, every file and id it names against the pack, and then loads every scene in the engine in order with the party carried in. CI runs it on every pack in `scenarios/`.
+The load reads the pack with the table's own reader, finds every file its records name, and then loads every scene in the engine in order with the party carried in. CI runs it on every pack in `scenarios/`.
 
 ## Licence
 
-Text, scene files and cards: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), credit "nat20-table contributors". Monster names and rules are from the SRD 5.2.1 (CC-BY-4.0, Wizards of the Coast LLC); see `NOTICE.md` in the repo root.
+Text, scene files and cards: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), credit "nat20-table contributors". Monster names and rules are from the SRD 5.2.1 (CC-BY-4.0, Wizards of the Coast LLC); see `NOTICE.md` in the repo root.

@@ -1,0 +1,89 @@
+# Every pack loads the way the table loads it, with no model (nat20-table design
+# docs/design/studio-content-root-design.md §2): nat20-dev is built from nat20-table's main and
+# runs `pack load` on this checkout.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      table_ref:
+        description: "The nat20-table ref to build nat20-dev from"
+        required: false
+        default: main
+
+permissions:
+  contents: read
+
+# A new push to a pull request cancels its older run; a push to main or a manual run never
+# cancels another, so every main commit keeps its check against table main.
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  pack-load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: studio
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: StGerman/nat20-table
+          ref: ${{ inputs.table_ref || 'main' }}
+          path: table
+          persist-credentials: false
+      - name: Rust release pinned in the table's rust-toolchain.toml
+        working-directory: table
+        run: rustup toolchain install
+      - name: at least one pack
+        run: test -n "$(find studio/scenarios -mindepth 1 -maxdepth 1 -type d)"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: table
+      - name: pack load
+        working-directory: table
+        env:
+          NAT20_STUDIO: ${{ github.workspace }}/studio
+          CARGO_PROFILE_RELEASE_DEBUG: "0"
+        run: cargo run --release --locked -p nat20-devkit -- pack load
+
+  # The baked map's words are the words it was baked with (MAP-40): layout.json keeps the hash of
+  # the margin notes' and names' lines, and a changed line needs `npm run map:pieces` again.
+  map-words:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - name: every world's baked layout has its words' hash
+        run: |
+          set -eu
+          found=0
+          for layout in worlds/*/sheets/layout.json; do
+            [ -e "$layout" ] || continue
+            found=1
+            world=$(dirname "$(dirname "$layout")")
+            node --experimental-strip-types --no-warnings --input-type=module -e '
+              import { readFileSync } from "node:fs";
+              const { wordsHash } = await import(process.cwd() + "/tools/mapgen/words.ts");
+              const [world, layout] = process.argv.slice(1);
+              const baked = JSON.parse(readFileSync(layout, "utf8")).words;
+              const now = wordsHash(world);
+              if (baked !== now) {
+                console.error(`${layout}: baked with other words (${baked}, now ${now}): run npm run map:pieces and commit its output`);
+                process.exit(1);
+              }
+              console.log(`${layout}: words match`);
+            ' "$world" "$layout"
+          done
+          test "$found" = 1

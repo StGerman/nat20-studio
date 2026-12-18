@@ -1,5 +1,5 @@
 {
-  "_comment": "The customs of the Wend world (ENG-39, storytelling bible \"Ethics\"). A card choice names the ones it keeps or breaks; only those who saw or heard react. CC-BY-4.0.",
+  "_comment": "The customs of the Wend world (ENG-39, storytelling bible \"Ethics\"). A card choice names the ones it keeps or breaks; only those who saw or heard react. CC BY-NC 4.0.",
   "customs": [
     {"id": "bread_shared", "people": "valley_folk", "text": "Bread is shared."},
     {"id": "debt_paid", "people": "valley_folk", "text": "A debt is paid."},

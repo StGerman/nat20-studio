@@ -1,8 +1,8 @@
 {
-  "name": "nat20-table-mapgen",
+  "name": "nat20-studio-mapgen",
   "private": true,
   "type": "module",
-  "description": "DEPRECATED(CON-60): only the map generator in tools/mapgen/ uses Node; it moves to nat20-studio with this file (decision 0127). The table is Rust.",
+  "description": "Runs the party map's generator in tools/mapgen/ (Node and Playwright). Code MIT, content CC BY-NC 4.0, fonts OFL 1.1: see README.md.",
   "engines": {
     "node": ">=22.6"
   },
@@ -13,5 +13,6 @@
   },
   "devDependencies": {
     "playwright": "1.65.2"
-  }
+  },
+  "license": "SEE LICENSE IN README.md"
 }

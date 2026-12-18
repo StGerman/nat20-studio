@@ -15,7 +15,7 @@ Shared setting text goes in `lore/` at the repo root; a pack names the lore it u
 
 A pack lists no party: the world's `world.json` names its default table, who sits in seat order and whose seat is the human's, and each character is `characters/<id>/` at the repository root: `build.json` (what the engine builds) and `character.md`, a header everyone may see (`name`, `name_ru`, `names`, `pronouns`, `look`, `look_ru`) above the character's card (MAP-47, characters design §6).
 
-A personality card is the only character text in an AI player's prompt besides its sheet. It is a `# Name` heading, a sentence on who the character is, and these `##` sections (`CARD_SECTIONS` in `crates/nat20-table/src/pack/adventure.rs`; the pack check refuses a card that lacks one):
+A personality card is the only character text in an AI player's prompt besides its sheet. It is a `# Name` heading, a sentence on who the character is, and these `##` sections (`CARD_SECTIONS` in nat20-table's `crates/nat20-table/src/pack/adventure.rs`):
 
 - `## Goal`: what the character wants from the adventure.
 - `## Temperament`: how it meets people and trouble.
@@ -28,10 +28,10 @@ A card may add `## Voice in Russian`: how the character sounds in Russian, in ou
 
 Any character may be played by an AI, so the human's character gets a card too. `characters/torva/character.md` is a worked example.
 
-To make a pack, copy an existing one and change it. To check one, here or anywhere else:
+To make a pack, copy an existing one and change it. To load one as the table does, from a nat20-table checkout (CI does the same on every pull request):
 
 ```bash
-cargo run --release --locked -p nat20-devkit -- pack check <pack folder>   # no folder: every pack in scenarios/
+NAT20_STUDIO=<this checkout> cargo run --release --locked -p nat20-devkit -- pack load [<pack folder>]   # no folder: every pack in scenarios/
 ```
 
 The skeleton's type is `crates/nat20-table/src/pack/adventure.rs`; `scenarios/adventure.schema.json` is the editors' copy, frozen since the TS table left, so a new field is in the type before it is in the schema. A change that old packs can't read bumps `format_version`, and the game keeps reading the old version until those packs are migrated.
@@ -63,9 +63,9 @@ on_end:
 - The header holds only what the engine or another scene reads later. `place` and `title` are required. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, and `enter`, the place anchor the party comes in by (the place's first door or edge without it).
 - Everything else is sentences: who stands where ("Who is here", with the creature-list entry and the anchor in backticks), how a fight starts and can end, where the scene leads (the next scene's id in backticks). The Narrator places the creatures and names each fight's terms; the engine writes every deed. A person of `here` stands under their own id as the creature's handle, as a scene creature that is a person does, so the seat's person card finds them.
 - The pack needs `stat_blocks` (format 2), since every creature of the scene comes from that list.
-- `nat20-dev pack places` writes `scenes/<id>.json`, the bare scene of the place (its anchors and the way in); never edit it. The pack check fails on a stale one, on a header that does not read, on an id in backticks that is no creature-list entry, anchor of the place, person, scene, check, flag or deed, and on a header deed that nothing reads.
+- `nat20-dev pack places` writes `scenes/<id>.json`, the bare scene of the place (its anchors and the way in); never edit it. `pack load` fails on a stale one and on a header that does not read.
 - *The Silent Mill* carries `scenes/s3_mill_yard.md` beside its hand-written yard: the text of the proof (MAP-46). The Mill does not list it and plays its JSON yard; the TS table's proof that played a copy of the Mill with that yard left with the TS table (CON-56).
 
-Format 2 adds `stat_blocks`: the creatures the DM may bring in beyond the scene files (API-33, AGT-24), each with an entry id, a stat block, a side, an optional name and what it carries. Only a pack that lists some gives the DM `place_creature` and `start_fight`; the DM names an entry, never a stat block or coin. The pack check places each entry beside the party in the last scene, so an unknown stat block, side or item is caught before play. A format 1 pack, such as *The Silent Mill*, lists none.
+Format 2 adds `stat_blocks`: the creatures the DM may bring in beyond the scene files (API-33, AGT-24), each with an entry id, a stat block, a side, an optional name and what it carries. Only a pack that lists some gives the DM `place_creature` and `start_fight`; the DM names an entry, never a stat block or coin. `pack load` places each entry beside the party in the last scene, so an unknown stat block, side or item is caught before play. A format 1 pack, such as *The Silent Mill*, lists none.
 
 A pack committed to this repo carries only our own text or CC-BY text (Rule 7). A private pack built from a published adventure stays outside the repo.
