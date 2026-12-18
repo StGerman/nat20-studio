@@ -32,4 +32,4 @@ The check validates the skeleton against its schema and `format_version`, every 
 
 ## Licence
 
-Text, scene files and cards: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/), credit "nat20-table contributors". Monster names and rules are from the SRD 5.2.1 (CC-BY-4.0, Wizards of the Coast LLC); see `NOTICE.md` in the repo root.
+Text, scene files and cards: CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), credit "nat20-table contributors". Monster names and rules are from the SRD 5.2.1 (CC-BY-4.0, Wizards of the Coast LLC); see `NOTICE.md` in the repo root.

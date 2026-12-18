@@ -1,0 +1,47 @@
+# Every pack loads the way the table loads it, with no model (nat20-table design
+# docs/design/studio-content-root-design.md §2): nat20-dev is built from nat20-table's main and
+# runs `pack load` on this checkout.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      table_ref:
+        description: "The nat20-table ref to build nat20-dev from"
+        required: false
+        default: main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pack-load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: studio
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: StGerman/nat20-table
+          ref: ${{ inputs.table_ref || 'main' }}
+          path: table
+          persist-credentials: false
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+        with:
+          workspaces: table
+      - name: pack load
+        working-directory: table
+        env:
+          NAT20_STUDIO: ${{ github.workspace }}/studio
+          CARGO_PROFILE_RELEASE_DEBUG: "0"
+        run: cargo run --release --locked -p nat20-devkit -- pack load

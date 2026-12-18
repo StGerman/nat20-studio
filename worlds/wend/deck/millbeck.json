@@ -1,5 +1,5 @@
 {
-    "_comment": "The Millbeck bridge (B8, Stas 2026-11-05: the bridge as a fixed event, fitted to Faces of the Road): the Millbeck zone, the upper stretch of the river road, so the first leg from Wendford meets it once. Milestone 11 (MAP-10): every choice writes crossed_millbeck; the toll men are Col and Dunn; The Way Back meets The bridge again (MAP-14: its own deck now holds it, as an arrival card of the bridge). Our own text, CC-BY-4.0, credit 'nat20-table contributors'. Variant rule (D2): the road event deck is ours. The two toll men are SRD 5.2.1 Bandits. A variant replaces a choice, so every case keeps three.",
+    "_comment": "The Millbeck bridge (B8, Stas 2026-11-05: the bridge as a fixed event, fitted to Faces of the Road): the Millbeck zone, the upper stretch of the river road, so the first leg from Wendford meets it once. Milestone 11 (MAP-10): every choice writes crossed_millbeck; the toll men are Col and Dunn; The Way Back meets The bridge again (MAP-14: its own deck now holds it, as an arrival card of the bridge). Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Variant rule (D2): the road event deck is ours. The two toll men are SRD 5.2.1 Bandits. A variant replaces a choice, so every case keeps three.",
     "cards": [
         {
             "id": "millbeck_bridge",

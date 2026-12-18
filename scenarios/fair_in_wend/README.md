@@ -28,4 +28,4 @@ cargo run --release --locked -p nat20-devkit -- pack check scenarios/fair_in_wen
 cargo run --release --locked -p nat20-devkit -- play fair_in_wend
 ```
 
-Our own text, CC-BY-4.0, credit "nat20-table contributors".
+Our own text, CC BY-NC 4.0, credit "nat20-table contributors".

@@ -29,4 +29,4 @@ cargo run --release --locked -p nat20-devkit -- play fair_in_wend --roster <name
 cargo run --release --locked -p nat20-devkit -- play the_way_back --roster <name>
 ```
 
-Our own text, CC-BY-4.0, credit "nat20-table contributors".
+Our own text, CC BY-NC 4.0, credit "nat20-table contributors".

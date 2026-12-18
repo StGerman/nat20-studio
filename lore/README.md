@@ -6,4 +6,4 @@ Lore is DM context, like a pack's prose: it never goes into a player agent's pro
 
 Each file says in its first lines what it covers and which packs it was written for.
 
-Licence: CC-BY-4.0, credit "nat20-table contributors" (`NOTICE.md`).
+Licence: CC BY-NC 4.0, credit "nat20-table contributors" (`NOTICE.md`).
