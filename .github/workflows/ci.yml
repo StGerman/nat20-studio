@@ -36,6 +36,11 @@ jobs:
           ref: ${{ inputs.table_ref || 'main' }}
           path: table
           persist-credentials: false
+      - name: Rust release pinned in the table's rust-toolchain.toml
+        working-directory: table
+        run: rustup toolchain install
+      - name: at least one pack
+        run: test -n "$(find studio/scenarios -mindepth 1 -maxdepth 1 -type d)"
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
         with:
           workspaces: table
