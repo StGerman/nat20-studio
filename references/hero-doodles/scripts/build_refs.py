@@ -4,6 +4,7 @@
 # Left out: the 2K PNG originals (2.3 GB, they stay in this folder), cut figures of other rounds, response.json, zips.
 # (The pasted jokes review was left out at first, its author unnamed; Stas 20:19Z «Автор я», so it is in.)
 # usage: python3 -I build_refs.py <out dir>      e.g. <nat20-studio>/references/hero-doodles
+#        ORIGINALS=1 (or a round's name) also copies the 2K PNG originals into <out>/originals/<round>/ (Git LFS there)
 import os, shutil, sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
@@ -29,6 +30,9 @@ def main():
             if f.endswith("-raw.png"):
                 os.makedirs(OUT + "rounds/" + rnd, exist_ok=True)
                 jobs.append((os.path.join(r, f), f"{OUT}rounds/{rnd}/{f[:-8]}.jpg")); n["sheets"] += 1
+                if os.environ.get("ORIGINALS", "") in ("1", rnd.split(os.sep)[0]):   # the 2K PNG itself, for Git LFS (Stas 20:20Z)
+                    os.makedirs(OUT + "originals/" + rnd, exist_ok=True)
+                    if not os.path.exists(f"{OUT}originals/{rnd}/{f[:-8]}.png"): shutil.copy(os.path.join(r, f), f"{OUT}originals/{rnd}/{f[:-8]}.png")
             elif f.endswith("-prompt.txt") or (f.endswith(".tsv") and rel != "."):
                 os.makedirs(OUT + "rounds/" + rnd, exist_ok=True); shutil.copy(os.path.join(r, f), f"{OUT}rounds/{rnd}/{f}"); n["prompts"] += 1
     with ProcessPoolExecutor(4) as ex: size = sum(ex.map(conv, jobs, chunksize=8))

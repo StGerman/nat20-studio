@@ -1,0 +1,2 @@
+# The hero doodles' 2K PNG originals live in Git LFS (2.3 GB); everything else is plain git.
+references/hero-doodles/originals/**/*.png filter=lfs diff=lfs merge=lfs -text

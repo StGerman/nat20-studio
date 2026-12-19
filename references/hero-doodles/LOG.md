@@ -402,3 +402,11 @@ mohawk or an asymmetry, shaved temples, not slick." And, pinned on the kobold ma
   arm drawn simply and whole" (`SPECIES["kobold"]["gear_he"]`); "the lower end of the haft" had put the fist by the hip on v26 take 1.
   3 takes in `v32/`; take 1 in the matrix (the same kobold, solid shields, the arm whole).
 - `sample-sheet-v32-goblin-kobold.jpg`. 6 calls, $0.08; doodles total about $10.21.
+
+## The reference set in nat20-studio (2026-12-19, about 22:15-22:30 Jerusalem)
+
+Stas 20:09Z: collect every result ever drawn into an archive and save it in the studio as references. `build_refs.py <out>` builds the
+set: all 495 sheets as JPEG 1280 px wide with their prompts (`rounds/<round>/`), the review sheets, the prompts files, the scripts, this log
+(`LOG.md`), and the picked figures at full size (`picked/`, `picked-new-sheet/`); about 170 MB. Left out: the 2K PNG originals (2.3 GB,
+they stay here), other rounds' cut figures, response.json, zips, the pasted jokes review. In the studio it is `references/hero-doodles/`,
+nat20-studio #9 (branch `studio/hero-doodle-references`). The same set as a zip: `hero-doodles-references-2026-12-19.zip`.

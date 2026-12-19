@@ -1,0 +1,5 @@
+# A clone or a checkout does not download the LFS originals (the table's CI and `xtask studio` check this repo out, and
+# GitHub counts every LFS download against the owner's monthly bandwidth). To get them:
+#   git lfs pull --include "references/hero-doodles/originals" --exclude ""
+[lfs]
+	fetchexclude = references/hero-doodles/originals
