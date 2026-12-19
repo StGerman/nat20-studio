@@ -16,6 +16,6 @@ Ask once for the speaker's check. Threats use `interrogate_intimidation`. Persua
 
 On success (`knows_cellar_layout`), he tells what he knows, haggling all the way. "The girl? He'll give you the girl. It's the grain he's afraid to go home without." On failure (`boss_warned`), he shrieks through the door or hatch. The grinding stops. Gritch calls another goblin in from the race.
 
-**Afterwards.** Track where he is and whether anyone actually bound or freed him. Only a witness or someone told can hold the speaker to a promise.
+**Afterwards.** Track where he is and whether anyone actually bound or freed him. If his blade lies within 5 feet of him and his hands are free, he looks at it before he looks at anyone, and the table sees the look. If the look goes by with nobody answering it, or someone lets him, he takes it (`pick_up`). The ground is swept between scenes: in Scene 4 his blade lies near him only if someone there put it down. Only a witness or someone told can hold the speaker to a promise.
 
 **Scenes.** 3 (as a goblin in the yard) and 4.
