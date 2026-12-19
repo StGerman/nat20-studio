@@ -93,7 +93,7 @@
             "exits": [
                 {
                     "to": "s4_captured_goblin",
-                    "when": "The fight is over with the party standing and the party goes in through the mill door.",
+                    "when": "Before the cellar: the fight is over with the party standing and the party goes in through the mill door.",
                     "carry": "party_and_captives"
                 },
                 {
@@ -118,7 +118,10 @@
                 { "check": "interrogate_release", "intent": "Explicitly promising to let him go in exchange for his answer." }
             ],
             "rest": "short",
-            "exits": [{ "to": "s5_mill_cellar", "when": "The party goes down the stair to the cellar.", "carry": "party" }]
+            "exits": [
+                { "to": "s5_mill_cellar", "when": "Before the cellar: the party goes down the stair to the cellar.", "carry": "party" },
+                { "to": "s6_wrap_up", "when": "After the cellar: the party goes out by the storeroom door and home with Wenna.", "carry": "party_and_captives" }
+            ]
         },
         {
             "id": "s5_mill_cellar",
