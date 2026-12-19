@@ -9,6 +9,7 @@ keeps everything that was drawn on the way there, on 2026-12-18 and 2026-12-19, 
 |---|---|
 | `picked/` | The current pick, cut into figures: `NN-<people>-<he\|she>-<trade>.png`, transparent, one ink, full size. `picks.tsv` names the sheet each hero was cut from |
 | `picked-new-sheet/` | A second sheet for 16 of the older heroes, drawn with the later barbarian (no rags); the same naming |
+| `final/` | The final pick (Stas, 2026-12-19): `picks-final.tsv` says, hero by hero, whether the figure comes from `picked/` or from `picked-new-sheet/` (the second sheet wherever there is one), and holds the figures swapped after that: the dwarf woman from take 3, since take 1 drew her no nose. The game's copies, baked for the page, are `portraits/heroes/` |
 | `contact-sheets/` | What was shown for review: numbered sample sheets, the hero-by-trade matrices (`hero-matrix-v25-1..3.jpg` is the latest), side-by-side comparisons, mock closing pages |
 | `rounds/<round>/` | Every generated sheet of that round, a JPEG 1280 px wide, with the exact prompt that drew it beside it (`…-prompt.txt`). `seeds.tsv` gives each sheet's seed. In `v19x` the model rewrote the prompt itself, and its own words are kept too (`…-expanded-prompt.txt`). One sheet holds one hero in the four trades, two by two |
 | `originals/<round>/` | The same sheets as the model returned them, PNG 2048 px, in Git LFS (2.3 GB). A clone does not download them: `git lfs pull --include "references/hero-doodles/originals" --exclude ""` does |

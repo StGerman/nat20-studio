@@ -7,7 +7,7 @@ The writers' studio of **Fine Print**, an AI-run tabletop role-playing game: the
 | `scenarios/` | Adventure packs: *The Silent Mill*, *Fair in Wend*, *The Way Back* |
 | `worlds/` | Shared worlds: map, goods, people, places, decks, portraits, plans |
 | `characters/` | The shipped characters, `characters/<id>/` (`build.json`, `character.md`), and `templates/` |
-| `portraits/` | The party's and the creatures' faces the table serves |
+| `portraits/` | The party's and the creatures' faces the table serves; `heroes/`, the made hero's pencil doodles |
 | `lore/` | The setting |
 | `bible/` | The storytelling bible: Commandments, Examples, the world's compass, the reference narration |
 | `tools/mapgen/` | The party map's generator (Node and Playwright) |

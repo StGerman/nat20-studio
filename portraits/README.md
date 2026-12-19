@@ -20,3 +20,5 @@ is listed under «Где все» as not drawn yet.
 `giant_rat.jpg` (the Mill cellar's chute rats, by kind) and `gwyns_dog.jpg` (Gwyn's sheepdog when it rides with the company): the same drawn technique, Stas's picks of 2026-12-05, cut to 128 px.
 
 > fal Seedream 5.5 edit 2026-12-04, our drawn wolf as the technique reference; наша генерация; без WotC.
+
+`heroes/` holds the made hero's pencil doodles, one for each people, trade and he / she: see its own `README.md`.
