@@ -1,8 +1,8 @@
 # The reference set for nat20-studio (2026-12-19, Stas 20:09Z «Собери теперь все… результаты в архив и сохрани это в студии
 # как референсы»): every generated sheet of every round as a JPEG 1280 px wide with its prompt beside it, the numbered
 # contact sheets, the prompts files, the scripts, the working log, and the picked heroes cut into figures (PNG, full size).
-# Left out: the 2K PNG originals (2.3 GB, they stay in this folder), cut figures of other rounds, response.json, zips,
-# and the pasted jokes review (an unnamed author's text).
+# Left out: the 2K PNG originals (2.3 GB, they stay in this folder), cut figures of other rounds, response.json, zips.
+# (The pasted jokes review was left out at first, its author unnamed; Stas 20:19Z «Автор я», so it is in.)
 # usage: python3 -I build_refs.py <out dir>      e.g. <nat20-studio>/references/hero-doodles
 import os, shutil, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -34,7 +34,7 @@ def main():
     with ProcessPoolExecutor(4) as ex: size = sum(ex.map(conv, jobs, chunksize=8))
     print(n, "sheets MB", size >> 20, flush=True)
     for sub, pat in (("contact-sheets", lambda f: f.endswith(".jpg")),
-                     ("prompts", lambda f: f.endswith(".md") and f not in ("README.md",) and not f.startswith("jokes-review")),
+                     ("prompts", lambda f: f.endswith(".md") and f not in ("README.md",)),
                      ("scripts", lambda f: f.endswith(".py"))):
         os.makedirs(OUT + sub, exist_ok=True)
         for f in sorted(os.listdir(D)):

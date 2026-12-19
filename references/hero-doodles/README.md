@@ -11,7 +11,7 @@ keeps everything that was drawn on the way there, on 2026-12-18 and 2026-12-19, 
 | `picked-new-sheet/` | A second sheet for 16 of the older heroes, drawn with the later barbarian (no rags); the same naming |
 | `contact-sheets/` | What was shown for review: numbered sample sheets, the hero-by-trade matrices (`hero-matrix-v25-1..3.jpg` is the latest), side-by-side comparisons, mock closing pages |
 | `rounds/<round>/` | Every generated sheet of that round, a JPEG 1280 px wide, with the exact prompt that drew it beside it (`…-prompt.txt`). One sheet holds one hero in the four trades, two by two |
-| `prompts/` | The whole prompts of a round in one file, the words per people, and Zoya's read of the v23 words |
+| `prompts/` | The whole prompts of a round in one file, the words per people, Zoya's read of the v23 words, and Stas's review of the jokes (`jokes-review-pasted-…`, in Russian) with Zoya's read of it |
 | `scripts/` | The scripts that built the prompts, called the model, cut the figures and laid out the sheets, kept as a record: their paths are the project's own. `round5.py` is the source of the words (`VER=v9` … `VER=v32`) |
 | `LOG.md` | The working log, round by round: what was asked, what changed in the words, what the model did, what it cost |
 
