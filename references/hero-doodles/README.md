@@ -1,7 +1,7 @@
 # Hero doodles: every round, kept as references
 
 The arrivals book closes on a page with the made hero's name. At its head goes a thumb-high pencil doodle of that hero:
-one for each people, trade and pronoun, 13 x 4 x 2 = 104 figures (the bible's World rule 6 names this doodle). This folder
+one for each people, trade and pronoun, 13 x 4 x 2 = 104 figures. This folder
 keeps everything that was drawn on the way there, on 2026-12-18 and 2026-12-19, as references for whoever draws next.
 **The game loads none of it**, and the set is not final: where two rows of a hero exist, Stas has not chosen between them.
 
