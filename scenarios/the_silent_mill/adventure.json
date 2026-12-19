@@ -93,7 +93,7 @@
             "exits": [
                 {
                     "to": "s4_captured_goblin",
-                    "when": "The fight is over with the party standing and the party goes in through the mill door.",
+                    "when": "Before the cellar: the fight is over with the party standing and the party goes in through the mill door.",
                     "carry": "party_and_captives"
                 },
                 {
