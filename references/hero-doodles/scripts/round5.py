@@ -893,7 +893,7 @@ if _v(VER) >= 28:   # Stas 19:52Z: «Только словами без порт
 if _v(VER) >= 29:   # Stas 19:53Z: «вариант Б можно брать за основу если ты сможешь его привести к лицу гоблинки»
     # (Б = v27 take 2) -> the face reference is the goblin woman's own head, cut from her picked sheet (v25 take 3, the cleric)
     FACE["goblin-he"] = (
-        os.path.join(os.path.dirname(os.path.abspath(__file__)), "v25", "goblin-she-sheet-refs-v25-klein-t3-raw.png"),
+        os.path.join(os.path.dirname(PICK), "v25", "goblin-she-sheet-refs-v25-klein-t3-raw.png"),
         (1215, 105, 1675, 565),
         "The first image is a blank sheet to draw on. The second and third images are only examples of the hand: copy "
         "their looseness, their simplicity and how little they draw, with a darker and heavier line, and copy nothing "

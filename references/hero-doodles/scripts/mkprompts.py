@@ -39,6 +39,12 @@ for p in ORDER:
     o.append(f"- **Who:** {s['is']}.")
     o.append(f"- **He:** {s.get('he', '').strip() or '(nothing added)'}")
     o.append(f"- **She:** {s.get('she', '').strip() or '(nothing added)'}")
+    for who in ("he", "she"):   # from v28: a people's own words for one of the two, its own dress, a face reference
+        if "is_" + who in s: o.append(f"- **Who, {who} only:** {s['is_' + who]}.")
+        for k, v in s.get("gear_" + who, {}).items(): o.append(f"- **Own dress, {who}, {k}:** {v}")
+        fc = g.get("FACE", {}).get(p + "-" + who)
+        if fc: o.append(f"- **Face reference, {who}:** a fourth image goes with this prompt, grey: `{os.path.relpath(fc[0] if isinstance(fc, tuple) else fc, D)}`"
+                        + (f", cropped to {fc[1]}" if isinstance(fc, tuple) else ", cropped to the face") + ". The prompt's first sentences say what to copy from it.")
     o.append(f"- *Stays the same on the sheet:* {s['same']}. *Whole figure:* {s['whole']}.\n")
 o.append("## Part 2. The 26 prompts as sent\n")
 n = 0

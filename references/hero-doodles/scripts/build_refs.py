@@ -4,7 +4,8 @@
 # Left out: the 2K PNG originals (2.3 GB, they stay in this folder), cut figures of other rounds, response.json, zips.
 # (The pasted jokes review was left out at first, its author unnamed; Stas 20:19Z «Автор я», so it is in.)
 # usage: python3 -I build_refs.py <out dir>      e.g. <nat20-studio>/references/hero-doodles
-import os, shutil, sys
+#        ORIGINALS=1 (or a round's name) also copies the 2K PNG originals into <out>/originals/<round>/ (Git LFS there)
+import json, os, shutil, sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__)) + "/"; OUT = sys.argv[1].rstrip("/") + "/"
@@ -29,8 +30,19 @@ def main():
             if f.endswith("-raw.png"):
                 os.makedirs(OUT + "rounds/" + rnd, exist_ok=True)
                 jobs.append((os.path.join(r, f), f"{OUT}rounds/{rnd}/{f[:-8]}.jpg")); n["sheets"] += 1
+                if os.environ.get("ORIGINALS", "") in ("1", rnd.split(os.sep)[0]):   # the 2K PNG itself, for Git LFS (Stas 20:20Z)
+                    os.makedirs(OUT + "originals/" + rnd, exist_ok=True)
+                    if not os.path.exists(f"{OUT}originals/{rnd}/{f[:-8]}.png"): shutil.copy(os.path.join(r, f), f"{OUT}originals/{rnd}/{f[:-8]}.png")
             elif f.endswith("-prompt.txt") or (f.endswith(".tsv") and rel != "."):
                 os.makedirs(OUT + "rounds/" + rnd, exist_ok=True); shutil.copy(os.path.join(r, f), f"{OUT}rounds/{rnd}/{f}"); n["prompts"] += 1
+    seeds = {}   # the seed the model reports for each sheet (response.json itself is left out)
+    for r, dirs, fs in os.walk(D):
+        rel = os.path.relpath(r, D); rnd = "early" if rel == "." else rel
+        for f in sorted(fs):
+            if f.endswith("-response.json") and os.path.isdir(OUT + "rounds/" + rnd):
+                try: seeds.setdefault(rnd, []).append(f"{f[:-14]}\t{json.load(open(os.path.join(r, f))).get('seed', '')}")
+                except ValueError: pass
+    for rnd, rows in seeds.items(): open(f"{OUT}rounds/{rnd}/seeds.tsv", "w").write("sheet\tseed\n" + "\n".join(rows) + "\n")
     with ProcessPoolExecutor(4) as ex: size = sum(ex.map(conv, jobs, chunksize=8))
     print(n, "sheets MB", size >> 20, flush=True)
     for sub, pat in (("contact-sheets", lambda f: f.endswith(".jpg")),
