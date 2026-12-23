@@ -5,8 +5,8 @@ names: ["Kit", "Кит", "Кита", "Киту", "Китом", "Ките"]
 pronouns: he/him
 oath: "I'll put my name to everything I do. And I'll answer for everything I put my name to."
 oath_ru: "Подпишу всё, что сделаю. И отвечу за всё, на чём стоит моё имя."
-look: "A slim young man in polished chain mail, dark hair combed back, with a big white lace collar and ink on his fingers."
-look_ru: "Стройный молодой человек в начищенной кольчуге; тёмные волосы зачёсаны назад, пышный белый кружевной воротник, пальцы в чернилах."
+look: "A slim young man in polished chain mail; dark hair combed back, a big white lace collar."
+look_ru: "Стройный молодой человек в начищенной кольчуге; тёмные волосы зачёсаны назад, пышный белый кружевной воротник."
 ---
 
 # Kit
