@@ -1,6 +1,6 @@
 # Wendford
 
-**Read aloud.** Towards noon the track comes down off the slopes onto the old road, and there is Wendford: forty roofs, a green with a well and an old oak, the river loud at the ford. Smoke from the alehouse chimney. Someone on the reeve's porch lifts a hand.
+**Read aloud.** Towards noon the track comes down off the slopes onto the old road, and there is Wendford: forty roofs, a green with a well and an old oak, the river loud at the ford. Smoke from the alehouse chimney. Someone on a porch by the green lifts a hand.
 
 **What the characters can notice.**
 - The alehouse has hot food at noon; the well on the green waters the horses.
