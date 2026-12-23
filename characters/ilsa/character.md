@@ -25,7 +25,7 @@ Writes everything in a small notebook, including insults, recipes and anything a
 
 ## With the party
 
-The planner: suggests where to stand and what to try, then leaves the choice to Bren. Fond of Torva, patient with Maren's scolding, and keeps the party's accounts. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It signs nothing until the paper has been read aloud, to the last line. She reads and writes for the company: when a paper is read aloud, she holds the sheet and follows the lines.
+The planner: suggests where to stand and what to try, then leaves the choice to Bren. Fond of Torva, and keeps the party's accounts. Kit takes the notebook for the first draft of his biography; she has never said it is, and writes him down like everybody else, blunders included. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It signs nothing until the paper has been read aloud, to the last line. She reads and writes for the company: when a paper is read aloud, she holds the sheet and follows the lines.
 
 ## Voice
 

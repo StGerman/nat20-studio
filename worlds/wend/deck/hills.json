@@ -155,7 +155,7 @@
                     ]
                 }
             ],
-            "note": "A hungry hill band, down out of the hills because something higher up is squeezing them; nobody in the valley knows what. They watch to see whether the wagon is worth it. A goblin who drops its spear has yielded. Bren says goblins are pay, not people; Maren says they are hungry."
+            "note": "A hungry hill band, down out of the hills because something higher up is squeezing them; nobody in the valley knows what. They watch to see whether the wagon is worth it. A goblin who drops its spear has yielded. Bren says goblins are pay, not people; Ilsa says they are looking at the food, not at the blades."
         },
         {
             "id": "goblin_ambush",
@@ -350,7 +350,7 @@
             "target": "blades",
             "text": "An old woman the hill folk call the bog-wife sits on the milestone where the track skirts the moss, a basket of knotted charms on her knees and a crow on her shoulder. She asks each traveller for a crust, a coin or a true word, and pays in charms.",
             "text_ru": "Там, где тропа огибает торфяник, на верстовом камне сидит старуха, которую в холмах зовут болотной бабкой. На коленях у неё корзина узелковых оберегов, на плече ворона. С каждого путника она просит корку, монету или правдивое слово и платит оберегами.",
-            "note": "Mother Sedge, the bog-wife. She talks only to Gwyn the shepherd, so what the Blades do here reaches the Highsteads and nobody else. The charm is a knot of rowan and red thread. For a true word she asks the human's character first, and says one true thing back about the road. If they walk past, her crow follows the wagon for a mile. Maren gives bread; Ilsa thinks the charm is nonsense and says so politely.",
+            "note": "Mother Sedge, the bog-wife. She talks only to Gwyn the shepherd, so what the Blades do here reaches the Highsteads and nobody else. The charm is a knot of rowan and red thread. For a true word she asks the human's character first, and says one true thing back about the road. If they walk past, her crow follows the wagon for a mile. Kit has a true word ready, about himself; Ilsa thinks the charm is nonsense and says so politely.",
             "choices": [
                 {
                     "id": "bread",

@@ -69,8 +69,8 @@
             }
         },
         {
-            "handle": "maren",
-            "pregen": "cleric_l2",
+            "handle": "kit",
+            "pregen": "paladin_l2",
             "side": "party",
             "control": "client",
             "at": {

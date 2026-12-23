@@ -31,7 +31,7 @@ Each outline covers a rectangle of cells. The nickname is what the others call t
 | Saltmouth houses | rows 4-7, C7-C9 | paper men |
 | Roadfolk | rows 8-9, C1-C3 | wheel-folk |
 | Nobody's people | rows 8-9, C4-C9 | hedge-born |
-| The Undersigned (the party) | a dashed outline joining Torva, Maren, Bren and Ilsa, in the grey middle (see Persons) | sell-swords |
+| The Undersigned (the party) | a dashed outline joining Torva, Kit, Bren and Ilsa, in the grey middle (see Persons) | sell-swords |
 
 The grey middle is no safe zone: nobody vouches for sell-swords.
 
@@ -52,7 +52,8 @@ The grey middle is no safe zone: nobody vouches for sell-swords.
 | Fenn | Fair Dealing (row 6, C7) |
 | Rufus | Debt Buying (row 7, C9) |
 | Torva | Every Hearth a Field (row 4, C4) |
-| Maren | Hearth Charity (row 5, C4) |
+| Kit | Squire's Duty (row 4, C5) |
+| Maren (one of the seven, not at the table) | Hearth Charity (row 5, C4) |
 | Bren | Fed and Paid (row 5, C5) |
 | Ilsa | Written Rights (row 5, C6) |
 

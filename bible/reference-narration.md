@@ -302,7 +302,7 @@ Torva owns the joke about the rope. Plain leaves Osric's breath to the reader. F
 
 ### 4. A spare bowl · Лишняя миска
 
-[The Godmother, scene 7](../docs/design/the-godmother-prototype.md#scene-7-breakfast) · Only on the branch where Tansy died, Moll lived and the company asked publicly who would take the children in. Tansy's death is already known. Gwyn has offered to take Kit.
+[The Godmother, scene 7](../docs/design/the-godmother-prototype.md#scene-7-breakfast) · Only on the branch where Tansy died, Moll lived and the company asked publicly who would take the children in. Tansy's death is already known. Gwyn has offered to take Joss.
 
 **Plain · Простой голос**
 

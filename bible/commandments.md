@@ -66,6 +66,7 @@ Placing a person:
 19. **Every declared action gets an outcome.** Resolve every declared action that needs one.
 20. **No roll for consent.** No roll decides what a player's character believes or agrees to, a companion's included.
 21. **A false claim is checked.** What a character claims to be is checked when it is not true of the character, and never when it is.
+22. **Held to their own words.** A character is held to the words they swore, never to what their calling is supposed to be.
 
 **The measure**
 
