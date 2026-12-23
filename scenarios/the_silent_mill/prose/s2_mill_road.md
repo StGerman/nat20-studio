@@ -1,6 +1,6 @@
 # Scene 2: the mill road
 
-**Read aloud.** The lane runs between high hedges heavy with blackberries, the river somewhere to your left behind the alders. Where it forks at a mossy boundary stone, one way climbs on toward the mill and the other drops to the ford. It is very still: no birds in the hedges, only the river. From up there, whoever holds the mill can see a long way down this lane.
+**Read aloud.** The lane runs between high hedges heavy with blackberries, the river somewhere to your left behind the alders. Where it forks at a mossy boundary stone, one way climbs on toward the mill and the other drops to the ford. It is very still: no birds in the hedges, only the river. The hedges hide the mill. From on top of the stone you could see over them, and be seen.
 
 **What the characters can notice**
 

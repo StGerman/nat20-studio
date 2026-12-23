@@ -1,6 +1,6 @@
 # Scene 4: the captured goblin
 
-**Read aloud.** Inside the mill door is a long storeroom, dim and white with dust. Sacks are slit open and grain is trodden into the boards. Flour barrels stand by a cold hearth. Near it is a hatch in the floor, bolted from below, and at the far end a stair goes down into the dark. From below comes a slow grinding, stone on stone, and a girl's voice saying something sharp.
+**Read aloud.** Inside the mill door is a long storeroom, dim and white with dust. Sacks are slit open and grain is trodden into the boards. Flour barrels stand by a cold hearth. Near it is a shut hatch in the floor, and at the far end a stair goes down into the dark. From below comes a slow grinding, stone on stone, and a girl's voice saying something sharp.
 
 If `boss_warned` is set or you remember a warning at the race door, omit the last sentence and all grinding cues. The hatch is quiet. Only if Snitt is here and hears the grinding does he dig in his heels. If present and still owing an answer, he names his price at the sill even in the quiet.
 
@@ -11,7 +11,7 @@ After the cellar (the party went in by the millrace door, won below, and came ro
 - The grinding is a hand quern, not the great stones: someone below is being made to work.
 - A post by the hearth, with a coil of rope on it.
 - Goblin bedding of sacking and straw: more goblins have slept here than were in the yard.
-- The hatch is close by the post, and the grinding comes up through its boards plainly.
+- The hatch is close by the post, and the grinding comes up through its boards plainly. Tried, it does not lift: it is bolted from below.
 
 **Who is here**
 

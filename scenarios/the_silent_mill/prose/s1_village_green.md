@@ -1,6 +1,6 @@
 # Scene 1: the village green
 
-**Read aloud.** Wendford's green is quiet for a market morning. Women at the well stop talking as you pass. Under the old oak a stout man in a good brown coat waits for you, and beside him a big man on a crutch, flour worked into his knuckles for good. Upriver, where you would expect to hear a mill wheel, there is nothing. It has been nothing for two days, and the girl who went up to run that wheel has not come down.
+**Read aloud.** Wendford's green is quiet for a market morning. Women at the well stop talking as you pass. Under the old oak a stout man in a good brown coat waves you over. The big man beside him leans on a crutch, flour worked into his knuckles for good, and keeps looking upriver, where there is only the sound of water. "You'll be the company," the stout man says. "The mill wheel stopped two days ago. Wenna, the miller's apprentice, had gone up that morning to run it, and she has not come home."
 
 **What the characters can notice**
 
@@ -18,8 +18,8 @@
 **Running it**
 
 - Answer the speaker before a companion changes the subject. Someone who claims the goblins as their own may get a direct question from Bertil about bringing Wenna back. Follow any check result. `remember` the claim, who heard it and who believed it separately. Nobody learns a secret from a failed bluff.
-- Osric asks the party to find Wenna and offers twenty gold pieces from the common chest, paid when she is home. He names the sum and adds, "It is not my money. That is why I count it twice." Then he watches their faces. The measure is the green's, not his: one of the women at the well says to her bucket, "My man cuts hay a hundred days for twenty gold, and the reeve pays it for a walk up the lane." He answers plain questions plainly: when the wheel stopped, who Wenna is, the way to the mill.
-- Asked why the pay is so high, or what the hurry is, Osric: "Two days the wheel has stood. I can tell you what each of them cost." He does not say whose coin; that stays for `reeve_insight` or Bertil.
+- Osric asks the party to find Wenna and offers twenty gold pieces from the common chest, paid when she is home. He names the sum and adds, "It is not my money. That is why I count it twice." Then he watches their faces. The measure is the green's, not his: one of the women at the well says to her bucket, "My man cuts hay a hundred days for twenty gold, and the reeve pays it for a walk up the lane." He answers plain questions plainly: what hour the wheel stopped (mid-morning), who Wenna is, the way to the mill.
+- Asked why the pay is so high, or what the hurry is, Osric: "I can tell you what each of those two days cost." He does not say whose coin; that stays for `reeve_insight` or Bertil.
 - Reading the reeve (`reeve_insight`): on a success, that character sees he is worried about more than the girl: his eyes go to Bertil when he names the pay. The engine sets `knows_miller_debt`. After that success, or with Bertil taken aside where the reeve cannot talk over him, Bertil admits when asked straight that the reeve paid for his new millstone and the mill must run to pay it back. Heard without the roll, remember it: the party knows of the loan. Asked when it falls due: "By harvest. Every coin of it is notched on my stick," from Osric if he is there; from Bertil, "By harvest. Every coin of it is notched on his stick." No other date and no other terms.
 - Asked what the stick is, Osric: "A notch is cut once, and paper can be written over." Only when asked; never offer it.
 - Pressing the reeve for more (`reeve_persuasion`): on a success, Osric admits that Abel the shepherd saw small clawed footprints and big dog tracks on the mill lane two days ago, and that he kept it to himself. `remember` it.
