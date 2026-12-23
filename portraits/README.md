@@ -21,4 +21,8 @@ is listed under «Где все» as not drawn yet.
 
 > fal Seedream 5.5 edit 2026-12-04, our drawn wolf as the technique reference; наша генерация; без WotC.
 
+`kit.jpg`, the company's Paladin: the same drawn technique, Stas's pick of three on 2026-12-23, cut to 128 px.
+
+> fal Seedream 5.5 edit 2026-12-23, our drawn Bren and Maren as the technique reference; наша генерация; без WotC.
+
 `heroes/` holds the made hero's pencil doodles, one for each people, trade and he / she: see its own `README.md`.
