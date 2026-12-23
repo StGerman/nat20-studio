@@ -35,7 +35,7 @@
     ],
     "glyphs": {
         "_comment": "Turn-order glyphs for the human's panel (AGT-67): party members by handle, monsters by kind.",
-        "bren": "🪖", "torva": "🪓", "maren": "📿", "ilsa": "🔮",
+        "bren": "🪖", "torva": "🪓", "kit": "🖋️", "ilsa": "🔮",
         "Goblin Warrior": "👺", "Goblin Boss": "👹", "Wolf": "🐺", "Giant Rat": "🐀"
     },
     "scenes": [

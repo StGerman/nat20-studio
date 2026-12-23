@@ -13,7 +13,7 @@ An adventure is a scenario pack: a folder the game loads from any path (decision
 
 Shared setting text goes in `lore/` at the repo root; a pack names the lore it uses in its skeleton.
 
-A pack lists no party: the world's `world.json` names its default table, who sits in seat order and whose seat is the human's, and each character is `characters/<id>/` at the repository root: `build.json` (what the engine builds) and `character.md`, a header everyone may see (`name`, `name_ru`, `names`, `pronouns`, `look`, `look_ru`) above the character's card (MAP-47, characters design §6).
+A pack lists no party: the world's `world.json` names its default table, who sits in seat order and whose seat is the human's, and each character is `characters/<id>/` at the repository root: `build.json` (what the engine builds) and `character.md`, a header everyone may see (`name`, `name_ru`, `names`, `pronouns`, `look`, `look_ru`, and `oath`, `oath_ru` for a character who has sworn something, in their own words) above the character's card (MAP-47, characters design §6).
 
 A personality card is the only character text in an AI player's prompt besides its sheet. It is a `# Name` heading, a sentence on who the character is, and these `##` sections (`CARD_SECTIONS` in nat20-table's `crates/nat20-table/src/pack/adventure.rs`):
 

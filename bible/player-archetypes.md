@@ -76,16 +76,16 @@ An archetype belongs to the player and the card to the character. Today both liv
 
 ## The company as it stands
 
-| | Torva | Ilsa | Maren |
-|---|---|---|---|
-| Archetype | Instigator | Explorer | Actor |
-| Second motivation | Fighting | Problem-solving | Storytelling |
-| Initiative | high | middling | middling |
-| Spotlight | middling | low | low |
-| A good evening | Nobody thought she would, and she did. | Two odd details turned out to be one thing. | Somebody kept a promise nobody expected them to keep. |
-| Loves | testing what can be done | finding the connection | living a relationship through |
-| A failure is | a good story | new information | a change between people |
-| Meets the absurd by | making it worse | testing its logic | noticing whom it touched |
-| Danger is | an invitation | a problem | a cost |
-| Quiet when | she wonders whether another will dare | someone is testing their own theory | something is happening between two people |
-| Beware | chaos that leads nowhere | the endless interrogation | preaching |
+| | Torva | Ilsa | Kit | Maren (in reserve) |
+|---|---|---|---|---|
+| Archetype | Instigator | Explorer | Storyteller | Actor |
+| Second motivation | Fighting | Problem-solving | Instigating | Storytelling |
+| Initiative | high | middling | high | middling |
+| Spotlight | middling | low | high | low |
+| A good evening | Nobody thought she would, and she did. | Two odd details turned out to be one thing. | Somebody else did the great deed, and the door was his idea. | Somebody kept a promise nobody expected them to keep. |
+| Loves | testing what can be done | finding the connection | a plan that works far better than he meant | living a relationship through |
+| A failure is | a good story | new information | something to go and sort out | a change between people |
+| Meets the absurd by | making it worse | testing its logic | asking how big it could get | noticing whom it touched |
+| Danger is | an invitation | a problem | an occasion | a cost |
+| Quiet when | she wonders whether another will dare | someone is testing their own theory | a companion has begun an answer, or the ending is someone else's | something is happening between two people |
+| Beware | chaos that leads nowhere | the endless interrogation | the speech that decides for another player | preaching |

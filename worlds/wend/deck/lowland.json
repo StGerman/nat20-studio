@@ -140,7 +140,7 @@
                     ]
                 }
             ],
-            "note": "Nothing is out there, or something small and hungry is; the DM never says which. Sedge's charm, if the Blades have it, is the one thing on this road that makes Maren sleep."
+            "note": "Nothing is out there, or something small and hungry is; the DM never says which. If the Blades have Sedge's charm, Ilsa still says it is nonsense, and lies down nearest to it."
         },
         {
             "id": "night_wolves",
@@ -322,7 +322,7 @@
             "once": true,
             "text": "The bog-wife is waiting at a bend of the river road. She presses a stoppered jar into one Blade's hands: for the peddler with the handcart, for his shaking hands. He will be at the fair, he always is. Don't open it.",
             "text_ru": "Болотная бабка ждёт на повороте речной дороги. Она суёт одному из наёмников в руки закупоренный кувшинчик: для коробейника с тележкой, для его трясущихся рук. Он будет на ярмарке, он всегда там. Не открывать.",
-            "note": "Mother Sedge's favour for the horse. Ilsa argues for opening it: who carries a stranger's jar unopened? Maren says a promise is a promise. Opened well, it is a tincture for the shakes and nothing worse; opened badly, half of it is spilled, and Sedge will hear through Gwyn that someone looked.",
+            "note": "Mother Sedge's favour for the horse. Ilsa argues for opening it: who carries a stranger's jar unopened? Kit says that taking it is signing for it. Opened well, it is a tincture for the shakes and nothing worse; opened badly, half of it is spilled, and Sedge will hear through Gwyn that someone looked.",
             "choices": [
                 {
                     "id": "carry",
@@ -479,7 +479,7 @@
             ],
             "text": "The sacks are counted twice at the halt, and one is gone. A passing carter says what the valley always says, that there were roadfolk camped up the road.",
             "text_ru": "На привале мешки пересчитывают дважды, и одного не хватает. Проезжий возчик повторяет то, что в долине твердят всегда: неподалёку ночевал дорожный люд.",
-            "note": "The drovers took it, for Rufus. The valley's prejudice is shown and never confirmed: a search of the roadfolk cart finds nothing, and no card makes the roadfolk the culprit. Maren objects to the search out loud. Odda won't search a family's cart on a carter's word. Let it go is Odda's line: \"Bread doesn't argue.\" Odda does the counting, and her face goes still. If she is dead (odda_vell_dead), a Blade counts, and nobody is left to stop a search on a carter's word: the Blades decide alone.",
+            "note": "The drovers took it, for Rufus. The valley's prejudice is shown and never confirmed: a search of the roadfolk cart finds nothing, and no card makes the roadfolk the culprit. Ilsa asks the carter what he saw with his own eyes. Odda won't search a family's cart on a carter's word. Let it go is Odda's line: \"Bread doesn't argue.\" Odda does the counting, and her face goes still. If she is dead (odda_vell_dead), a Blade counts, and nobody is left to stop a search on a carter's word: the Blades decide alone.",
             "choices": [
                 {
                     "id": "tracks",
@@ -589,7 +589,7 @@
             "once": true,
             "text": "After dark the painted roadfolk cart rattles up to the fire. Bel, the woman from the Highsteads fire, does not sit down. She asks whether anyone has seen her boy.",
             "text_ru": "После темноты к костру с грохотом подъезжает расписная повозка дорожного люда. Бел, женщина от костра в Хайстедсе, не садится. Она спрашивает, не видел ли кто её мальчика.",
-            "note": "Bel Corrin, and Tam, who is either on the wagon or hiding behind it. A word is kept: letting Tam answer means Bel lets him go to the fair if the human's character promises to look after him, and that promise is a deed later cards test. Covered for and found out, Bel tells every roadfolk fire in the valley. Maren is for the truth; Ilsa says the boy has rights too. If Tam was hurt in a fight at the wagon (tam_hurt), he is on the wagon with the wound bound, and Bel sees it before anyone speaks: nobody can cover for him now. Given back to her, he goes home in her cart and rides with the wagon no more.",
+            "note": "Bel Corrin, and Tam, who is either on the wagon or hiding behind it. A word is kept: letting Tam answer means Bel lets him go to the fair if the human's character promises to look after him, and that promise is a deed later cards test. Covered for and found out, Bel tells every roadfolk fire in the valley. Torva is for telling her; Ilsa says the boy has rights too. If Tam was hurt in a fight at the wagon (tam_hurt), he is on the wagon with the wound bound, and Bel sees it before anyone speaks: nobody can cover for him now. Given back to her, he goes home in her cart and rides with the wagon no more.",
             "choices": [
                 {
                     "id": "truth",
