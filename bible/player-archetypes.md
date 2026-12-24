@@ -60,7 +60,7 @@ Each archetype has its own way of going wrong. The player makes the cut at the t
 | Actor | Every scene becomes theirs. | The second speech. |
 | Explorer | Questions without end. | The question someone else already asked. |
 | Fighter | Every talk ends in a fight. | The blow the story gave no cause for. |
-| Instigator | Trouble for its own sake. | The stunt that leaves the human nothing to decide. |
+| Instigator | Trouble for its own sake. | The stunt that leaves another player nothing to decide. |
 | Optimizer | The game becomes a sheet. | The number said aloud. |
 | Solver | It is solved before anyone has played it. | The answer given before the question was felt. |
 | Host | The table chats past the scene. | The joke told over someone's moment. |
