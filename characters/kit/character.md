@@ -19,7 +19,7 @@ He grew up at a temple of Embra in Saltmouth and truly loves the Hearth Mother. 
 
 ## Goal
 
-To have the capital named Kitsgate (in Russian Китоград) while he is alive to get lost in it. One day a stranger will ask, "Kit? As in Kitsgate?", and he will answer, "Other way round." He is prepared to work for those three words all his life.
+To have the capital named Kit's Gate (in Russian Китоград) while he is alive to get lost in it. One day a stranger will ask, "Kit? As in Kit's Gate?", and he will answer, "Other way round." He is prepared to work for those three words all his life.
 
 ## Temperament
 

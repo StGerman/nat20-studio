@@ -57,9 +57,9 @@
   "skills": ["intimidation", "persuasion"],
   "skill_choices": [
     {
-      "_comment": "Skillful.",
+      "_comment": "Skillful: any one skill. Deception is for what he leaves unsaid; his card still forbids him to deny a thing he did.",
       "source": "nat20_core::species.human",
-      "skills": ["performance"]
+      "skills": ["deception"]
     }
   ],
   "equipment": [
