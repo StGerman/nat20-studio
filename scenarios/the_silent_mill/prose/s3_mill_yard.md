@@ -1,6 +1,6 @@
 # Scene 3: the mill yard
 
-**Read aloud.** The mill gate stands open on a cobbled yard: a woodpile, a kennel with its chain run out and no dog on it, a stone trough, and the great wheel hanging still in its race, dripping. The mill door is ajar. Wenna came up this lane two days ago to run that wheel, and nobody in Wendford has seen her since. Then what you took for a heap of sacks by the kennel gets up: a wolf, hackles raised, head low, and two more behind it. On top of the woodpile two goblins come up onto their knees, and one shouts; from the mill doorway, two more answer.
+**Read aloud.** The mill gate stands open on a cobbled yard: a woodpile, a kennel with its chain run out and no dog on it, a stone trough, and the great wheel hanging still in its race, dripping. The mill door is ajar, and nobody comes out to see who is at the gate. Then what you took for a heap of sacks by the kennel gets up: a wolf, hackles raised, head low, and two more behind it. On top of the woodpile two goblins come up onto their knees, and one shouts; from the mill doorway, two more answer.
 
 If `party_ambushes` is set, replace everything from "Then what you took" with: "By the kennel lies what looks like a heap of grey sacks. Nobody has seen you yet. A goblin on the woodpile is picking its green teeth with a splinter off the woodpile."
 
