@@ -7,7 +7,7 @@ If the party came in by the millrace door, read this instead: The bar splits, an
 **What the characters can notice**
 
 - The boss is Gritch. Two wolves crouch on the floor in front of the millstone, two goblins with bows stand either side of it, and another waits by the back door to the millrace.
-- Wenna is tied, frightened and furious. She screams a warning when she sees something coming at the party.
+- Wenna is tied, frightened and furious. She screams a warning when she sees something coming at the party. To a party that never heard her name, she is the girl until she gives it.
 - The grain bins are chest-high and solid oak: something to put between you and a bow.
 - The stair is narrow: one at a time on it, and whoever holds its foot holds the way down.
 - By the millrace door: the door is low, one at a time through it, and whoever holds the sill holds the way in.

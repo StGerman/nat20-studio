@@ -12,7 +12,7 @@ If this scene follows `s5_mill_cellar`, read this instead of all of the above: D
 - The woodpile is stacked higher than a man, and its top is trampled flat.
 - The stone trough is waist-high and full of water: a body can crouch behind it.
 - The sluice gate above the wheel is down, let down neatly, its chain hooked, nothing broken. That is why the wheel is still: someone who knew the mill stopped it.
-- No sign of Wenna in the yard.
+- No sign of anyone from the mill in the yard.
 
 **Who is here**
 
