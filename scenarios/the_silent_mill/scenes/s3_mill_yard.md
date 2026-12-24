@@ -21,7 +21,7 @@ If `party_ambushes` is set, end it instead with: "Nobody has seen you yet. A gob
 
 - Goblins at the woodpile and the mill door, wolves at the kennel. Green-stained teeth: the Nettle Tooth band.
 - The sluice gate above the wheel is down. That is why the wheel is still.
-- No sign of Wenna in the yard.
+- No sign of anyone from the mill in the yard.
 
 **Who is here**
 
