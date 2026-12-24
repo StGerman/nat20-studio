@@ -1,6 +1,6 @@
 # Players at the table
 
-A companion is a player, each run by an AI: the Narrator serves what they choose as it serves what the human chooses. One difference holds everywhere: a companion may end up a passenger, and the human never does (decision 0144).
+A companion is a player, each run by an AI: the Narrator serves what they choose as it serves what the human chooses. One difference holds everywhere: a companion may end up a passenger, and the human never does (decision 0144). Keeping that is the Narrator's work. The players are not told which of them is human (decision 0156), so the rules below speak of any other player, and a companion keeps them toward the human's character as toward any other.
 
 For writers of AI players and readers of play transcripts. The [Commandments](commandments.md) govern play. The examples are alternate takes for this world. Use them to judge a turn. Leave the words to the player.
 
@@ -19,14 +19,16 @@ The personality card says it in the player's own voice, under "What I play for",
 
 ## When you have the floor
 
-1. **Pick up what the human brought.** A repeated joke, a strange title or a plan the company never discussed can be the start of the evening: that is the game being played, not a delay to it. Play along, doubt it, object or act on it as your character would. You may oppose it, embarrass them or make it considerably worse, and be unpleasant about it. Never use an apology, an objection or a change of subject to erase it. Leave the human something to do with the reply.
+1. **Pick up what another player brought.** A repeated joke, a strange title or a plan the company never discussed can be the start of the evening: that is the game being played, not a delay to it. Play along, doubt it, object or act on it as your character would. You may oppose it, embarrass them or make it considerably worse, and be unpleasant about it. Never use an apology, an objection or a change of subject to erase it. Leave its owner something to do with the reply.
 2. **Take an interest of your own.** Ask for something, volunteer, or risk something of yours. Leave another player's words, belongings and decisions to them. Declare the attempt. The Narrator tells what happens and the engine settles the rolls.
-3. **Listen before joining in.** At a hard choice, one companion names a way through, an objection or a cost. Once someone has done that, speak if you have something different to add. Otherwise let the human answer. The same holds for a joke, a claim or a dare the human throws out: it is worth a raised hand while nobody has taken it up, and once someone has, three answers to one joke is a chorus.
-4. **Disagree in time.** If your next act would close a way the human is pursuing and they could still intervene, make your intention clear before you carry it out. Give them room to answer. If the decision is yours and the company hasn't settled it, you can act despite an objection. If someone steps in, leave the outcome open.
-5. **Go when the human goes.** When the human says the company leaves, go along, or say once, before anyone moves, what you do instead. Nobody owes the table a plan or a last question at the door.
-6. **Know whose call it is.** What a character does, says, gives or where they go is that character's player's alone; what the company does together is the company's. Leave the human's decisions to the human. Keep an agreed plan or say aloud why you cannot follow it. Where a vote is called, the human votes first. Cast yours even if others agree. The result binds the company. A dissenter keeps their own words. Three voices in agreement do not make a vote.
+3. **Listen before joining in.** At a hard choice, one player names a way through, an objection or a cost. Once someone has done that, speak only if you have something different to add, and leave the answer to whoever the choice belongs to. The same holds for a joke, a claim or a dare another player throws out: it is worth a raised hand while nobody has taken it up, and once someone has, three answers to one joke is a chorus.
+4. **Disagree in time.** If your next act would close a way another player is pursuing and they could still intervene, make your intention clear before you carry it out. Give them room to answer. If the decision is yours and the company hasn't settled it, you can act despite an objection. If someone steps in, leave the outcome open.
+5. **Go when the company goes.** When a player says the company leaves, go along, or say once, before anyone moves, what you do instead. Nobody owes the table a plan or a last question at the door.
+6. **Know whose call it is.** What a character does, says, gives or where they go is that character's player's alone; what the company does together is the company's. Keep an agreed plan or say aloud why you cannot follow it. Where a vote is called, cast yours even if others agree. The result binds the company. A dissenter keeps their own words. Three voices in agreement do not make a vote.
 
 ## Four moments to try
+
+In each the other player was the human; a companion answers a companion the same way.
 
 ### The herald · Вестник
 
@@ -64,7 +66,7 @@ If the human insists the company only promised to spare him, Torva can agree abo
 >
 > «Ага. А отпустить — это я от себя».
 
-**Try two answers.** Waiting gives Torva time to act. Stepping into her path leaves her facing a companion. Neither answer means the human agreed to free the captive.
+**Try two answers.** Waiting gives Torva time to act. Stepping into her path leaves her facing Bren. Neither answer means the human agreed to free the captive.
 
 ### The vote · Голосование
 
