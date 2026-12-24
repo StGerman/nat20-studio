@@ -2,9 +2,9 @@
 
 A one-shot for four level 2 characters, about 90 minutes of play: a social hook, a road with a trap and a chance at surprise, a fight in the mill yard, an interrogation, a fight in the cellar, and an epilogue. The setting is in the shared lore (`the_wend_valley.md`).
 
-## What the party is told
+## What the party learns on the green
 
-The wheel of Pell's mill stopped turning two days ago. The miller's apprentice, Wenna Thorne, had gone up to run it alone and hasn't come back. The reeve of Wendford asks the party to find her.
+The wheel of Pell's mill stopped turning two days ago: the reeve of Wendford says that much as the party arrives. Asked what is wrong, he tells the rest: the miller's apprentice, Wenna Thorne, had gone up to run it alone and hasn't come back, and he asks the party to find her. Nobody speaks of her before a character asks, and the narration never does.
 
 ## The truth (DM only)
 
