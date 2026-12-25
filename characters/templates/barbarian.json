@@ -1,5 +1,5 @@
 {
-  "_comment": "The Barbarian's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Strength first and Constitution next, a Soldier, the Explorer's Pack's 10 Torches and 2 flasks of Oil, one Potion of Healing.",
+  "_comment": "The Barbarian's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Strength first and Constitution next, a Soldier, the SRD's Explorer's Pack, the Soldier's gear, one Potion of Healing. The money is the trade's 15 GP and the Soldier's 14 (CHR-30).",
   "trade": "barbarian",
   "hero": {
     "id": "template_barbarian",
@@ -35,19 +35,43 @@
     ],
     "equipment": [
       {
-        "item": "nat20_core::item.torch",
-        "quantity": 10
-      },
-      {
-        "item": "nat20_core::item.oil",
-        "quantity": 2
+        "item": "nat20_core::item.explorers_pack",
+        "quantity": 1
       },
       {
         "item": "nat20_core::item.potion_of_healing",
         "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.spear",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.shortbow",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.arrows",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.gaming_set_dice",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.healers_kit",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.quiver",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.travelers_clothes",
+        "quantity": 1
       }
     ],
-    "money": "15 GP"
+    "money": "29 GP"
   },
   "arms": [
     {

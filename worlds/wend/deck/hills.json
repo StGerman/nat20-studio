@@ -58,6 +58,7 @@
             "target": "caravan",
             "text": "Part of the track has slid down the hillside in the night. There is room for the wagon, just, if the team keeps its head.",
             "text_ru": "За ночь кусок тропы сполз по склону. Фургон пройдёт, впритык, если упряжка не испугается.",
+            "note": "Food lost off the track is the wagon's rations; nobody's own pack gets lighter.",
             "owner_pick": "lead",
             "choices": [
                 {
@@ -202,7 +203,7 @@
                     ]
                 }
             ],
-            "note": "The same band, hungrier. A goblin who drops its spear has yielded, and the valley will hear how the Blades treated it. Food thrown to them is a way of speaking: they take it and go. The goblins come down the track from ahead, and whoever rides with the wagon is in the fight: the team but its last horse, the Merchant, Tam and the dog if they ride. Tell a wound only for a creature in the fight's list."
+            "note": "The same band, hungrier. A goblin who drops its spear has yielded, and the valley will hear how the Blades treated it. Food thrown to them is a way of speaking: they take it and go. The sack is the wagon's rations; nobody's own pack gets lighter. The goblins come down the track from ahead, and whoever rides with the wagon is in the fight: the team but its last horse, the Merchant, Tam and the dog if they ride. Tell a wound only for a creature in the fight's list."
         },
         {
             "id": "peddler",
@@ -216,8 +217,8 @@
             "choices": [
                 {
                     "id": "share",
-                    "text": "Share your food and listen.",
-                    "text_ru": "Поделиться едой и послушать.",
+                    "text": "Share food from the wagon and listen.",
+                    "text_ru": "Поделиться едой из фургона и послушать.",
                     "keeps": [
                         "bread_shared"
                     ],
@@ -257,7 +258,7 @@
                     ]
                 }
             ],
-            "note": "Tobin, named once met: a battle-mage's assistant in the lord's border war, the war the Undersigned fought in; his spells mostly fizzle. Fed, he tells of two men with cudgels at the Millbeck bridge taking a toll the reeve never set, and says it like a man who has seen it before. He is the valley's loudest carrier: what is done in front of him reaches the fair. Turned away, he tells Wendford the Undersigned would not spare a crust. Joke: he sells a charm against goblins and admits it has never been tested."
+            "note": "Tobin, named once met: a battle-mage's assistant in the lord's border war, the war the Undersigned fought in; his spells mostly fizzle. Fed, he tells of two men with cudgels at the Millbeck bridge taking a toll the reeve never set, and says it like a man who has seen it before. He is the valley's loudest carrier: what is done in front of him reaches the fair. Turned away, he tells Wendford the Undersigned would not spare a crust. What he eats is from the wagon's rations; nobody's own pack gets lighter. Joke: he sells a charm against goblins and admits it has never been tested."
         },
         {
             "id": "boy_on_tailboard",
@@ -270,7 +271,7 @@
             "once": true,
             "text": "A mile down the track the roadfolk boy from last night is sitting on the wagon's tailboard as if he had been hired. He wants to see the fair, to get a sword, and to learn from the one Blade he has picked.",
             "text_ru": "Милей дальше на задке фургона обнаруживается вчерашний мальчишка из дорожного люда: сидит, будто его тоже наняли. Он хочет на ярмарку, хочет меч и хочет учиться у того наёмника, которого сам выбрал.",
-            "note": "Tam Corrin, about ten, Bel's son. A consequence on the young. Bren speaks first: another mouth and no pay. Tam has already named the near horse, and the name is wrong. If he is told to go home and does not go, he follows the wagon at a distance and thinks nobody sees him.",
+            "note": "Tam Corrin, about ten, Bel's son. A consequence on the young. Bren speaks first: another mouth and no pay. Tam has already named the near horse, and the name is wrong. If he is told to go home and does not go, he follows the wagon at a distance and thinks nobody sees him. On the wagon he eats the wagon's rations; nobody's own pack gets lighter.",
             "choices": [
                 {
                     "id": "ride",
@@ -350,7 +351,7 @@
             "target": "blades",
             "text": "An old woman the hill folk call the bog-wife sits on the milestone where the track skirts the moss, a basket of knotted charms on her knees and a crow on her shoulder. She asks each traveller for a crust, a coin or a true word, and pays in charms.",
             "text_ru": "Там, где тропа огибает торфяник, на верстовом камне сидит старуха, которую в холмах зовут болотной бабкой. На коленях у неё корзина узелковых оберегов, на плече ворона. С каждого путника она просит корку, монету или правдивое слово и платит оберегами.",
-            "note": "Mother Sedge, the bog-wife. She talks only to Gwyn the shepherd, so what the Blades do here reaches the Highsteads and nobody else. The charm is a knot of rowan and red thread. For a true word she asks the human's character first, and says one true thing back about the road. If they walk past, her crow follows the wagon for a mile. Kit has a true word ready, about himself; Ilsa thinks the charm is nonsense and says so politely.",
+            "note": "Mother Sedge, the bog-wife. She talks only to Gwyn the shepherd, so what the Blades do here reaches the Highsteads and nobody else. The charm is a knot of rowan and red thread. For a true word she asks the human's character first, and says one true thing back about the road. The bread is from the wagon's rations; nobody's own pack gets lighter. If they walk past, her crow follows the wagon for a mile. Kit has a true word ready, about himself; Ilsa thinks the charm is nonsense and says so politely.",
             "choices": [
                 {
                     "id": "bread",

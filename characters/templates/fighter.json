@@ -1,5 +1,5 @@
 {
-  "_comment": "The Fighter's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Strength first, a Soldier, Defense, the Explorer's Pack's 10 Torches and 2 flasks of Oil, and one Potion of Healing as every hero carries.",
+  "_comment": "The Fighter's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Strength first, a Soldier, Defense, the SRD's Dungeoneer's Pack, the Soldier's gear, and one Potion of Healing as every hero carries. The money is the trade's 10 GP and the Soldier's 14 (CHR-30).",
   "trade": "fighter",
   "hero": {
     "id": "template_fighter",
@@ -33,19 +33,43 @@
     "recommended": [],
     "equipment": [
       {
-        "item": "nat20_core::item.torch",
-        "quantity": 10
-      },
-      {
-        "item": "nat20_core::item.oil",
-        "quantity": 2
+        "item": "nat20_core::item.dungeoneers_pack",
+        "quantity": 1
       },
       {
         "item": "nat20_core::item.potion_of_healing",
         "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.spear",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.shortbow",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.arrows",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.gaming_set_dice",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.healers_kit",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.quiver",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.travelers_clothes",
+        "quantity": 1
       }
     ],
-    "money": "10 GP"
+    "money": "24 GP"
   },
   "arms": [
     {
@@ -101,6 +125,14 @@
           "item": "nat20_core::item.shortsword",
           "quantity": 1,
           "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.arrows",
+          "quantity": 1
+        },
+        {
+          "item": "nat20_core::item.quiver",
+          "quantity": 1
         }
       ]
     }

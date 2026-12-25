@@ -1,5 +1,5 @@
 {
-  "_comment": "The Cleric's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Wisdom first, an Acolyte, Protector, the Priest's Pack's Lamp, one Potion of Healing.",
+  "_comment": "The Cleric's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Wisdom first, an Acolyte, Protector, the SRD's Priest's Pack and Holy Symbol, the Acolyte's gear, one Potion of Healing. The money is the trade's 7 GP and the Acolyte's 8 (CHR-30).",
   "trade": "cleric",
   "hero": {
     "id": "template_cleric",
@@ -82,15 +82,39 @@
     ],
     "equipment": [
       {
-        "item": "nat20_core::item.lamp",
+        "item": "nat20_core::item.priests_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.holy_symbol_emblem",
         "quantity": 1
       },
       {
         "item": "nat20_core::item.potion_of_healing",
         "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.calligraphers_supplies",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.book",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.holy_symbol_amulet",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.parchment",
+        "quantity": 10
+      },
+      {
+        "item": "nat20_core::item.robe",
+        "quantity": 1
       }
     ],
-    "money": "7 GP"
+    "money": "15 GP"
   },
   "arms": [
     {

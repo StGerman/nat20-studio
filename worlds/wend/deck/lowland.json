@@ -83,7 +83,7 @@
                     ]
                 }
             ],
-            "note": "Gwyn's sheepdog from the Highsteads, gone after her strays; Gwyn wants it back. It answers to a whistle nobody at the table knows.",
+            "note": "Gwyn's sheepdog from the Highsteads, gone after her strays; Gwyn wants it back. It answers to a whistle nobody at the table knows. The crust is from the wagon's rations; nobody's own pack gets lighter.",
             "unless": ["gwyns_dog_dead", "fed_gwyns_dog"]
         },
         {
@@ -140,7 +140,7 @@
                     ]
                 }
             ],
-            "note": "Nothing is out there, or something small and hungry is; the DM never says which. If the Blades have Sedge's charm, Ilsa still says it is nonsense, and lies down nearest to it."
+            "note": "Nothing is out there, or something small and hungry is; the DM never says which. If the Blades have Sedge's charm, Ilsa still says it is nonsense, and lies down nearest to it. Food gone in the night is the wagon's rations; nobody's own pack gets lighter."
         },
         {
             "id": "night_wolves",
