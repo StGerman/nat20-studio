@@ -146,6 +146,8 @@
 | Писала Ильза. | Written by Ilsa. |
 | Писал Кит. | Written by Kit. |
 
+| Нижеподписавшийся, но не из Нижеподписавшихся. (старший возчик) | Undersigned, but not one of the Undersigned. (the eldest carter) |
+
 ## Scene 7: the empty bridge
 
 | Русский | English |
@@ -162,4 +164,3 @@
 | Дорогу показать. | To give directions. |
 | Я ж тебя первый раз видел. | I’d only just met you. |
 | Ох, садитесь. Мне вам столько надо рассказать. Давайте вы первые. | Oh, sit down. I’ve got so much to tell you. You go first. |
-| Нижеподписавшийся, но не из Нижеподписавшихся. | Undersigned, but not one of the Undersigned. |

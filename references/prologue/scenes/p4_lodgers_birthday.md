@@ -2,7 +2,8 @@
 place: halfway_yard
 title: The birthday
 title_ru: День рождения
-here: [hannah, the_lodger, edna, jessa]
+light: dim
+here: [hannah, edna, jessa]
 endings:
   - id: midwend_returned_both
     xp: 100
@@ -55,7 +56,7 @@ At the open mouth of the dragon the knight takes a bow. The helmet falls off. Th
 - After an afternoon settlement in the yard scene, skip the cut and the fight. At dusk the audience sees the trick, the bed rolls up and the wooden sword dents unbroken cloth. Leave the timing of the death to the human. Close on the settlement in the Narrator’s notes.
 - In the evening encounter get to the cut in the next breath unless the human intervenes earlier. Inside the tail, give them this much before the choice.
 
-> Between your boots and the next pair there’s a goblin squatting on a sack. Nobody in here has room to turn round. A long red darn runs down it. He’s trying to get the sack out under the hem. He’s kneeling on the hem.
+> Between your boots and the next pair there’s a goblin squatting on a sack. A long red darn runs down it. Nobody in here has room to turn round. He’s trying to get the sack out under the hem. He’s kneeling on the hem.
 >
 > The wooden sword pokes a dent in the cloth. A handspan lower, the cloth gathers into a pinch beside your elbow. A steel blade slits it neatly upwards.
 >
@@ -98,4 +99,4 @@ At the open mouth of the dragon the knight takes a bow. The helmet falls off. Th
 
 **Nearby at the close.** Edna, Hannah and Jessa with the company by the cart for the settlement. On defeat Edna is at the wheel, Hannah by the bed and Jessa on the stable side of the wagon.
 
-**Next.** The lantern is `p5_crown_and_lantern`. After `midwend_yard_lost` the prologue ends.
+**Next.** The lantern is `p5_crown_and_lantern`. After `midwend_yard_lost` the prologue ends and the Mill's Scene 1 opens, where Edna reads it at the well.

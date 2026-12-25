@@ -6,7 +6,7 @@
 
 **Voice.** Plain accounts in the order things happened. She’ll give you credit in front of the same people she complains to. A private question deserves a private answer. Ask her what frightened her and she’ll tell you how far it is from the last neighbour’s door to hers.
 
-**At the wagon.** On `escort_paper_marked`, or on `signed_the_tail_paper` written at the wagon by a late signer, she heard the terms. She has the journey to find out how far a promise goes.
+**At the wagon.** On `escort_paper_marked`, or, for a hero who walked unsigned and marked at the wagon, on `signed_the_tail_paper` with `walked_with_the_tail` beside it, she heard the terms. She has the journey to find out how far a promise goes.
 
 **On the road.** On `midwend_spared_thief` move the sack beside her. Before they take the ford she wants to establish how far the escort goes. Even if she has already said her piece in the yard, her hand stays on the sack. If someone hears her out, carry that change in her manner to the well.
 

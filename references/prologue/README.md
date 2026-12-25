@@ -31,12 +31,13 @@ Every ending pays its XP when the scene closes; a scene closed without a deed (s
 | p5 | `claimed_the_lodger`, `bought_the_lodger`, `words_said_over_the_lodger`, `lodger_crowned_again` | 50 |
 | p6 | `escort_paper_marked`, `joined_at_the_wagon` (writes `signed_the_tail_paper`) | 50 |
 
-That is 300 XP from the story, level 2, before the fight's own XP. A lost yard ends the prologue early: what a hero who arrives at Wendford short of level 2 gets is owed to Lev (design §6.4).
+That is 300 XP from the story, level 2, before the fight's own XP. A lost yard ends the prologue early, at 100 or 200 XP: what that hero gets on the way to Wendford is not designed yet (owed to Lev).
 
 ## What a playable pack still needs
 
 - **Places with plans.** `cork_outer_quay`, `wendmouth_quay_gate` and `halfway_yard` in `worlds/wend/places/`, each with day light, day dark and night light plans (MAP-56). That is a drawing round with Stas. `river_road` exists.
-- **People.** Hannah, Edna, Jessa, the Lodger, the watchman (`quay_watchman`), the boy (`harbourmasters_boy`), the boatman and the owner of the show in `npcs.json`, under the ids the headers' `here` names, with what each remembers; Hannah's compass cell.
+- **People.** Hannah, Edna, Jessa, the Lodger, the watchman (`quay_watchman`), the boy (`harbourmasters_boy`), the boatman and the owner of the show in `npcs.json`, the ones the headers' `here` lists under those ids, with what each remembers; Hannah's compass cell.
 - **The pack.** An `adventure.json` (format 2) listing these seven scenes, with stat blocks for one Goblin Warrior and two Goblin Minions, the ledger holders (Hannah's book, the Lodger's page, Jessa's line), and `nat20-dev pack places` output.
 - **Readers of the deeds.** Edna's lines at the well in the Mill's Scene 1 (her page lists them); a prologue note per route on each companion's card; the Midwend stop in *The Way Back*, where Hannah reads what the hero told her, how the yard was settled and what became of the Lodger (his four deeds). A hero who never signed anything after the prologue: nothing reads that yet.
-- **One deed per ending.** An ending remembers one deed, so a late signer's `joined_at_the_wagon` writes `signed_the_tail_paper` (Stas's D1) and not `escort_paper_marked`. Every reader of the escort marker also takes a `signed_the_tail_paper` written at the wagon (Edna's page does).
+- **One deed per ending.** An ending remembers one deed, so a late signer's `joined_at_the_wagon` writes `signed_the_tail_paper` (Stas's D1) and not `escort_paper_marked`. A reader of the escort marker also takes `signed_the_tail_paper` with `walked_with_the_tail` beside it, the only way a hero holds both (Edna's page does).
+- **In nat20-table.** The Narrator has no tool yet to close a scene on a named ending (the engine's `end_scene{ending}` exists; MAP-58 owes the tool). `pack/deeds.rs` does not yet count `endings[].remember` as a deed's writer, so the first `remembers` on these deeds fails the deed check until it does. Each person under `here` needs a `stat_blocks` entry to be placed. The Lodger is not under `here`: he is a body on a bed, not a creature.
