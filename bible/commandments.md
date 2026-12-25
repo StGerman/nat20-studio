@@ -67,6 +67,7 @@ Placing a person:
 20. **No roll for consent.** No roll decides what a player's character believes or agrees to, a companion's included.
 21. **A false claim is checked.** What a character claims to be is checked when it is not true of the character, and never when it is.
 22. **Held to their own words.** A character is held to the words they swore, never to what their calling is supposed to be.
+23. **More than one way out.** Every scene names at least two ways to leave it, to different places or endings, and where the scene asks the party for something, one of them is saying no.
 
 **The measure**
 
