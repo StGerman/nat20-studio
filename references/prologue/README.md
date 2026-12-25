@@ -1,0 +1,42 @@
+# The prologue: from Cork Island to Wendford green
+
+The new hero's first hour, before *The Silent Mill*: the outer quay, the quay gate at Saltmouth, the Halfway inn at Midwend with the Lodger's birthday, the wagon, and the road to Wendford told. Written by Astra (two passes, 2026-12-24 and 12-25), read by Zoya and Vera, with Stas's answers folded in. The rules it follows are nat20-table `docs/design/creation-and-prologue-design.md` §6 and decision 0149.
+
+These files are a working reference: the game does not load `references/`. They are written in the text-scene format (`scenarios/README.md`, "A scene that is text") so that they can move into a pack as they are.
+
+## Files
+
+| File | What |
+|---|---|
+| `scenes/p1_outer_quay.md` | Cork Island, the boy with the tube, passage for two |
+| `scenes/p2_quay_gate.md` | The watchman's sheet, the dragon short of a tail, the paper: `signed_the_tail_paper` or `walked_with_the_tail` |
+| `scenes/p3_halfway_yard.md` | Noon at the Halfway, rehearsal, Hannah's question; a daylight fight if the thief is caught early |
+| `scenes/p4_lodgers_birthday.md` | Dusk, the show, the cut, the fight in the yard, the settlement |
+| `scenes/p5_crown_and_lantern.md` | The lantern, a good look at the Lodger, his page in the book |
+| `scenes/p6_at_the_wagon.md` | The escort paper, the hero's place above the marks, short rest |
+| `scenes/p7_wendford_road.md` | Two days told, the footbridge and the ford, Wendford green |
+| `npcs/` | Hannah, Edna, Jessa and the Lodger |
+| `lines.ru-en.md` | Chosen lines in Russian and English |
+| `sample-tilda-first-hour.en.md` | One player's hour (Tilda, a human cleric), for the feel |
+
+## Endings and story XP
+
+Every ending pays its XP when the scene closes; a scene closed without a deed (silence at Hannah's bar) still pays.
+
+| Scene | Endings | XP |
+|---|---|---|
+| p2 | `signed_the_tail_paper`, `walked_with_the_tail` | 50 |
+| p3 | `told_hannah_never_saw_you`, `told_hannah_she_may_say`, `told_hannah_say_nothing`, `hannah_left_unanswered` (no deed), `yard_lost_by_day` (writes `midwend_yard_lost`) | 50 |
+| p4 | `midwend_returned_both`, `midwend_spared_thief`, `midwend_bought_rye`, `midwend_rye_owed`, `midwend_rye_returned`, `midwend_show_over`, `midwend_yard_lost` | 100 |
+| p5 | `claimed_the_lodger`, `bought_the_lodger`, `words_said_over_the_lodger`, `lodger_crowned_again` | 50 |
+| p6 | `escort_paper_marked`, `joined_at_the_wagon` (writes `signed_the_tail_paper`) | 50 |
+
+That is 300 XP from the story, level 2, before the fight's own XP. A lost yard ends the prologue early: what a hero who arrives at Wendford short of level 2 gets is owed to Lev (design §6.4).
+
+## What a playable pack still needs
+
+- **Places with plans.** `cork_outer_quay`, `wendmouth_quay_gate` and `halfway_yard` in `worlds/wend/places/`, each with day light, day dark and night light plans (MAP-56). That is a drawing round with Stas. `river_road` exists.
+- **People.** Hannah, Edna, Jessa, the Lodger, the watchman, the boy, the boatman and the owner of the show in `npcs.json`, with what each remembers; Hannah's compass cell.
+- **The pack.** An `adventure.json` (format 2) listing these seven scenes, with stat blocks for one Goblin Warrior and two Goblin Minions, the ledger holders (Hannah's book, the Lodger's page, Jessa's line), and `nat20-dev pack places` output.
+- **Readers of the deeds.** Edna's lines at the well in the Mill's Scene 1 (her page lists them); a prologue note per route on each companion's card; the Midwend stop in *The Way Back*, where Hannah reads what the hero told her, how the yard was settled and what became of the Lodger (his four deeds). A hero who never signed anything after the prologue: nothing reads that yet.
+- **One deed per ending.** An ending remembers one deed, so a late signer's `joined_at_the_wagon` writes `signed_the_tail_paper` (Stas's D1) and not `escort_paper_marked`. Every reader of the escort marker also takes a `signed_the_tail_paper` written at the wagon (Edna's page does).

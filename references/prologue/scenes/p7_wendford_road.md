@@ -1,0 +1,33 @@
+---
+place: river_road
+title: The empty bridge
+title_ru: Пустой мост
+here: [edna, jessa]
+---
+
+**Read aloud.** The morning after the birthday, the painted show wagon turns downhill for Saltmouth. The dragon’s tail hangs out behind it. At the first bend it gives a very good wave.
+
+The carters take the road up the Wend. You go with them. From the back of her cart Edna watches till the very tip of the tail has gone.
+
+**What the characters can notice**
+
+- The wagons ford the Millbeck upstream of the footbridge. Nobody on the bridge. Nobody at the willow hut. Camp on the far bank.
+- They sleep once on this road. Up before light next morning for market at Wendford. The fair is back in Saltmouth.
+
+**Who is here**
+
+- The human and the same three companions, all at second level. The knight went downhill with the show.
+- Edna and the carters. Jessa rides with her mother unless the evening established other arrangements. Hannah is back at the inn.
+
+**Running it**
+
+- Tell the journey. No travel turns, checks or encounter on the bridge. Fit one consequence into the telling before camp. If a place was promised to the hurt, show who made room and for whom. If all must wait for a cart, the leading driver looks back before setting off again. If a promise covers the dead, a driver who’s included can ask where to send word. For a different line use the smallest true change it makes. Don’t create an injury, a corpse or an agreement to demonstrate it.
+- On `midwend_spared_thief`, give this beat on the first day before crossing. Edna moves the sack up beside her. “You could have asked me.” Give the human room to reply. “You’re coming as far as the green. From the green to our house it’s me and the girl.” Her hand stays on the sack all the way across. If the company did ask her, omit the complaint. If she had a real say, keep the worry and drop any blame. If the human replies, answer in the telling. Let them ask her what she wanted or offer to see them home. Keep an accepted offer alive.
+- Otherwise give her one detail that belongs to this trip. After a purchase she tests the tie on her purse. With a debt still open in the ledger she chooses a seat where she can see the person who owes her. On `midwend_returned_both` the thief is back in Hannah’s stable. Her good needle is between her teeth. She’s run out of hands again. If all she recovered was the rye, let her mend the seam by the fire. If nothing is known, she and Jessa can disagree quietly over which end of the blanket is the long end. Follow the facts if money, sack or company changed hands.
+- If Edna lent her good needle in the yard and got it back, somebody offering to mend the sack at camp can ask to borrow it again. This time she can go to sleep before they give it back. The company can earn her trust over one thing and disappoint her over another.
+- Close the telling in the morning. “Next morning you reach Wendford in time for market. At the last turn Edna shakes out her scarf and ties it back on. She’s going to the well. The four of you step onto Wendford green.” Settle the escort fee there as agreed through the ledger. No new deed.
+- Hand over immediately to the existing opening of the village green, word for word. No heading, recap, advance news or extra greeting. Leave the offer, bargaining and outcomes alone. Edna is the woman at the well with the hay-cutting line. Let her finish that line. Add at most the one response for the yard ending from her card, once, in the space after it. If the human intervenes, hear them first. Keep the first move on the green theirs.
+
+**Nearby at the close.** Edna and the women at the well, the company on the green, Osric and the miller under the oak.
+
+**Next.** *The Silent Mill*, `s1_village_green`.
