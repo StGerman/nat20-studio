@@ -1,0 +1,39 @@
+---
+place: cork_outer_quay
+title: The outer quay
+title_ru: Внешняя пристань
+---
+
+**Read aloud.** On the outer quay of Cork Island a boy in a green quilted vest comes running out of the tower behind you. He’s got a leather tube under his arm. At the foot of the steps a low boat is taking on wool for Saltmouth.
+
+“Somewhere dry for this one, please.”
+
+The boatman shifts a bale with his foot. There’s just room on the bench under the little roof at the stern.
+
+The boy lays the tube there.
+
+The boatman looks up at you in the rain. “I suppose you’ll want to sit together.”
+
+**What the characters can notice**
+
+- The boy has charcoal all down the side of his little finger. There’s a black smudge on the cap of the tube. The cap comes off.
+- The boat is a lighter. Half a day across the firth on the flood, from the big ships at Cork to the old quay under the town wall. The tower bell is still going when the wind takes the sound away.
+- Use one thing the book has made the human’s own, if it can be seen from here. For someone who washed the drowned across the bay, a bucket going down to the water under the yellow flag. Someone else is carrying it today.
+
+**Who is here**
+
+- The harbourmaster’s boy on the steps. His green quilted vest has lost its bottom popper. He wants the contents of the tube to arrive dry.
+- The boatman, in cracked white rubber boots. He likes being the first to find a passenger work. He likes shouting.
+
+**Running it**
+
+- Leave the first move on the steps. Try “What’s in there that gets a seat?” or “Make room. I’ll keep it dry.” Take anything else the human does. The boatman will shift the wool. A passenger who asks for the tube gets to hold it.
+- The boy answers, “You. I drew you. There’s one where you’re looking at me and one where you’re not.” Use the actual likenesses. If nobody asks, he calls after the boat, “That’s your face in there. Don’t let him sit on it.” Show both portraits if opened. Save the choice for the gate.
+- Without finished portraits the tube holds letters for the quay instead. “Letters. The last lot all stuck together. Everybody knew everybody’s business.” The gate takes delivery and the outline stays in place.
+- Once aboard, the boatman offers a small service. “Anyone waiting for you? I can get word to the quay a good way out.” He takes a big breath to demonstrate. Let the human choose what, if anything, arrives ahead of them. Offer “Call out my trade. I could use the work.” or “Let me get there first.” Take an invented introduction just as seriously. He’ll shout it once, exactly as asked, within earshot of the quay. A confidence stays in the boat. Carry the answer into the landing.
+- If the passenger would rather sleep, let them. If they watch the coast, at Dancers’ Cape the two on the gallows turn together in the wind. The boatman looks down at his boots. Looking up is thought rude. Give the human the space to do as they please.
+- Tell the crossing once. The wool is unloaded at the quay gate that afternoon. The tube reaches the watchman by the hands that actually carried it. No roll, no deed.
+
+**Nearby at the close.** The passenger, the boatman and the watchman unloading at the quay. The boy stayed on Cork Island.
+
+**Next.** The landing at the quay gate is `p2_quay_gate`.
