@@ -20,6 +20,8 @@ Every rule below serves this line. It is the brief for authors and never reaches
 4. **Every people lives by its economy.** Its custom, god, master and prices follow from it. Name who bears the cost of each custom; a custom can outlive the living that made it.
 5. **Every person is right about something, and a decent one can keep a cruelty going for it.** Name what they protect and who pays. There is no good side.
 6. **One detail you remember per person:** an everyday anachronism, never technology. It is cheap and late twentieth century (1970s to 90s), worn or new, plain or stylish: no brand, no lettering, muted, noticed on the second look. It lives in the person's `look`, and a picture draws only that item.
+7. **No borrowed god in a name.** An SRD creature whose name names a god or a power appears without that name.
+8. **A celestial or a fiend is a person.** It appears with someone who profits from it, never as a power's messenger.
 
 ## The compass: placing peoples and persons
 
@@ -45,7 +47,7 @@ Placing a person:
 
 ## Story-space: how the DM tells, and how cards and prose are built
 
-1. **Never a passenger.** Put the human's character in every problem, and settle nothing before they can act.
+1. **Never a passenger.** Put the human's character in every problem, settle nothing before they can act, and take no turn from them without a roll of their own first.
 2. **Give a challenge resistance.** Build each challenge around an obstacle the party can overcome without fighting.
 3. **A choice names the action, never its outcome.**
 4. **The voice.** Tell dark events in few words and let jokes make them bearable.
@@ -68,6 +70,8 @@ Placing a person:
 21. **A false claim is checked.** What a character claims to be is checked when it is not true of the character, and never when it is.
 22. **Held to their own words.** A character is held to the words they swore, never to what their calling is supposed to be.
 23. **More than one way out.** Every scene names at least two ways to leave it, to different places or endings, and where the scene asks the party for something, one of them is saying no.
+24. **Charmed forbids and never compels.** A charmed character is told what they will not do, never what they feel.
+25. **Two kinds at most.** A scene stands at most two kinds of creature that are not persons in one visit.
 
 **The measure**
 
@@ -95,7 +99,7 @@ Lines no story crosses. Most are already law elsewhere and are listed here so an
 6. **The Vera test runs on anything a player will see:** given only that text, a first-time reader can say what is happening and what they could try, without the rules (CLAUDE.md).
 
 7. **A player's progress is never lost.** The party, its deeds, and the world carry over between evenings, losses included: resuming play restores the last settled state (Vera quits at lost progress).
-8. **The DM never acts, speaks, or feels for the human's character.** It narrates what the engine did with what the human chose.
+8. **The DM never acts, speaks, or feels for the human's character,** except to move a body the engine's record marks taken. It narrates what the engine did with what the human chose; a taken body it moves only by the engine's options and only until the fight ends, and it tells that body, never the character's thoughts, feelings or voice (decision 0157).
 9. **We take mechanisms, never characters.** From books and games we borrow how things work, never their people, names, or inventions (Rule 7; Gaiman and Pratchett, 2026-11-06). A work's ideas, lists and findings may be named and cited, told in our own words; its text, tables, examples and art never (decision 0145). A Narrator voice may name a trickster of folklore or an old tale as its prototype, for the stance alone; the figure, its tales and its emblems never enter the telling (Stas, 2026-12-15).
 
 Removed (Stas, 2026-11-12): the child half of guardrail 4, which read "Torture and harm to a child are never shown". A child on the road is not kept safe by the story: a consequence on the young is a real one (decision 0070). Torture stays banned.
@@ -104,6 +108,6 @@ Removed (Stas, 2026-11-07): "no numbers or jargon on screen". The ban was never 
 
 ## Building with them
 
-- **A person:** a short name; one want; the people they speak for; what they are right about, what they protect and who pays; what they would give and what they cannot lose; the customs they hold and one they bend; one detail you remember; whether they can yield.
+- **A person:** a short name, whose first letter nobody else in the same place has; one want; the people they speak for; what they are right about, what they protect and who pays; what they would give and what they cannot lose; the customs they hold and one they bend; one detail you remember; whether they can yield.
 - **A place:** who lives there and by which economy; three details; one thing that changed, arrived from off the map; one problem at the door.
 - **A story:** a change the people cannot see; a problem that resists; a hard choice made half blind, with a cost on every side when offered; a deed the world will read back; a consequence for the young; one thing learned that goes out of date.

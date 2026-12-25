@@ -30,7 +30,7 @@ Report a finding only when the player would meet it at the table, the story woul
 ### Both languages and the words
 
 - A line a player reads exists in English and Russian with the same meaning: flag a missing half, or a translation that changes a choice, a name or an outcome. In Russian the table says «ты» to the player, never «вы» (except to the whole party), and calls the DM «Рассказчик».
-- Places and peoples keep one spelling in each language, as in `lore/the_wend_valley.md` and `worlds/wend/`. Flag a second spelling, a new person whose name starts with the same letter as another in the cast, and a word STYLE.md's table says not to use (such as «купец», «охранник», «выбирать»).
+- Places and peoples keep one spelling in each language, as in `lore/the_wend_valley.md` and `worlds/wend/`. Flag a second spelling, a new person whose name starts with the same letter as another person met in the same place, and a word STYLE.md's table says not to use (such as «купец», «охранник», «выбирать»).
 
 ### Files no one edits by hand
 
