@@ -65,6 +65,8 @@ The measure for every example here is a Vera reading: sample F is the reference 
 
 **22. Held to their own words.** Kit is a paladin, and what he swore is "I'll put my name to everything I do. And I'll answer for everything I put my name to." In the storeroom he promises Snitt his freedom for an answer (`promised_snitt_his_freedom`). Back on the green the question about the goblin goes to Kit, because he gave his word. He wants goblins taken alive because a dead one tells nobody who beat him, and nobody calls that a poor reason for a paladin. *Cut:* «Паладин так не поступает», and a goddess who frowns at a trick that broke no word of his.
 
+**23. More than one way out.** The cellar under the mill: the company fights Gritch for her, or throws him the coin and lets the whole band walk away with the grain, and each way out is written with what the company carries through it. A quiet scene asks for nothing, so nobody has to refuse it (16); it still needs two doors. *Cut:* the green as played on 2026-12-24. The human said no to the reeve, the only way written led to the mill, and the Narrator had nowhere to send him but back to the well.
+
 **The measure.** Two parties can bring Wenna home for the same pay. In one account the reeve wants to know how the herald knew the name. In another the miller takes the speaker aside to talk about his debt. Try swapping the responses. If either fits both runs, check what difference the players made ([paired retelling](../docs/design/witnesses-and-promises.md), Stas, 2026-12-18).
 
 ## Consequence
