@@ -194,7 +194,7 @@ Hannah gets both hands on the foot of the bed and pushes.
 
 Just the bottom of that wheel. You can see the sack, though.
 
-Between your boots and the next pair there’s a goblin squatting on a sack. He must have slid in under the hem while everyone was watching the mouth for the helmet. A long red darn runs down it. He’s trying to get the sack out under the hem. He’s kneeling on the hem.
+Between your boots and the next pair there’s a goblin squatting on a sack. A long red darn runs down it. He must have slid in under the hem while everyone was watching the mouth for the helmet. He’s trying to get the sack out under the hem. He’s kneeling on the hem.
 
 The wooden sword pokes a dent in the cloth. A handspan lower, the canvas puckers beside your left elbow. A steel blade slits it neatly upwards.
 
@@ -214,7 +214,7 @@ Hannah throws her weight back on the footboard. The bed stops a hand short of th
 
 > Turn my shield towards the knife.
 
-He’s quicker. The blade catches your sleeve and the arm inside it. Edna’s on the other side of the cart wheel. White in the face, she shoves a folded cloth through the spokes against the cut. “Here. Hard.”
+He’s quicker. The blade catches your sleeve and the arm inside it. Edna’s on the other side of the cart wheel. White in the face, she shoves a folded cloth through the spokes against the cut. “Press here. Hard.”
 
 Your shield’s between you now. The knife is still right in front of you. Bren steps clear of the fallen head into the gateway. The archer swings his bow round to follow him. There’s a way back behind the cart, past the knife.
 
@@ -372,11 +372,11 @@ This time she goes to sleep before you give it back.
 
 By market morning you’re in Wendford. On the green the carters pay up. Edna heads for the well.
 
-Wendford's green is quiet for a market morning. Women at the well stop talking as you pass. Under the old oak a stout man in a good brown coat waves you over. The big man beside him leans on a crutch, flour worked into his knuckles for good, and keeps looking upriver, where there is only the sound of water. "You'll be the company," the stout man says. "The mill wheel stopped two days ago. Wenna, the miller's apprentice, had gone up that morning to run it, and she has not come home."
+Wendford's green is quiet for a market morning. Women at the well stop talking as you pass. Under the old oak a stout man in a good brown coat waves you over. The big man beside him leans on a crutch, flour worked into his knuckles for good, and keeps looking upriver, where there is only the sound of water. "You'll be the company," the stout man says. "The mill wheel stopped two days ago."
 
-> Who’s paying to bring her home?
+> Who went up to the mill?
 
-The reeve, Osric Hale, offers twenty gold pieces from the common chest, paid when Wenna is home. “It is not my money. That is why I count it twice.”
+The reeve, Osric Hale, tells it: Wenna, the miller's apprentice, went up that morning to run the wheel, and she has not come home. He offers twenty gold pieces from the common chest, paid when Wenna is home. “It is not my money. That is why I count it twice.”
 
 At the well Edna says to her bucket, “My man cuts hay a hundred days for twenty gold, and the reeve pays it for a walk up the lane.”
 

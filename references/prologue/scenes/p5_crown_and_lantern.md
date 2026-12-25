@@ -2,7 +2,8 @@
 place: halfway_yard
 title: A good look
 title_ru: Хорошенько посмотреть
-here: [hannah, the_lodger, jessa]
+light: dim
+here: [hannah, jessa]
 endings:
   - id: claimed_the_lodger
     xp: 50

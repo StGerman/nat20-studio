@@ -11,7 +11,7 @@ The writers' studio of **Fine Print**, an AI-run tabletop role-playing game: the
 | `lore/` | The setting |
 | `bible/` | The storytelling bible: Commandments, Examples, the world's compass, the reference narration |
 | `tools/mapgen/` | The party map's generator (Node and Playwright) |
-| `references/` | Working references the game does not load: every round of the arrivals book's hero doodles |
+| `references/` | Working references the game does not load: every round of the arrivals book's hero doodles, and the prologue's scenes until they become a pack |
 
 History: these folders came from nat20-table with their commits (decision 0127 there). A commit's `(StGerman/nat20-table#N)` names the pull request it was merged in.
 

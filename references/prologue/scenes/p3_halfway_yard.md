@@ -2,7 +2,7 @@
 place: halfway_yard
 title: The Halfway
 title_ru: «На полпути»
-here: [hannah, the_lodger, edna, jessa]
+here: [hannah, edna, jessa]
 endings:
   - id: told_hannah_never_saw_you
     xp: 50
@@ -59,4 +59,4 @@ She leans a little further out to see how long it is.
 
 **Nearby at the close.** At the bar, Hannah and the guest alone. At the cart, Edna and Jessa are beside the rye.
 
-**Next.** Dusk and the show are `p4_lodgers_birthday`. After `yard_lost_by_day` the prologue ends.
+**Next.** Dusk and the show are `p4_lodgers_birthday`. After `yard_lost_by_day` the prologue ends and the Mill's Scene 1 opens, where Edna reads it at the well.

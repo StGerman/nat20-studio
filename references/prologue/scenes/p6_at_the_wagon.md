@@ -4,6 +4,7 @@ title: Room above the marks
 title_ru: Место над подписями
 here: [hannah, edna]
 rest: short
+light: dim
 endings:
   - id: escort_paper_marked
     xp: 50
@@ -34,7 +35,7 @@ Someone inside is explaining that for this to work properly they’re going to n
 **Running it**
 
 - Settle the show from the ledger, including any advance already paid. On `signed_the_tail_paper` even an interrupted show earns a share. On `walked_with_the_tail` there’s no advance or share. Put the original offer beside the escort paper. Read it through again. A new mark joins the company from now on, with no advance and no share of the show. A second refusal stays a refusal: leave the space blank, and the carters write the traveller onto their own paper on a line of their own, beside the Undersigned. The eldest carter blows on the ink. “Undersigned, but not one of the Undersigned.” Give the human a chance to check the pay, go to the kitchen or speak to the knight. If Edna is owed money, she can put out a hand now. Let the debtor answer. Record only an actual payment.
-- Give the party a full quiet hour by the wagon for a short rest after the yard and vigil have closed. Have the engine settle the rest and the human’s advance to second level here, on peaceful and fighting routes alike. The three companions are already there. Use the settled outcome. If the human must choose something, show what they have now and what each available choice will let them do in ordinary words. Wait for their choice. Don’t pick a marked favourite for them or point a new ability at the bed.
+- Give the party a full quiet hour by the wagon for a short rest after the yard and vigil have closed. Have the engine settle the rest here. The advance to second level comes after the scene's ending, once its story XP is paid (see the close below), on peaceful and fighting routes alike. The three companions are already there. Use the settled outcome. If the human must choose something, show what they have now and what each available choice will let them do in ordinary words. Wait for their choice. Don’t pick a marked favourite for them or point a new ability at the bed.
 - If Edna heard someone promise the thief freedom for the sack and saw him handed over after returning it, she asks “What else was he supposed to do besides give the sack back?” Wait for an answer.
 - Read the agreed fee from the ledger where indicated. Use the agreed parties, including any independent escort.
 
@@ -44,6 +45,7 @@ Someone inside is explaining that for this to work properly they’re going to n
 - Hear one real objection or one concrete response. On a seat for the hurt, a carter says “Which of us is moving a load to make room?” If all must stop, Edna asks “Even for a loose shoe?” If nobody in the company is to be sold when they die, the eldest takes his cap off and counts the people by the wagon. “Does that cover the drivers?” Give the question back to the author. No one improves their sentence for them.
 - Write the human’s own final line. The scribe reads the whole agreed paper back including that line, ending “Written by Kit” for a wizard and “Written by Ilsa” otherwise. Read every alteration before a mark. If a term can’t be agreed, offer to keep the human’s words as their own addition, clear about who undertook it. Read that version in full too. A dissenting carter doesn’t acquire an obligation. Let the human decide what they will stand by.
 - Close with `escort_paper_marked` when the escort paper is marked, by the company and the hero or by the company alone. A hero who walked unsigned and marks the tail paper now closes with `joined_at_the_wagon` instead. Keep the exact line, author and agreed scope in the Narrator’s notes until the end of the prologue. Give it a chance to matter on the road.
+- After the ending, open the level-up page: the hero now has the 300 story XP that second level needs. Show what they have now and what each choice lets them do, in ordinary words, as above.
 
 **Nearby at the close.** The travellers, Edna and the carters at the tailboard. The owner is packing the show. Hannah is in the kitchen.
 
