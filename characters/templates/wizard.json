@@ -1,5 +1,5 @@
 {
-  "_comment": "The Wizard's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Intelligence first and Constitution next, a Sage, the Scholar's Pack's Lamp and 10 flasks of Oil, one Potion of Healing.",
+  "_comment": "The Wizard's defaults at level 1 (own-hero design §4.9, CHR-16): the Standard Array with Intelligence first and Constitution next, a Sage, the SRD's Scholar's Pack, Spellbook and Robe, the Sage's gear, one Potion of Healing. The money is the trade's 5 GP and the Sage's 8 (CHR-30).",
   "trade": "wizard",
   "hero": {
     "id": "template_wizard",
@@ -76,19 +76,43 @@
     ],
     "equipment": [
       {
-        "item": "nat20_core::item.lamp",
+        "item": "nat20_core::item.scholars_pack",
         "quantity": 1
       },
       {
-        "item": "nat20_core::item.oil",
-        "quantity": 10
+        "item": "nat20_core::item.spellbook",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.robe",
+        "quantity": 1
       },
       {
         "item": "nat20_core::item.potion_of_healing",
         "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.quarterstaff",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.calligraphers_supplies",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.book",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.parchment",
+        "quantity": 8
+      },
+      {
+        "item": "nat20_core::item.robe",
+        "quantity": 1
       }
     ],
-    "money": "5 GP"
+    "money": "13 GP"
   },
   "arms": [
     {
