@@ -36,7 +36,7 @@ That is 300 XP from the story, level 2, before the fight's own XP. A lost yard e
 ## What a playable pack still needs
 
 - **Places with plans.** `cork_outer_quay`, `wendmouth_quay_gate` and `halfway_yard` in `worlds/wend/places/`, each with day light, day dark and night light plans (MAP-56). That is a drawing round with Stas. `river_road` exists.
-- **People.** Hannah, Edna, Jessa, the Lodger, the watchman, the boy, the boatman and the owner of the show in `npcs.json`, with what each remembers; Hannah's compass cell.
+- **People.** Hannah, Edna, Jessa, the Lodger, the watchman (`quay_watchman`), the boy (`harbourmasters_boy`), the boatman and the owner of the show in `npcs.json`, under the ids the headers' `here` names, with what each remembers; Hannah's compass cell.
 - **The pack.** An `adventure.json` (format 2) listing these seven scenes, with stat blocks for one Goblin Warrior and two Goblin Minions, the ledger holders (Hannah's book, the Lodger's page, Jessa's line), and `nat20-dev pack places` output.
 - **Readers of the deeds.** Edna's lines at the well in the Mill's Scene 1 (her page lists them); a prologue note per route on each companion's card; the Midwend stop in *The Way Back*, where Hannah reads what the hero told her, how the yard was settled and what became of the Lodger (his four deeds). A hero who never signed anything after the prologue: nothing reads that yet.
 - **One deed per ending.** An ending remembers one deed, so a late signer's `joined_at_the_wagon` writes `signed_the_tail_paper` (Stas's D1) and not `escort_paper_marked`. Every reader of the escort marker also takes a `signed_the_tail_paper` written at the wagon (Edna's page does).

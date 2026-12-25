@@ -2,6 +2,7 @@
 place: cork_outer_quay
 title: The outer quay
 title_ru: Внешняя пристань
+here: [harbourmasters_boy, boatman]
 ---
 
 **Read aloud.** On the outer quay of Cork Island a boy in a green quilted vest comes running out of the tower behind you. He’s got a leather tube under his arm. At the foot of the steps a low boat is taking on wool for Saltmouth.
