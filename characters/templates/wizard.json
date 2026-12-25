@@ -114,6 +114,16 @@
     ],
     "money": "13 GP"
   },
+  "level_two_skills": {
+    "nat20_core::effect.wizard.scholar": [
+      "arcana",
+      "investigation",
+      "history",
+      "religion",
+      "nature",
+      "medicine"
+    ]
+  },
   "arms": [
     {
       "id": "quarterstaff",
