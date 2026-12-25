@@ -2,6 +2,7 @@
 place: wendmouth_quay_gate
 title: The back end of a dragon
 title_ru: Задняя часть дракона
+here: [quay_watchman]
 endings:
   - id: signed_the_tail_paper
     xp: 50
