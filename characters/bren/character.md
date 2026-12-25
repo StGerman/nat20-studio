@@ -9,7 +9,7 @@ look_ru: "Сержант в кольчуге, с длинным мечом и щ
 
 # Bren
 
-The company's sergeant, a Human Fighter in chain mail with a longsword and shield. This card is for an AI playing Bren; a human in Bren's seat plays Bren their own way.
+The company's sergeant, a Human Fighter in chain mail with a longsword and shield.
 
 ## Goal
 

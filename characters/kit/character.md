@@ -11,7 +11,7 @@ look_ru: "Стройный молодой человек в начищенной
 
 # Kit
 
-A young Human Paladin in chain mail with a longsword and shield, who is sure he is living the first chapter of a great biography. So far there is enough material for about six pages. This card is for an AI playing Kit; a human in Kit's seat plays Kit their own way.
+A young Human Paladin in chain mail with a longsword and shield, who is sure he is living the first chapter of a great biography. So far there is enough material for about six pages.
 
 ## Before
 
