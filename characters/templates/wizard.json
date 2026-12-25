@@ -66,6 +66,14 @@
         ]
       },
       {
+        "_comment": "Level 2, Scholar: Expertise in Arcana, which the Sage gives.",
+        "level": 2,
+        "prompt_id": "choice.skills",
+        "picks": [
+          "arcana"
+        ]
+      },
+      {
         "_comment": "Level 3: Scorching Ray, an evocation for an Evoker.",
         "level": 3,
         "prompt_id": "choice.spells",
