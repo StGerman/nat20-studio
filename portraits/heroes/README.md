@@ -12,6 +12,8 @@ at the quay gate.
   code's dark ink on a transparent ground. It stands in the middle of the table's round code on the Mac
   (nat20-app), which is dark on light on both pages, so there is one of each. `heads.tsv` says where
   each head is on its 396 px figure (the circle's centre and radius); a new figure owes a row.
+  `head/bren.webp` is a copy: Bren's card names no pronouns, so there is a head by that name (`OWN` in
+  `bake.py`), the one the portrait shows.
 - The table picks the file from what the book holds and names both to the seat; the seat fetches
   them by the art route (`heroes/<theme>/<file>`).
 - People: `human`, `halfling`, `dwarf`, `gnome`, `elf`, `orc`, `goliath`, `dragonborn`, `tiefling`,
