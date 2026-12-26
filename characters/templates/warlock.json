@@ -1,0 +1,231 @@
+{
+  "_comment": "The Warlock's defaults at level 1 (own-hero design §4.9, CHR-28): the Standard Array with Charisma first and Dexterity next, an Acolyte, the one background here that adds to Charisma, the SRD's Scholar's Pack, Arcane Focus and Leather Armor, the Acolyte's gear, one Potion of Healing. The money is the trade's 15 GP and the Acolyte's 8. The clerk does not pick the cantrips: Agonizing Blast of level 2 stands on Eldritch Blast.",
+  "trade": "warlock",
+  "hero": {
+    "id": "template_warlock",
+    "name": "Warlock",
+    "species": "nat20_core::species.human",
+    "background": "nat20_core::background.acolyte",
+    "class": "nat20_core::class.warlock",
+    "level": 1,
+    "ability_scores": {
+      "strength": 8,
+      "dexterity": 14,
+      "constitution": 13,
+      "intelligence": 10,
+      "wisdom": 12,
+      "charisma": 15,
+      "plus_2": "charisma",
+      "plus_1": "wisdom"
+    },
+    "choices": [
+      {
+        "prompt_id": "choice.cantrips",
+        "picks": [
+          "nat20_core::spell.eldritch_blast",
+          "nat20_core::spell.minor_illusion"
+        ]
+      },
+      {
+        "_comment": "Level 1 knows two.",
+        "prompt_id": "choice.spells",
+        "picks": [
+          "nat20_core::spell.hex",
+          "nat20_core::spell.hellish_rebuke"
+        ]
+      },
+      {
+        "_comment": "Eldritch Mind keeps Hex up when a blow lands.",
+        "prompt_id": "choice.warlock.eldritch_invocations",
+        "picks": [
+          "nat20_core::feat.warlock.invocation.eldritch_mind"
+        ]
+      },
+      {
+        "_comment": "The Acolyte's Magic Initiate (Cleric), Wisdom: Healing Word gets a fallen friend up once a day.",
+        "prompt_id": "choice.magic_initiate.cleric.cantrips",
+        "picks": [
+          "nat20_core::spell.thaumaturgy",
+          "nat20_core::spell.mending"
+        ]
+      },
+      {
+        "prompt_id": "choice.magic_initiate.cleric.spell",
+        "picks": [
+          "nat20_core::spell.healing_word"
+        ]
+      }
+    ],
+    "skills": [
+      "arcana",
+      "deception"
+    ],
+    "recommended": [
+      {
+        "_comment": "Level 2 knows a third.",
+        "level": 2,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "hideous_laughter"
+        ]
+      },
+      {
+        "_comment": "Level 2: Agonizing Blast adds Charisma to every beam; Fiendish Vigor gives False Life at will.",
+        "level": 2,
+        "prompt_id": "choice.warlock.eldritch_invocations",
+        "picks": [
+          "agonizing_blast_eldritch_blast",
+          "fiendish_vigor"
+        ]
+      },
+      {
+        "_comment": "Level 3: Misty Step; Burning Hands, Command, Scorching Ray and Suggestion come with the patron.",
+        "level": 3,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "misty_step"
+        ]
+      },
+      {
+        "_comment": "Level 4: Mage Hand.",
+        "level": 4,
+        "prompt_id": "choice.cantrips",
+        "picks": [
+          "mage_hand"
+        ]
+      },
+      {
+        "_comment": "Level 4: Mirror Image, which needs no concentration beside Hex.",
+        "level": 4,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "mirror_image"
+        ]
+      }
+    ],
+    "equipment": [
+      {
+        "item": "nat20_core::item.scholars_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.arcane_focus_orb",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.potion_of_healing",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.calligraphers_supplies",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.book",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.holy_symbol_amulet",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.parchment",
+        "quantity": 10
+      },
+      {
+        "item": "nat20_core::item.robe",
+        "quantity": 1
+      }
+    ],
+    "money": "23 GP"
+  },
+  "arms": [
+    {
+      "id": "daggers",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "sickle",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.sickle",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        }
+      ]
+    },
+    {
+      "id": "quarterstaff",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.quarterstaff",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        }
+      ]
+    }
+  ],
+  "open": {
+    "_comment": "What the clerk may pick at level 1 (AGT-183, design §4.9): each list is SRD 5.2.1 and in core, the class skills less the background's, the class spells less the Magic Initiate ones the template keeps.",
+    "ability": "charisma",
+    "background_abilities": [
+      "charisma",
+      "intelligence",
+      "wisdom"
+    ],
+    "background_skills": [
+      "insight",
+      "religion"
+    ],
+    "skills": {
+      "count": 2,
+      "from": [
+        "arcana",
+        "deception",
+        "history",
+        "intimidation",
+        "investigation",
+        "nature"
+      ]
+    },
+    "choices": {
+      "choice.spells": {
+        "count": 2,
+        "from": [
+          "nat20_core::spell.bane",
+          "nat20_core::spell.charm_person",
+          "nat20_core::spell.expeditious_retreat",
+          "nat20_core::spell.hellish_rebuke",
+          "nat20_core::spell.hex",
+          "nat20_core::spell.hideous_laughter",
+          "nat20_core::spell.protection_from_evil_and_good"
+        ]
+      }
+    }
+  }
+}
