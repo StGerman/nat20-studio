@@ -8,6 +8,10 @@ at the quay gate.
 - `light/<people>-<he|she>-<look>.webp`, `dark/…`: the same figure in the light page's and the dark
   page's `ink-2`, on a transparent ground, 396 px high (132 pt at the phone's 3x). The page tints
   nothing, as with the chapter drawings (`worlds/wend/chapter/`).
+- `head/<people>-<he|she>-<look>.webp`: the same hero's head and shoulders in a circle, 320 px, in the
+  code's dark ink on a transparent ground. It stands in the middle of the table's round code on the Mac
+  (nat20-app), which is dark on light on both pages, so there is one of each. `heads.tsv` says where
+  each head is on its 396 px figure (the circle's centre and radius); a new figure owes a row.
 - The table picks the file from what the book holds and names both to the seat; the seat fetches
   them by the art route (`heroes/<theme>/<file>`).
 - People: `human`, `halfling`, `dwarf`, `gnome`, `elf`, `orc`, `goliath`, `dragonborn`, `tiefling`,
@@ -26,7 +30,7 @@ one, nothing drawn anew). The four looks of 2026-12-26 are `references/hero-dood
 
 ## Baking them again
 
-`bake.py` (Python 3 with Pillow) writes both folders from the cut figures. On the dark page a filled
+`bake.py` (Python 3 with Pillow) writes the three folders from the cut figures. On the dark page a filled
 shape would glow, so the kobolds' dark lenses are turned inside out there: the fill is left to the
 page, the rim and the glint are drawn.
 
