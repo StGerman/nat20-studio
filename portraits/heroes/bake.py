@@ -41,6 +41,7 @@ def circles():
 def head(alpha, circle):
     """The figure's head and shoulders in a circle, cut from the full-size figure."""
     x, y, r = (v * alpha.height / HEIGHT for v in circle)
+    alpha = alpha.point(lambda a: min(255, round(a * 1.25)))    # firmer: the code's own dots are solid ink
     cut = alpha.transform((HEAD, HEAD), Image.AFFINE, (2 * r / HEAD, 0, x - r, 0, 2 * r / HEAD, y - r), Image.BICUBIC)
     round4 = Image.new("L", (HEAD * 4, HEAD * 4), 0)
     ImageDraw.Draw(round4).ellipse((0, 0, HEAD * 4 - 1, HEAD * 4 - 1), fill=255)
