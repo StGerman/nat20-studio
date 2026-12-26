@@ -101,7 +101,13 @@
             "carries": {
                 "coins": {
                     "gp": 20
-                }
+                },
+                "items": [
+                    {
+                        "item": "eyes_of_charming",
+                        "quantity": 1
+                    }
+                ]
             }
         },
         {
@@ -112,7 +118,13 @@
             "carries": {
                 "coins": {
                     "gp": 15
-                }
+                },
+                "items": [
+                    {
+                        "item": "eyes_of_the_eagle",
+                        "quantity": 1
+                    }
+                ]
             }
         },
         {

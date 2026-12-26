@@ -7,6 +7,11 @@ target_minutes: 25
 here: [orm, nan]
 later: [amos, knight, captain, greta, una]
 light: dim
+finds:
+  - { item: gloves_of_thievery, at: ward_door }
+  - { item: dust_of_disappearance, at: ward_door }
+  - { item: hat_of_disguise, at: ward_door }
+  - { item: oil_of_slipperiness, at: ward_door }
 endings:
   - id: held_the_bed
     xp: 150
@@ -37,6 +42,7 @@ He looks at you. "You've come from outside," he says. "Did the other fellow hear
 - He's working the loose ends of the rope in and out of one another, with a stocking foot on them to keep them still. The finished length runs away under the beds. Each of the new ends is finished with the same small left-handed tuck as the cord round Amos's shirt.
 - At the far end, beside the last bed on the right (`nightshirt_bed`), a man in a nightshirt is picking the grit out from round a paving slab with his thumbnail. The slab rocks when he leans on it. Next to it, at the foot of the wall, is the hole where the drain comes in (`drain_hole`).
 - The bed next to his is made and empty. A line scratched into the plaster over it runs well across the head of his.
+- By the stair door stands a chest of what was taken off people when they came in, and the key is on Captain Hask's belt. Everybody gets their own thing back on the day they go home. If one is missing before that, its price goes on the debt of whoever sleeps nearest the chest, awake or asleep: anyone on the ward says so if they are asked, or if they see a hand on the lid.
 
 **Who is here**
 
