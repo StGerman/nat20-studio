@@ -1,0 +1,178 @@
+{
+    "id": "larder_ward",
+    "in": "lords_larder",
+    "name": "The debtors' ward",
+    "name_ru": "Долговая палата",
+    "ground": "indoors",
+    "look": "One long low room below the yard, with a dozen beds down each side and an aisle between them; the stair door at one end, a lamp on a hook halfway, and in the far wall, at floor level, the hole where the drain comes in.",
+    "look_ru": "Длинная низкая комната под двором: по дюжине кроватей вдоль каждой стены и проход между ними; с одного конца дверь на лестницу, посередине лампа на крюке, а в дальней стене, у самого пола, дыра, куда выходит сток.",
+    "anchors": [
+        {
+            "id": "ward_door",
+            "name": "the door from the stair",
+            "name_ru": "дверь с лестницы",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "larder_gate"
+        },
+        {
+            "id": "yard_grating",
+            "name": "the grating under the yard",
+            "name_ru": "решётка под самым двором",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 8.0,
+                "y_ft": 2.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "left_beds",
+            "name": "the beds on the left",
+            "name_ru": "кровати слева",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -8.5,
+                "y_ft": 29.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -12.0,
+                    6.0
+                ],
+                [
+                    -5.0,
+                    6.0
+                ],
+                [
+                    -5.0,
+                    52.0
+                ],
+                [
+                    -12.0,
+                    52.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 2.0
+        },
+        {
+            "id": "right_beds",
+            "name": "the beds on the right",
+            "name_ru": "кровати справа",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 8.5,
+                "y_ft": 29.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    5.0,
+                    6.0
+                ],
+                [
+                    12.0,
+                    6.0
+                ],
+                [
+                    12.0,
+                    52.0
+                ],
+                [
+                    5.0,
+                    52.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 2.0
+        },
+        {
+            "id": "amos_bed",
+            "name": "the seventh bed on the left",
+            "name_ru": "седьмая кровать слева",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -3.5,
+                "y_ft": 30.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "ward_lamp",
+            "name": "the lamp on its hook",
+            "name_ru": "лампа на крюке",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 24.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "nightshirt_bed",
+            "name": "the last bed on the right",
+            "name_ru": "последняя кровать справа",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 3.5,
+                "y_ft": 49.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "drain_hole",
+            "name": "the hole where the drain comes in",
+            "name_ru": "дыра, куда выходит сток",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 57.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "larder_gate"
+        }
+    ],
+    "plans": [
+        {
+            "file": "larder-ward-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -44.0,
+                "east_ft": 44.0,
+                "south_ft": -3.0,
+                "north_ft": 63.0
+            }
+        },
+        {
+            "file": "larder-ward-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -44.0,
+                "east_ft": 44.0,
+                "south_ft": -3.0,
+                "north_ft": 63.0
+            }
+        },
+        {
+            "file": "larder-ward-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -44.0,
+                "east_ft": 44.0,
+                "south_ft": -3.0,
+                "north_ft": 63.0
+            }
+        }
+    ]
+}

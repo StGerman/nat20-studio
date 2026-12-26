@@ -1,0 +1,189 @@
+{
+    "id": "larder_gate",
+    "in": "lords_larder",
+    "name": "The gate of the Lord's Larder",
+    "name_ru": "Ворота Господской кладовой",
+    "ground": "yard",
+    "look": "A dozen low houses and a green with washing lines under a long prison wall; one gate in the wall, and behind it a cobbled yard with a kitchen door on the left and a stair down to the ward at the back.",
+    "look_ru": "Дюжина низких домов и лужайка с бельевыми верёвками под длинной тюремной стеной; в стене одни ворота, за ними мощёный двор: слева дверь кухни, в глубине лестница вниз, в палату.",
+    "anchors": [
+        {
+            "id": "town_track",
+            "name": "the track from the town",
+            "name_ru": "дорога из города",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": -24.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "row_houses",
+            "name": "the houses under the wall",
+            "name_ru": "дома под стеной",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -32.0,
+                "y_ft": -13.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -46.0,
+                    -18.0
+                ],
+                [
+                    -18.0,
+                    -18.0
+                ],
+                [
+                    -18.0,
+                    -8.0
+                ],
+                [
+                    -46.0,
+                    -8.0
+                ]
+            ],
+            "solid": true,
+            "cover": "total",
+            "height_ft": 12.0
+        },
+        {
+            "id": "washing_lines",
+            "name": "the washing lines",
+            "name_ru": "бельевые верёвки",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 24.0,
+                "y_ft": -14.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "drain_mouth",
+            "name": "the mouth of the drain",
+            "name_ru": "устье стока",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 42.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "larder_ward"
+        },
+        {
+            "id": "prison_gate",
+            "name": "the gate",
+            "name_ru": "ворота",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 5.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "shovel_cart",
+            "name": "the cart in the yard",
+            "name_ru": "телега во дворе",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 18.0,
+                "y_ft": 17.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    13.0,
+                    14.0
+                ],
+                [
+                    23.0,
+                    14.0
+                ],
+                [
+                    23.0,
+                    20.0
+                ],
+                [
+                    13.0,
+                    20.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 5.0
+        },
+        {
+            "id": "yard_middle",
+            "name": "the middle of the yard",
+            "name_ru": "середина двора",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 24.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "kitchen_door",
+            "name": "the kitchen door",
+            "name_ru": "дверь кухни",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -34.0,
+                "y_ft": 26.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "ward_stair",
+            "name": "the head of the ward stair",
+            "name_ru": "лестница вниз, в палату",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 42.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "larder_ward"
+        }
+    ],
+    "plans": [
+        {
+            "file": "larder-gate-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -28.0,
+                "north_ft": 50.0
+            }
+        },
+        {
+            "file": "larder-gate-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -28.0,
+                "north_ft": 50.0
+            }
+        },
+        {
+            "file": "larder-gate-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -28.0,
+                "north_ft": 50.0
+            }
+        }
+    ]
+}
