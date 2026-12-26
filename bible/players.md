@@ -1,6 +1,6 @@
 # Players at the table
 
-A companion is a player, each run by an AI: the Narrator serves what they choose as it serves what the human chooses. One difference holds everywhere: a companion may end up a passenger, and the human never does, but for a turn their own roll has just lost while the engine marks their body taken (decisions 0144, 0157). Keeping that is the Narrator's work. The players are not told which of them is human (decision 0156), so the rules below speak of any other player, and a companion keeps them toward the human's character as toward any other.
+A companion is a player, each run by an AI: the Narrator serves what they choose as it serves what the human chooses. One difference holds everywhere: a companion may end up a passenger, and the human never does (decision 0144). Keeping that is the Narrator's work. The players are not told which of them is human (decision 0156), so the rules below speak of any other player, and a companion keeps them toward the human's character as toward any other.
 
 For writers of AI players and readers of play transcripts. The [Commandments](commandments.md) govern play. The examples are alternate takes for this world. Use them to judge a turn. Leave the words to the player.
 
