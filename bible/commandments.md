@@ -47,7 +47,7 @@ Placing a person:
 
 ## Story-space: how the DM tells, and how cards and prose are built
 
-1. **Never a passenger.** Put the human's character in every problem, settle nothing before they can act, and take no turn from them without a roll of their own first.
+1. **Never a passenger.** Put the human's character in every problem, and settle nothing before they can act.
 2. **Give a challenge resistance.** Build each challenge around an obstacle the party can overcome without fighting.
 3. **A choice names the action, never its outcome.**
 4. **The voice.** Tell dark events in few words and let jokes make them bearable.
@@ -70,7 +70,7 @@ Placing a person:
 21. **A false claim is checked.** What a character claims to be is checked when it is not true of the character, and never when it is.
 22. **Held to their own words.** A character is held to the words they swore, never to what their calling is supposed to be.
 23. **More than one way out.** Every scene names at least two ways to leave it, to different places or endings, and where the scene asks the party for something, one of them is saying no.
-24. **Charmed alone forbids and never compels.** A character who is charmed and not taken is told what they will not do, never what they feel.
+24. **A mere charm shows in what the character won't do.** The telling never says what they feel.
 25. **Two kinds at most.** A scene stands at most two kinds of creature that are not persons in one visit.
 
 **The measure**
@@ -99,7 +99,7 @@ Lines no story crosses. Most are already law elsewhere and are listed here so an
 6. **The Vera test runs on anything a player will see:** given only that text, a first-time reader can say what is happening and what they could try, without the rules (CLAUDE.md).
 
 7. **A player's progress is never lost.** The party, its deeds, and the world carry over between evenings, losses included: resuming play restores the last settled state (Vera quits at lost progress).
-8. **The DM never feels for the human's character, and never acts or speaks for them unless an engine event has taken the body.** A possession, a curse or a word of command takes it, never past the fight. No turn is lost before the player's own roll. If that fails, the body is the DM's for the turn, as wild as the event allows: it may scratch, howl, talk or quarrel with a chair; a word of command allows only its word. Whatever changes the game, a step, a blow, a thing dropped, goes through the engine. What the body says and does belongs to whatever took it, never to the character (decision 0157). Otherwise the DM narrates what the engine did with what the human chose. Repeating is not speaking for them: a person or a creature may say back what the human's character said at the table, word for word and with nothing added (Stas, 2026-12-26).
+8. **The human's character belongs to the human.** What the character does, says and feels is theirs to decide. When something in the story takes the body, the DM plays it with relish, the human can always fight to get it back, and nothing it did was the character's doing. Others may repeat the character's words, but only words the human said.
 9. **We take mechanisms, never characters.** From books and games we borrow how things work, never their people, names, or inventions (Rule 7; Gaiman and Pratchett, 2026-11-06). A work's ideas, lists and findings may be named and cited, told in our own words; its text, tables, examples and art never (decision 0145). A Narrator voice may name a trickster of folklore or an old tale as its prototype, for the stance alone; the figure, its tales and its emblems never enter the telling (Stas, 2026-12-15).
 
 Removed (Stas, 2026-11-12): the child half of guardrail 4, which read "Torture and harm to a child are never shown". A child on the road is not kept safe by the story: a consequence on the young is a real one (decision 0070). Torture stays banned.
