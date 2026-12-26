@@ -62,6 +62,16 @@ on_end:
 
 - The header holds only what the engine or another scene reads later. `place` and `title` are required. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, `light` (`bright`, `dim` or `darkness`; absent is bright, API-80), `endings`, the written endings that give story XP, each `{ id, xp, remember? }` with the deed it writes (API-79; the engine's `end_scene` names one), and `enter`, the place anchor the party comes in by (the place's first door or edge without it).
 - Everything else is sentences: who stands where ("Who is here", with the creature-list entry and the anchor in backticks), how a fight starts and can end, where the scene leads (the next scene's id in backticks). The Narrator places the creatures and names each fight's terms; the engine writes every deed. A person of `here` stands under their own id as the creature's handle, as a scene creature that is a person does, so the seat's person card finds them.
+- A scene that can hold one of several kinds of creature lists them in the header's `stands`: up to three variants, each a name and at most two entries of `stat_blocks`, or none for an empty place (API-98):
+
+  ```yaml
+  stands:
+    long_necks: [camel, axe_beak]
+    at_the_wall: [elephant, rhinoceros]
+  ```
+
+  The prose has one part per variant, headed `**Who is here: long_necks**`, which ends at the next line that is all bold or a heading. The engine's die picks the variant when the scene loads, and the Narrator is given only that part. Name a variant's creatures nowhere outside its part, or `pack load` refuses the scene. People of `here` and `later` do not count. *The Yellow Flag* has two such scenes.
+- A pack may open on a text scene: `pack places` then seats the world's table at the first scene's way in.
 - The pack needs `stat_blocks` (format 2), since every creature of the scene comes from that list.
 - `nat20-dev pack places` writes `scenes/<id>.json`, the bare scene of the place (its anchors and the way in); never edit it. `pack load` fails on a stale one and on a header that does not read.
 - *The Silent Mill* carries `scenes/s3_mill_yard.md` beside its hand-written yard: the text of the proof (MAP-46). The Mill does not list it and plays its JSON yard; the TS table's proof that played a copy of the Mill with that yard left with the TS table (CON-56).

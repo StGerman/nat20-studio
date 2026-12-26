@@ -1,0 +1,179 @@
+{
+    "$schema": "../adventure.schema.json",
+    "_comment": "The Yellow Flag's skeleton (MAP-71 in nat20-table): four text scenes, five people, and the ship's beasts as stat blocks. Every beast is neutral until a fight names it, and is called by how it looks, since nobody here has a word for most of them. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'.",
+    "format_version": 2,
+    "id": "the_yellow_flag",
+    "title": "The Yellow Flag",
+    "title_ru": "Жёлтый флаг",
+    "licence": "CC-BY-NC-4.0",
+    "credit": "nat20-table contributors",
+    "prose": [
+        "prose/adventure.md"
+    ],
+    "lore": [
+        "../../lore/the_wend_valley.md"
+    ],
+    "site": {
+        "map": "wend",
+        "place": "quarantine_yard"
+    },
+    "npcs": [
+        {
+            "id": "lora",
+            "person": "lora",
+            "prose": "prose/npcs/lora.md",
+            "stat_block": "weretiger"
+        },
+        {
+            "id": "loras_girl",
+            "person": "loras_girl",
+            "prose": "prose/npcs/loras_girl.md"
+        },
+        {
+            "id": "quarantine_clerk",
+            "person": "quarantine_clerk",
+            "prose": "prose/npcs/quarantine_clerk.md"
+        },
+        {
+            "id": "ships_mate",
+            "person": "ships_mate",
+            "prose": "prose/npcs/ships_mate.md"
+        },
+        {
+            "id": "harbourmasters_boy",
+            "person": "harbourmasters_boy",
+            "prose": "prose/npcs/harbourmasters_boy.md"
+        }
+    ],
+    "glossary_ru": {
+        "yellow flag": "жёлтый флаг",
+        "quarantine yard": "карантинный двор",
+        "land gate": "ворота на сушу",
+        "shutter": "заслонка",
+        "cleat": "утка для каната",
+        "slip": "спуск к воде",
+        "Black bear": "Чёрный медведь",
+        "Humped beast": "Горбатый зверь",
+        "Tall bird": "Высокая птица",
+        "Beast with the swinging nose": "Зверь с длинным носом",
+        "Horned beast": "Рогатый зверь",
+        "Knobbed beast": "Шишковатый зверь",
+        "Great shell": "Большой панцирь",
+        "Maned cat": "Гривастый кот",
+        "White bear": "Белый медведь",
+        "Beast on two legs": "Двуногий зверь",
+        "Wide-mouthed beast": "Большеротый зверь",
+        "Long-necked beast": "Длинношеий зверь"
+    },
+    "glyphs": {
+        "_comment": "Turn-order glyphs for the human's panel (AGT-67).",
+        "bren": "🪖",
+        "torva": "🪓",
+        "kit": "🖋️",
+        "ilsa": "🔮",
+        "Black bear": "🐻",
+        "White bear": "🐻",
+        "Maned cat": "🦁",
+        "Tall bird": "🐦",
+        "Humped beast": "🐪",
+        "Beast with the swinging nose": "🐘",
+        "Horned beast": "🦏",
+        "Great shell": "🐢",
+        "Wide-mouthed beast": "🦛",
+        "Lora": "🐅"
+    },
+    "stat_blocks": [
+        {
+            "id": "weretiger",
+            "monster": "weretiger",
+            "side": "neutral",
+            "name": "Lora"
+        },
+        {
+            "id": "black_bear",
+            "monster": "black_bear",
+            "side": "neutral",
+            "name": "Black bear"
+        },
+        {
+            "id": "camel",
+            "monster": "camel",
+            "side": "neutral",
+            "name": "Humped beast"
+        },
+        {
+            "id": "axe_beak",
+            "monster": "axe_beak",
+            "side": "neutral",
+            "name": "Tall bird"
+        },
+        {
+            "id": "elephant",
+            "monster": "elephant",
+            "side": "neutral",
+            "name": "Beast with the swinging nose"
+        },
+        {
+            "id": "rhinoceros",
+            "monster": "rhinoceros",
+            "side": "neutral",
+            "name": "Horned beast"
+        },
+        {
+            "id": "ankylosaurus",
+            "monster": "ankylosaurus",
+            "side": "neutral",
+            "name": "Knobbed beast"
+        },
+        {
+            "id": "archelon",
+            "monster": "archelon",
+            "side": "neutral",
+            "name": "Great shell"
+        },
+        {
+            "id": "lion",
+            "monster": "lion",
+            "side": "neutral",
+            "name": "Maned cat"
+        },
+        {
+            "id": "polar_bear",
+            "monster": "polar_bear",
+            "side": "neutral",
+            "name": "White bear"
+        },
+        {
+            "id": "allosaurus",
+            "monster": "allosaurus",
+            "side": "neutral",
+            "name": "Beast on two legs"
+        },
+        {
+            "id": "hippopotamus",
+            "monster": "hippopotamus",
+            "side": "neutral",
+            "name": "Wide-mouthed beast"
+        },
+        {
+            "id": "plesiosaurus",
+            "monster": "plesiosaurus",
+            "side": "neutral",
+            "name": "Long-necked beast"
+        }
+    ],
+    "scenes": [
+        {
+            "id": "yf1_the_hold"
+        },
+        {
+            "id": "yf2_the_yard"
+        },
+        {
+            "id": "yf3_feeding_time"
+        },
+        {
+            "id": "yf4_the_quay"
+        }
+    ]
+}
