@@ -22,31 +22,22 @@ endings:
 
 # Scene 1: the empty cage
 
-**Read aloud.** Back in Saltmouth, money short, you had the hiring paper read out to the last line: one night working the cage shutters on the lord's beast ship, two gold pieces a head. The ship flies the yellow flag for sickness, and nobody who goes aboard walks free until it comes down. The clerk who hired you came out in the same boat. "There's a bench for us on the quay after," he said. "Dry, with a lamp. A boy sits by it and draws your face, any hour of the night."
+**Read aloud.** One night on the lord's beast ship, two gold pieces a head, and nobody leaves till the yellow flag's down. You're at the foot of the ladder. A bear has the clerk by his coat, through the bars. "Where's the tiger?" he yells from behind his list.
 
-You are at the foot of the ladder. In front of you is one narrow aisle: on the left a black bear in a cage, with its shutter roped up, and on the right an empty cage. A girl is sliding a dish of fried liver into the empty one.
-
-"Thumb outside the bolt, darling," says her mother, Lora, who keeps the beasts. "Or it'll have it off."
-
-The clerk runs his pen down the list. "Bear. Yes. And where's the tiger?" He steps back to look, and that puts him against the bear. A paw comes out between the bars and hooks into the back of his coat. A seam goes. The clerk yells and pulls, with the list up over his face.
-
-"Leave it," Lora tells the bear. It doesn't leave it.
-
-She takes off her purple vest and gives it to the girl. "Up the ladder, darling." The girl squeezes past you and climbs. When you look round again, Lora is on all fours and she has stripes.
-
-The clerk still has the list over his face. You've seen the lot. She has noticed that.
+The next cage is empty. Lora, the keeper, takes off her purple vest and gives it to her daughter. "Up the ladder, darling." Then she's on all fours, in stripes. She's seen you.
 
 **What the characters can notice**
 
+- The yellow flag is for sickness. In Saltmouth, money short, they had the hiring paper read out to the last line, and the flag was in it.
 - The shutter runs in grooves outside the bars. Its rope comes down to a cleat by the ladder. The bear's paw is across the groove. The bottom edge of the shutter has a deep, round bite out of the wood.
 - The clerk's coat is buttoned right up under his chin. Undo it and he can be pulled out of it by the hands, forwards, and leave the coat to the bear. He won't let go of the list. The bear will be busy with the coat for as long as there's any left.
-- The empty cage opens inwards. There's a square of clean deck just inside the door where the dish fits. In the grease on the rim the girl has drawn a little face with a great band of white across the forehead. She's left room beside it.
+- The empty cage opens inwards. A dish of fried liver has just been slid in, on a square of clean deck inside the door where the dish fits. In the grease on the rim the girl has drawn a little face with a great band of white across the forehead. She's left room beside it.
 - The clerk's list hangs down almost to the boards. There's a column for what each mouth eats and a column for what each hand earns. The keeper has an entry in both. So has the tiger.
 
 **Who is here**
 
 - One ladder, up to an open hatch (`hatch_ladder`), and the company at the foot of it. One narrow aisle (`narrow_aisle`) from there, with the clerk in it.
-- Lora (`lora`) and the girl (`loras_girl`) in front of the empty cage on the right (`right_cage`). Lora is `weretiger`. The girl is up the ladder by the end of the opening: move her to the hatch.
+- Lora (`lora`) and the girl (`loras_girl`) in front of the empty cage on the right (`right_cage`). Lora is `weretiger`. She is the girl's mother. The girl goes up the ladder in the opening: move her to the hatch.
 - The mate is working on the deck above. She comes only if somebody calls.
 
 **Who is here: the_left_cage**
@@ -56,8 +47,11 @@ The clerk still has the list over his face. You've seen the lot. She has noticed
 **Running it**
 
 - Leave the first move with the party. They stand between her and the ladder. They could get the clerk out of his coat before the next seam goes. They could let the shutter down on the bear. They could tell her they never saw a thing, or open the empty cage and stand aside.
-- The girl watches from the hatch. She knows how to get the dish back through the feeding slot, and she wants it back. Asked about the face on the rim, she wants the boy on the quay to draw her doing her job this time.
-- The clerk takes the list down from his face once he's out of the coat. He has counted a bear, a tiger and a girl, and he's a keeper short. He'll write what somebody who saw it tells him, if they put their name beside it. Before the pen moves he tells them what the name is for. "At the count on the quay I call her, and then I call you. If she's not there, it's you I'm short."
+- If anybody puts a hand to a bolt, somebody who does this every day says it, Lora if she has her own mouth back, else the girl: "Thumb outside the bolt, darling. Or it'll have it off."
+- Another seam goes each time the talk comes round with the clerk still in the coat. "Leave it," the girl tells the bear. It doesn't leave it.
+- The girl watches from the hatch. She knows how to get the dish back through the feeding slot, and the first time the talk leaves her room she calls down, "My dish is still in there." Asked about the face on the rim, she wants the boy on the quay to draw her doing her job this time.
+- The clerk takes the list down from his face once he's out of the coat, and runs his pen down it. "Bear. Yes. Tiger. Yes. And where's the keeper?" He has counted a bear, a tiger and a girl, and he's a keeper short. He'll write what somebody who saw it tells him, if they put their name beside it. Before the pen moves he tells them what the name is for. "At the count on the quay I call her, and then I call you. If she's not there, it's you I'm short."
+- He hired them, and he came out in the same boat. Before the mate shouts down, once he has his breath, he tells them what they get for the night besides the coin: "There's a bench for us on the quay after. Dry, with a lamp. A boy sits by it and draws your face, any hour of the night." The last scene needs this said: if they left him in the coat, or Lora is dead, he says it in the yard.
 - A fight starts when somebody attacks, or tries to force Lora into the cage. The bear is in it only if somebody lets it out. She can stop, and so can they: going up the ladder ends it, and so does a free way past or an offer she'll take. If she's let up, the ways out stand as before.
 - For a hero her bite has turned, use "When the tiger has you" on her page.
 - **Before the last blow**, when she is close to falling: she lies down in the aisle and the stripes fade. She looks up at the hatch, where the girl is, then at whoever struck, and shakes her head: not in front of her. The empty cage is open beside her.
