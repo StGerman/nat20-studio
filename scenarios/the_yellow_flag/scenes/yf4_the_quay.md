@@ -45,8 +45,8 @@ The girl lifts her pan up under her chin.
 **Running it**
 
 - The new people should be lying in the quarantine yard. If anyone asks why they aren't, the clerk says it straight: the pens are full of the lord's beasts, and there's no other roof on the south arm. On `opened_the_land_gate` the reason is the other one, below.
-- The clerk pays the night's wage as soon as anyone asks, 2 gold pieces a head, whatever happened, unless he paid it in the yard. He says about the bench himself. "It was dry when I told you. The order came with the flag. Benches to the sick, lamps to the counting."
-- He has more work to offer: hold that lamp high and walk the line with the boy, so that every new face is drawn for the watch before the boats go back. Another gold piece a head. That is the boy's hand gone for the night.
+- The clerk pays the night's wage as soon as anyone asks, 2 gold pieces a head, whatever happened, unless he paid it in the yard: a `give` of 2 GP from him to each blade beside him. He says about the bench himself. "It was dry when I told you. The order came with the flag. Benches to the sick, lamps to the counting."
+- He has more work to offer: hold that lamp high and walk the line with the boy, so that every new face is drawn for the watch before the boats go back. Another gold piece a head, a `give` of 1 GP to each blade who walks the line, once it is done. That is the boy's hand gone for the night.
 - The girl has her place by the spar and her pan. She won't ask anyone twice.
 - There is one lamp. If the company brings a light of its own, or finds another way to shelter one or spare the boy's hand, both can be done. Let it. The girl is drawn, and the ending is `held_the_light`.
 - A blade who wants their own face can have it, at 2 silver pieces a nose, while there's light to do it by.

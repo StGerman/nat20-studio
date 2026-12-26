@@ -27,7 +27,7 @@ They are short of money after a road job, and Saltmouth's harbour office is hiri
 
 ## Money
 
-Name no other sums. Coin moves with `give`; the clerk (`quarantine_clerk`) takes and pays for the harbour office and puts the feed money in the supplier's drawer.
+Name no other sums. Coin moves with `give`, between two people side by side. The clerk (`quarantine_clerk`) pays the wage and the lamp money out of the harbour office's purse. The feed is never paid out of it: whoever buys, the company or the mate, gives him the coin, and he puts it in the supplier's drawer.
 
 | What | Coin |
 |---|---|
