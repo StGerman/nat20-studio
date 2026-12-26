@@ -68,7 +68,7 @@ The mate is sitting on the lid of the third. "They've had nothing," says the gir
 **If it happened**
 
 - If `signed_the_keeper_off`: Lora comes down to show where the runners stick. The clerk writes it down and blows on the ink. "Tiger, one. Keeper, one. Same bed."
-- If `caged_the_keeper`: the clerk ticks the list. "That's the beasts done. Now I'm a keeper short." The girl puts her hand up. "I know one. You'll have to let her out, though." If the company goes to her cage, Lora looks at whoever shot the bolt after her, and at their hand. "Thumb outside, darling." Out for the night, she works beside them. She goes back in after.
+- If `caged_the_keeper`: the clerk ticks the list. "That's the beasts done. Now I'm a keeper short." The girl puts her hand up. "I know one. You'll have to let her out, though." If the company goes to her cage, Lora looks at whoever opens it, and at their hand. "Thumb outside, darling." Out for the night, she works beside them. She goes back in after.
 - If `left_the_hold`: the clerk, in his shirtsleeves, finds whoever went up first. "You were nearest the ladder," he says. He gives them his place at the door. Lora is behind the right-hand shutter by the ladder and answers if she's spoken to.
 - If `killed_lora`: the girl comes down and puts the dish of liver back in the empty cage. "Thumb outside the bolt, darling," she says, the way her mother said it, and shuts it. She takes the pan back to the ladder. The clerk has to ask her which cord is which.
 - If `sold_the_beasts`: the mate has asked the girl to come and do the feeding when she shows her beast. The girl is still thinking about it.
