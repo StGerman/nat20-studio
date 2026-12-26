@@ -22,17 +22,19 @@ endings:
 
 # Scene 1: the empty cage
 
-**Read aloud.** Back in Saltmouth, money short, you had the paper read to the last line: one night working the cage shutters on the lord's beast ship, two gold pieces a head. The ship flies the yellow flag for sickness, and nobody who goes aboard walks free until it comes down. The clerk who hired you came out in the same boat. "There's a bench for us on the yellow side of the quay," he said. "Dry, with a lamp. The boy sits by it and does your face on paper, any hour of the night."
+**Read aloud.** Back in Saltmouth, money short, you had the hiring paper read out to the last line: one night working the cage shutters on the lord's beast ship, two gold pieces a head. The ship flies the yellow flag for sickness, and nobody who goes aboard walks free until it comes down. The clerk who hired you came out in the same boat. "There's a bench for us on the quay after," he said. "Dry, with a lamp. A boy sits by it and draws your face, any hour of the night."
 
 You are at the foot of the ladder. In front of you is one narrow aisle: on the left a black bear in a cage, with its shutter roped up, and on the right an empty cage. A girl is sliding a dish of fried liver into the empty one.
 
 "Thumb outside the bolt, darling," says her mother, Lora, who keeps the beasts. "Or it'll have it off."
 
-The clerk runs his pen down the list. "Bear. Yes. And where's the tiger?" He steps back to look, and that puts him against the bear. A paw comes out between the bars and hooks into the back of his coat. A seam goes.
+The clerk runs his pen down the list. "Bear. Yes. And where's the tiger?" He steps back to look, and that puts him against the bear. A paw comes out between the bars and hooks into the back of his coat. A seam goes. The clerk yells and pulls, with the list up over his face.
 
-Lora takes off her purple vest and gives it to the girl. "Up the ladder, darling." The girl squeezes past you and climbs. When you look round again, Lora is on all fours and she has stripes.
+"Leave it," Lora tells the bear. It doesn't leave it.
 
-The clerk has his eyes shut. You don't. She has noticed that.
+She takes off her purple vest and gives it to the girl. "Up the ladder, darling." The girl squeezes past you and climbs. When you look round again, Lora is on all fours and she has stripes.
+
+The clerk still has the list over his face. You've seen the lot. She has noticed that.
 
 **What the characters can notice**
 
@@ -55,7 +57,7 @@ The clerk has his eyes shut. You don't. She has noticed that.
 
 - Leave the first move with the party. They stand between her and the ladder. They could get the clerk out of his coat before the next seam goes. They could let the shutter down on the bear. They could tell her they never saw a thing, or open the empty cage and stand aside.
 - The girl watches from the hatch. She knows how to get the dish back through the feeding slot, and she wants it back. Asked about the face on the rim, she wants the boy on the quay to draw her doing her job this time.
-- The clerk opens his eyes once he's out of the coat. He has counted a bear, a tiger and a girl, and he's a keeper short. He'll write what somebody who saw it tells him, if they put their name beside it.
+- The clerk takes the list down from his face once he's out of the coat. He has counted a bear, a tiger and a girl, and he's a keeper short. He'll write what somebody who saw it tells him, if they put their name beside it.
 - A fight starts when somebody attacks, or tries to force Lora into the cage. The bear is in it only if somebody lets it out. She can stop, and so can they: going up the ladder ends it, and so does a free way past or an offer she'll take. If she's let up, the ways out stand as before.
 - For a hero her bite has turned, use "When the tiger has you" on her page.
 - **Before the last blow**, when she is close to falling: she lies down in the aisle and the stripes fade. She looks up at the hatch, where the girl is, then at whoever struck, and shakes her head: not in front of her. The empty cage is open beside her.
