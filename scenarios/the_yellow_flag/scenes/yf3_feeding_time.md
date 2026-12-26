@@ -80,7 +80,7 @@ From the far end of the hold comes the sound of a bolt jumping in its staples.
 
 **The ways out**
 
-The scene is over once supper has reached one pen, wherever it came from, and what's stuck has had its one try or been left, or once they've said there won't be any. The girl pulls the other cords in the same breath. Don't play out each pen. If only the company's own food went out, the ending is `left_the_bins_full`.
+The scene is over once supper has reached one pen, wherever it came from, and what's stuck has had its one try or been left, or once they've said there won't be any. The girl pulls the other cords in the same breath. Don't play out each pen. If only the company's own food went out, it feeds that one pen: the girl leaves the other cords alone, and the ending is `left_the_bins_full`.
 
 - `broached_the_stores`: anything out of the bin went to a beast, as supper or as bait.
 - `fed_from_ashore`: they're fed on something else, and the bin stays shut.
