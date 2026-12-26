@@ -21,18 +21,17 @@ endings:
 
 # Scene 4: by the nose
 
-**Read aloud.** At the outer quay somebody has laid a spar across the steps on two barrels and tied a yellow rag to it. On your side, under the little roof, a man lies on the bench with his head hanging over the end. There's a basin on the stones below it. Further along the quay another yellow flag is going up.
+**Read aloud.** It's dark on the quay. A spar lies across the steps with a yellow rag tied to it. On your side a sick man has the bench under the little roof.
 
-On the town side of the spar a boy in a green quilted vest has his drawing board balanced on the wood. The hook above him has no lamp on it.
+On the town side stands a boy in a green quilted vest, drawing board against his chest. The hook above him has no lamp.
 
-The girl lifts her pan up under her chin.
-
-"Can you get this much of me in?"
+The girl lifts her pan to her chin. "Can you get this much of me in?"
 
 "Somebody'll have to hold a light," says the boy.
 
 **What the characters can notice**
 
+- Further along the quay another yellow flag is going up.
 - The lamp from the bench is down at the new landing. A line of people waits under it with bedding in their arms. The wind blows the flame flat whenever the glass lifts. It has a long hook to carry it by.
 - The boy draws two sheets of everybody. On the upper one they're looking at him. On the lower he gets them looking at something else. One is for the watch. The other is for whoever pays, by the nose.
 - He's opening his drawing hand against his knee. He has a few faces left in it tonight, and not that whole line.
@@ -40,7 +39,7 @@ The girl lifts her pan up under her chin.
 
 **Who is here**
 
-- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship, and wants the basin left where he can reach it. He isn't placed at the opening. When somebody means to lay hands on him or cast something for him, stand him there first (`sick_man`).
+- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship. His head hangs over the end of the bench, above a basin on the stones, and he wants it left where he can reach it. He isn't placed at the opening. When somebody means to lay hands on him or cast something for him, stand him there first (`sick_man`).
 
 **Running it**
 
