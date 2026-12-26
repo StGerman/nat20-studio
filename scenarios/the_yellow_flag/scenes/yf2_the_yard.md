@@ -27,15 +27,13 @@ endings:
 
 # Scene 2: the land gate
 
-**Read aloud.** They've brought the ship in off the anchorage to land the first of the beasts. The yard gate has a little roof over it. Under the roof, on the safe side of a wall of timbers, the mate has laid out the hands' pay in little heaps on a sail. She puts her boot on a corner when the wind gets under it.
+**Read aloud.** They've brought the ship in to land the first beasts. The mate has some coin on a sail. Something heavy rubs along the timber wall, and dust comes out of the joints.
 
-Beyond the timbers something heavy rubs along the wood. Dust comes out of the joints.
+"That's the hands' pay, and all there is to buy feed with," she says.
 
-"That's what there is to buy supper with," says the mate. "And come payday I tell the hands the beasts ate it?"
+"You could sell one to feed the rest," says the clerk. "That wants two witnesses from outside the crew." He looks at you.
 
-"You could sell one for its keep," says the clerk. "That wants two witnesses from outside the crew." He looks at you. "You'd do."
-
-On the gatepost the girl is drawing a dish in chalk. She rubs it out with her cuff. The gate shakes again.
+The girl on the wall stops chalking. The gate shakes.
 
 **What the characters can notice**
 
@@ -45,7 +43,7 @@ On the gatepost the girl is drawing a dish in chalk. She rubs it out with her cu
 
 **Who is here**
 
-- The clerk (`quarantine_clerk`) at the drawer (`supply_drawer`), the mate (`ships_mate`) at the sail (`pay_roof`), the girl (`loras_girl`) on the walk (`timber_walk`). Her chalk dishes tell the next hand where supper has gone. She adds the handle when the dish comes back.
+- The clerk (`quarantine_clerk`) at the drawer (`supply_drawer`), the mate (`ships_mate`) at the sail, under the yard's little roof (`pay_roof`), the girl (`loras_girl`) on the walk (`timber_walk`). Her chalk dishes tell the next hand where supper has gone. She adds the handle when the dish comes back.
 
 **Who is here: long_necks**
 
@@ -70,7 +68,8 @@ On the gatepost the girl is drawing a dish in chalk. She rubs it out with her cu
 **Running it**
 
 - The question is who pays for supper, or whether these stay anybody's to feed. Let the party bargain with all of it. Say what a thing costs before they agree to it.
-- The mate won't touch the hands' pay. She has 15 gold pieces of her own. She'd buy one of these two with them, one that people in the ports would pay to look at, and that money feeds the yard tonight. Let them argue over which.
+- The mate won't touch the hands' pay. "And come payday I tell them the beasts ate it?" She puts her boot on a corner of the sail when the wind gets under it. She has 15 gold pieces of her own. She'd buy one of these two with them, one that people in the ports would pay to look at, and that money feeds the yard tonight. Let them argue over which.
+- If the clerk hasn't told them about the bench, he does it here, before anyone is called below: "There's a bench for us on the quay after. Dry, with a lamp. A boy sits by it and draws your face, any hour of the night."
 - The clerk reads any paper aloud before a mark goes on it. He has to put down who opened a gate, if one is open.
 - A fight starts when somebody attacks a beast or corners it in its pen. It ends when they're behind shut wood, or the beast is through the gate. The gate, the walk and the drawer can all be worked without going in.
 - If the party falls: the mate has the leaf dropped across and the pens stay as they are.

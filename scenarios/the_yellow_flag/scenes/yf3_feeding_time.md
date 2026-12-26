@@ -24,11 +24,11 @@ endings:
 
 # Scene 3: feeding time
 
-**Read aloud.** It's dark outside the hatch. A lamp swings over the foot of the ladder. Two of the three feed bins lie tipped on their sides, and the light goes in at the top and out through the holes in the bottom.
+**Read aloud.** It's dark outside the hatch. Two of the three feed bins lie tipped over in the lamplight, and there are holes in the bottom.
 
-The mate is sitting on the lid of the third. Behind her the girl stands on the bottom rung with a pan against her belly.
+The mate is sitting on the lid of the third. "They've had nothing," says the girl behind her, a pan against her belly.
 
-"That's for the run north," says the mate. "Open it tonight and we'll be lying here with a fair wind up our backsides till somebody buys it all over again."
+"That's for the run north," says the mate. "Open it tonight and we'll lie here with a fair wind up our backsides till somebody buys it all over again."
 
 **What the characters can notice**
 
@@ -70,7 +70,7 @@ The mate is sitting on the lid of the third. Behind her the girl stands on the b
 - If `signed_the_keeper_off`: Lora comes down to show where the runners stick. The clerk writes it down and blows on the ink. "Tiger, one. Keeper, one. Same bed."
 - If `caged_the_keeper`: the clerk ticks the list. "That's the beasts done. Now I'm a keeper short." The girl puts her hand up. "I know one. You'll have to let her out, though." If the company goes to her cage, Lora looks at whoever shot the bolt after her, and at their hand. "Thumb outside, darling." Out for the night, she works beside them. She goes back in after.
 - If `left_the_hold`: the clerk, in his shirtsleeves, finds whoever went up first. "You were nearest the ladder," he says. He gives them his place at the door. Lora is behind the right-hand shutter by the ladder and answers if she's spoken to.
-- If `killed_lora`: the girl comes down and puts the dish of liver back in the empty cage. "Thumb outside the bolt," she says to herself, and shuts it. She takes the pan back to the ladder. The clerk has to ask her which cord is which.
+- If `killed_lora`: the girl comes down and puts the dish of liver back in the empty cage. "Thumb outside the bolt, darling," she says, the way her mother said it, and shuts it. She takes the pan back to the ladder. The clerk has to ask her which cord is which.
 - If `sold_the_beasts`: the mate has asked the girl to come and do the feeding when she shows her beast. The girl is still thinking about it.
 - If `opened_the_land_gate`: nobody's been to the spring since. There's one bucket, and the hands and the pens want it.
 - If `left_the_pens_shut`: the yard is loud enough to hear down here. The girl wants some of whatever goes out tonight sent up there.
