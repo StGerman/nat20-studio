@@ -45,18 +45,18 @@ The girl lifts her pan up under her chin.
 **Running it**
 
 - The new people should be lying in the quarantine yard. If anyone asks why they aren't, the clerk says it straight: the pens are full of the lord's beasts, and there's no other roof on the south arm. On `opened_the_land_gate` the reason is the other one, below.
-- The clerk pays the night's wage as soon as anyone asks, 2 gold pieces a head, whatever happened, unless he paid it in the yard: a `give` of 2 GP from him to each blade beside him. He says about the bench himself. "It was dry when I told you. The order came with the flag. Benches to the sick, lamps to the counting."
-- He has more work to offer: hold that lamp high and walk the line with the boy, so that every new face is drawn for the watch before the boats go back. Another gold piece a head, a `give` of 1 GP to each blade who walks the line, once it is done. That is the boy's hand gone for the night.
+- The clerk holds the count as soon as the company has given the girl or the boy a first answer, before the boy draws anybody. He calls each name and pays the night's wage, 2 gold pieces a head, whatever happened: a `give` of 2 GP from him to each blade beside him. Anyone he paid in the yard is called and not paid again. He says about the bench himself. "It was dry when I told you. The order came with the flag. Benches to the sick, lamps to the counting."
+- When everybody has been called, he has more work to offer: hold that lamp high and walk the line with the boy, so that every new face is drawn for the watch before the boats go back. Another gold piece a head, a `give` of 1 GP to each blade who walks the line, once it is done. That is the boy's hand gone for the night.
 - The girl has her place by the spar and her pan. She won't ask anyone twice.
 - No more feed is bought tonight, and nobody goes looking for the drawer. If the company paid for feed that never came, the clerk gives the coin back, one `give`.
 - The boats go back soon, and the lamp is wanted. When the talk has gone round once with nobody at the lamp and nobody walking off, a boatman calls the clerk. The next time, the boy picks up his charcoal and looks at whoever is nearest the lamp. "Her or the line? I haven't the hand for both." Ask the player. Answer a question first, then take what they do next as the answer. If nobody takes the lamp, it stays over the line, the clerk pays whoever is still owed, and that is `walked_up_the_steps`.
-- There is one lamp. If the company brings a light of its own, or finds another way to shelter one or spare the boy's hand, both can be done. Let it. The girl is drawn, and the ending is `held_the_light`.
+- There is one lamp and one drawing hand. Whoever brings a light, the count and the clerk's offer still come first. Then the boy asks "Her or the line?", once, before he draws anybody. A light of the company's own leaves the lamp with the line. It doesn't spare the hand. If they find a way to spare the hand, both can be done. Let it. The girl is drawn, and the ending is `held_the_light`.
 - A blade who wants their own face can have it, at 2 silver pieces a nose, while there's light to do it by.
 - When she is drawn, let the girl direct it, down to the angle of her elbow. She wants her name underneath: Rita.
 
 **If it happened**
 
-- If `signed_the_keeper_off`: at the count the clerk calls Lora's name, then the name of whoever vouched for her, and looks up for both. Lora (`lora`) catches up with whoever that was. "Come and have your face done with ours. I've paid the boy for three noses, and there are only two of us." The girl has brought the dish of liver. "She'll be hungry after."
+- If `signed_the_keeper_off`: Lora (`lora`) came in the same boat: bring her onto the quay before the count. The clerk calls her name, then the name of whoever vouched for her, and looks up for both. Then she catches up with whoever that was. "Come and have your face done with ours. I've paid the boy for three noses, and there are only two of us." The girl has brought the dish of liver. "She'll be hungry after."
 - If `caged_the_keeper`: Lora is still aboard, being the tiger. The clerk won't send a boat for a tiger. The girl hangs the purple vest over the spar beside her.
 - If `left_the_hold`: the clerk had Lora brought as far as the boat for a fresh count, and won't sign her past it. The boy can see her from his step. "Do you want me to draw her down there? She'll come out very small."
 - If `killed_lora`: the girl turns the pan round to show the little face in the grease. She wants a copy before she washes up. The boy asks her to tilt it to the light. She leaves room beside herself on the sheet.
@@ -69,7 +69,7 @@ The girl lifts her pan up under her chin.
 
 **The ways out**
 
-- `held_the_light`: they give the girl the light, and she is drawn with the pan in her hands. The line waits in the dark, and somebody in it coughs and can't stop. On the lower sheet the boy puts in the hand that held the lamp, right down to the dirt under the nails.
+- `held_the_light`: they give the girl the light, and she is drawn with the pan in her hands. Unless they spared the boy's hand, the line waits undrawn, in the dark if the lamp came away from it, and somebody in it coughs and can't stop. On the lower sheet the boy puts in the hand that held the lamp, right down to the dirt under the nails.
 - `lit_the_line`: they take the clerk's work. Every face off the new ship is down before the boats go back. When the boy gets to the girl he can't close his hand on the charcoal. She washes the pan.
 - `walked_up_the_steps`: they take their wages and leave them to it. The lamp stays with the line.
 
