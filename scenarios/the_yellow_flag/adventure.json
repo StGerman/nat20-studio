@@ -122,6 +122,12 @@
             "name": "Child"
         },
         {
+            "id": "sick_man",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Sick man"
+        },
+        {
             "id": "black_bear",
             "monster": "black_bear",
             "side": "neutral",
