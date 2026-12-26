@@ -27,22 +27,26 @@
         {
             "id": "loras_girl",
             "person": "loras_girl",
-            "prose": "prose/npcs/loras_girl.md"
+            "prose": "prose/npcs/loras_girl.md",
+            "stat_block": "quay_child"
         },
         {
             "id": "quarantine_clerk",
             "person": "quarantine_clerk",
-            "prose": "prose/npcs/quarantine_clerk.md"
+            "prose": "prose/npcs/quarantine_clerk.md",
+            "stat_block": "quarantine_clerk"
         },
         {
             "id": "ships_mate",
             "person": "ships_mate",
-            "prose": "prose/npcs/ships_mate.md"
+            "prose": "prose/npcs/ships_mate.md",
+            "stat_block": "ships_mate"
         },
         {
             "id": "harbourmasters_boy",
             "person": "harbourmasters_boy",
-            "prose": "prose/npcs/harbourmasters_boy.md"
+            "prose": "prose/npcs/harbourmasters_boy.md",
+            "stat_block": "quay_child"
         }
     ],
     "glossary_ru": {
@@ -88,6 +92,34 @@
             "monster": "weretiger",
             "side": "neutral",
             "name": "Lora"
+        },
+        {
+            "id": "quarantine_clerk",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Clerk",
+            "carries": {
+                "coins": {
+                    "gp": 20
+                }
+            }
+        },
+        {
+            "id": "ships_mate",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Mate",
+            "carries": {
+                "coins": {
+                    "gp": 15
+                }
+            }
+        },
+        {
+            "id": "quay_child",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Child"
         },
         {
             "id": "black_bear",

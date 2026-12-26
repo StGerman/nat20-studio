@@ -48,6 +48,8 @@ The girl lifts her pan up under her chin.
 - The clerk pays the night's wage as soon as anyone asks, 2 gold pieces a head, whatever happened, unless he paid it in the yard: a `give` of 2 GP from him to each blade beside him. He says about the bench himself. "It was dry when I told you. The order came with the flag. Benches to the sick, lamps to the counting."
 - He has more work to offer: hold that lamp high and walk the line with the boy, so that every new face is drawn for the watch before the boats go back. Another gold piece a head, a `give` of 1 GP to each blade who walks the line, once it is done. That is the boy's hand gone for the night.
 - The girl has her place by the spar and her pan. She won't ask anyone twice.
+- No more feed is bought tonight, and nobody goes looking for the drawer. If the company paid for feed that never came, the clerk gives the coin back, one `give`.
+- The boats go back soon, and the lamp is wanted. When the talk has gone round once with nobody at the lamp and nobody walking off, a boatman calls the clerk. The next time, the boy picks up his charcoal and looks at whoever is nearest the lamp. "Her or the line? I haven't the hand for both." Ask the player. Answer a question first, then take what they do next as the answer. If nobody takes the lamp, it stays over the line, the clerk pays whoever is still owed, and that is `walked_up_the_steps`.
 - There is one lamp. If the company brings a light of its own, or finds another way to shelter one or spare the boy's hand, both can be done. Let it. The girl is drawn, and the ending is `held_the_light`.
 - A blade who wants their own face can have it, at 2 silver pieces a nose, while there's light to do it by.
 - When she is drawn, let the girl direct it, down to the angle of her elbow. She wants her name underneath: Rita.
@@ -71,4 +73,4 @@ The girl lifts her pan up under her chin.
 - `lit_the_line`: they take the clerk's work. Every face off the new ship is down before the boats go back. When the boy gets to the girl he can't close his hand on the charcoal. She washes the pan.
 - `walked_up_the_steps`: they take their wages and leave them to it. The lamp stays with the line.
 
-Let them answer whoever spoke to them last, and let anyone who wants their own face have it. Then close the adventure. The days under the flag go by, uncounted. The flag comes down, and a lighter takes the company up the firth. When the clerk turns his table over for the last pay call, somebody has drawn the whole company on it in chalk, from behind.
+Once one of them has happened, let them answer whoever spoke to them last, and after `held_the_light` let anyone who wants their own face have it, once round. Then close the adventure. The days under the flag go by, uncounted. The flag comes down, and a lighter takes the company up the firth. When the clerk turns his table over for the last pay call, somebody has drawn the whole company on it in chalk, from behind.
