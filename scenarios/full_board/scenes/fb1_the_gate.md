@@ -24,19 +24,11 @@ endings:
 
 # Scene 1: the clean shirt
 
-**Read aloud.** The knight has just paid off the four of you, the Undersigned, for helping his cart over the bad ground from Saltmouth. It's thirteen miles back along the water, and the sun's gone. At the prison gate he has read out ten names. After breakfast they go with him to mend the lord's walls till spring.
+**Read aloud.** The knight paid your wages at the prison gate, and the sun's gone. He read out ten names. After breakfast those men go to mend the lord's walls till spring.
 
-A man with a clean shirt over his arm is asking the captain how late in the morning she'll let him in.
+A woman has a man by the sleeve. Over his other arm is a clean shirt. "He read your name, Amos. My husband's in there doing your month. Come late, and it's my Orm they'll take."
 
-"After he's gone, if you like," she says.
-
-A woman puts her hand through the crook of his elbow.
-
-"Amos. That was your name he read. My husband's down there doing your month for you. You come late, and it's Orm they'll take. They didn't all come home last winter."
-
-She turns to you, still holding on.
-
-"How much to fetch a man out of prison by breakfast?"
+She turns to you. "How much to fetch a man out of prison tonight?"
 
 **What the characters can notice**
 
@@ -54,6 +46,8 @@ She turns to you, still holding on.
 **Running it**
 
 - The question is whose side of the wall they spend the night on, and what they've promised to whom.
+- It's thirteen miles back to Saltmouth along the water. Say it when somebody thinks of leaving.
+- Amos had just asked Hask how late in the morning she'd let him in. "After he's gone, if you like," she said. Greta's next words to the company, whatever they answer her, are what he was asking and what Hask said. Then: "They didn't all come home last winter."
 - Greta lets go when Amos asks her to. He stays to hear what she's offering. "Two gold pieces a head if Orm's home by breakfast. There's twelve sewn into that shirt. His month's pay. I've nothing in my pocket." She turns it out. There's a little roll of fluff along the seam. "At breakfast the month's done, and it's his. Fetch him out tonight and it isn't. Then you'd have to get it out of Amos." If a blade says yes to her, `remember` who.
 - Don't make a mystery of Orm. As soon as anybody asks how he can pass for Amos, Greta says it: he's a doppelganger, he puts on the debtor's face and serves the debtor's time, and he's been Amos for a month. She hasn't seen him looking like himself since summer.
 - Ask Amos what he's waiting for and he tells them. He has fourteen months left. A winter on the wall clears all of it. If Orm answers to his name, he'd pay Orm for the winter too, when he could. "I'd got as far as thinking what we'd have for supper." And then: "There's a girl at home. Suppose I don't come back?" He thinks Nan believes he's inside. He spent the month walking backwards down a ropewalk a few miles along the shore, and he slept in its loft. He came here by the beach, so as not to pass his own door. Tell him she carries the pail in there and he'll go down to her, if somebody will come with him.
