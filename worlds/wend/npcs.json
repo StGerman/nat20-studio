@@ -1,5 +1,5 @@
 {
-    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch, the people of The Yellow Flag) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`.",
+    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch, the people of The Yellow Flag) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`. A remembers line marked told belongs to somebody who was not on the card: they learn of the deed by the next time they and the party meet (API-107).",
     "peoples": [
         {
             "id": "roadfolk",
@@ -25,7 +25,13 @@
             "carries": {
                 "coins": {
                     "cp": 14
-                }
+                },
+                "items": [
+                    {
+                        "item": "potion_of_animal_friendship",
+                        "quantity": 1
+                    }
+                ]
             },
             "look": "A weather-worn shepherd in a quilted work jacket, who has a name for every one of her sheep.",
             "look_ru": "Обветренная пастушка в ватнике; у каждой её овцы есть имя.",
@@ -67,9 +73,68 @@
                     "company": "Her dog went with your company and did not come back.",
                     "you_ru": "Её собака ушла с тобой и не вернулась.",
                     "company_ru": "Её собака ушла с вашим отрядом и не вернулась."
+                },
+                {
+                    "deed": "herded_gwyns_sheep",
+                    "you": "You moved her strays off the track. She heard about it by evening.",
+                    "company": "Your company moved her strays off the track. She heard about it by evening.",
+                    "you_ru": "Ты сгоняешь с тропы её отбившихся овец. К вечеру она об этом уже знает.",
+                    "company_ru": "Твой отряд согнал с тропы её отбившихся овец. К вечеру она об этом уже знала.",
+                    "told": true
+                },
+                {
+                    "deed": "listened_to_gwyn",
+                    "you": "You let her finish.",
+                    "company": "Your company let her finish.",
+                    "you_ru": "Ты даёшь ей договорить до конца.",
+                    "company_ru": "Твой отряд дал ей договорить до конца."
+                },
+                {
+                    "deed": "heard_of_the_low_fires",
+                    "you": "You asked about the goblins and did not laugh.",
+                    "company": "Your company asked about the goblins and did not laugh.",
+                    "you_ru": "Ты спрашиваешь её про гоблинов и не смеёшься.",
+                    "company_ru": "Твой отряд спросил её про гоблинов и не засмеялся."
+                },
+                {
+                    "deed": "gave_gwyn_fenns_clipboard",
+                    "you": "You gave her Fenn's clipboard. Every debt in the valley is in her kitchen now.",
+                    "company": "Your company gave her Fenn's clipboard. Every debt in the valley is in her kitchen now.",
+                    "you_ru": "Ты отдаёшь ей дощечку Фенна. Теперь все долги долины лежат у неё на кухне.",
+                    "company_ru": "Твой отряд отдал ей дощечку Фенна. Теперь все долги долины лежат у неё на кухне."
+                },
+                {
+                    "deed": "told_gwyn_of_fenns_purse",
+                    "you": "You told her to her face who has Fenn's purse.",
+                    "company": "Your company told her to her face who has Fenn's purse.",
+                    "you_ru": "Ты говоришь ей в глаза, у кого кошель Фенна.",
+                    "company_ru": "Твой отряд сказал ей в глаза, у кого кошель Фенна."
+                },
+                {
+                    "deed": "told_gwyn_of_her_dog",
+                    "you": "You told her about her dog. She asked where it was, and you told her that too.",
+                    "company": "Your company told her about her dog. She asked where it was, and they told her that too.",
+                    "you_ru": "Ты рассказываешь ей о собаке. Она спрашивает, где это было, и ты отвечаешь.",
+                    "company_ru": "О собаке ей рассказал твой отряд. Она спросила, где это было, и ей ответили."
+                },
+                {
+                    "deed": "gave_fenns_salt_to_bald_hill",
+                    "you": "She heard the farm on Bald Hill has salt this winter, off a dead man's wagon, and that you handed it down.",
+                    "company": "She heard the farm on Bald Hill has salt this winter, off a dead man's wagon, and that your company handed it down.",
+                    "you_ru": "Она слышала, что на Лысой горе этой зимой есть соль: с фургона покойника, и подаёшь её ты.",
+                    "company_ru": "Она слышала, что на Лысой горе этой зимой есть соль: с фургона покойника, и отдал её твой отряд.",
+                    "told": true
+                },
+                {
+                    "deed": "passed_the_ridge_farm",
+                    "you": "She heard that a woman stopped the wagon to ask for salt, and that you walked on.",
+                    "company": "She heard that a woman stopped the wagon to ask for salt, and that your company walked on.",
+                    "you_ru": "Она слышала: женщина просит у фургона соли, а ты идёшь дальше.",
+                    "company_ru": "Она слышала: женщина просила у фургона соли, а твой отряд пошёл дальше.",
+                    "told": true
                 }
             ],
-            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her."
+            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her. Keeps a Potion of Animal Friendship for the ram."
         },
         {
             "id": "osric_hale",
@@ -198,6 +263,48 @@
                     "company": "Your company told him to send the goblins' kin to you.",
                     "you_ru": "От тебя он услышал: родню гоблинов отправлять к тебе.",
                     "company_ru": "Твой отряд велел ему отправлять родню гоблинов к вам."
+                },
+                {
+                    "deed": "told_osric",
+                    "you": "You told him how it went at the bridge, and he believed you.",
+                    "company": "Your company told him how it went at the bridge, and he believed it.",
+                    "you_ru": "Ты рассказываешь ему, как всё вышло на мосту, и он верит.",
+                    "company_ru": "Твой отряд рассказал ему, как всё вышло на мосту, и он поверил."
+                },
+                {
+                    "deed": "osric_kept_his_counsel",
+                    "you": "You told him how it went at the bridge. He heard you out and said nothing back.",
+                    "company": "Your company told him how it went at the bridge. He heard them out and said nothing back.",
+                    "you_ru": "Ты рассказываешь ему, как всё вышло на мосту. Он дослушивает и ничего не отвечает.",
+                    "company_ru": "Твой отряд рассказал ему, как всё вышло на мосту. Он дослушал и ничего не ответил."
+                },
+                {
+                    "deed": "asked_osric_who_they_were",
+                    "you": "You asked him who the men on the bridge were. He knew them both by name.",
+                    "company": "Your company asked him who the men on the bridge were. He knew them both by name.",
+                    "you_ru": "Ты спрашиваешь его, кто были те люди на мосту. Он знает обоих по имени.",
+                    "company_ru": "Твой отряд спросил его, кто были те люди на мосту. Он знал обоих по имени."
+                },
+                {
+                    "deed": "told_osric_they_fought_to_the_last",
+                    "you": "You told him the goblins fought to the last. That is what he will tell their kin.",
+                    "company": "Your company told him the goblins fought to the last. That is what he will tell their kin.",
+                    "you_ru": "Ты говоришь ему, что гоблины дрались до последнего. Так он и передаст их родне.",
+                    "company_ru": "Твой отряд сказал ему, что гоблины дрались до последнего. Так он и передаст их родне."
+                },
+                {
+                    "deed": "asked_osric_about_the_yielded",
+                    "you": "You asked him what he would have done with a goblin who gave up. He is still working it out.",
+                    "company": "Your company asked him what he would have done with a goblin who gave up. He is still working it out.",
+                    "you_ru": "Ты спрашиваешь его, что бы он сделал с гоблином, который сдался. Он всё ещё думает.",
+                    "company_ru": "Твой отряд спросил его, что бы он сделал с гоблином, который сдался. Он всё ещё думает."
+                },
+                {
+                    "deed": "killed_pia",
+                    "you": "You killed Pia. There is no soup at the well.",
+                    "company": "Pia died, and your company was there. There is no soup at the well.",
+                    "you_ru": "Пия погибла от твоей руки. Супа у колодца больше нет.",
+                    "company_ru": "Пия погибла, и твой отряд был рядом. Супа у колодца больше нет."
                 }
             ],
             "notes": "Wendford's reeve: careful, proud, worried about money. Sent nobody to take a toll at the Millbeck bridge and is angry that someone does."
@@ -221,7 +328,13 @@
             "carries": {
                 "coins": {
                     "sp": 5
-                }
+                },
+                "items": [
+                    {
+                        "item": "wand_of_magic_detection",
+                        "quantity": 1
+                    }
+                ]
             },
             "look": "A tired warden with a staff, a faded red armband and a stub of chalk behind his ear.",
             "look_ru": "Усталый смотритель с посохом и выцветшей красной повязкой на рукаве, за ухом огрызок мела.",
@@ -284,9 +397,44 @@
                     "company": "Your company told him her purse was lost on the road.",
                     "you_ru": "Смотритель ярмарки услышал от тебя, что её кошель пропал в дороге.",
                     "company_ru": "Твой отряд сказал смотрителю ярмарки, что её кошель пропал в дороге."
+                },
+                {
+                    "deed": "brannock_wrote_her_name",
+                    "you": "You asked him to write only Odda's name on her board, and he did.",
+                    "company": "Your company asked him to write only Odda's name on her board, and he did.",
+                    "you_ru": "Ты просишь его написать на доске только имя Одды. Он так и делает.",
+                    "company_ru": "Твой отряд попросил его написать на доске только имя Одды. Он так и сделал."
+                },
+                {
+                    "deed": "brannock_wrote_the_purse_in",
+                    "you": "You told him Odda's purse came in with the wagon, and he wrote it down.",
+                    "company": "Your company told him Odda's purse came in with the wagon, and he wrote it down.",
+                    "you_ru": "Ты говоришь ему, что кошель Одды приехал вместе с фургоном. Он так и записывает.",
+                    "company_ru": "Твой отряд сказал ему, что кошель Одды приехал вместе с фургоном. Он так и записал."
+                },
+                {
+                    "deed": "owned_up_to_oddas_purse",
+                    "you": "You told him you took Odda's purse. He had the chalk ready.",
+                    "company": "Your company told him who took Odda's purse. He had the chalk ready.",
+                    "you_ru": "Ты признаёшься ему, что кошель Одды у тебя. Мел у него наготове.",
+                    "company_ru": "Твой отряд признался ему, кто взял кошель Одды. Мел у него был наготове."
+                },
+                {
+                    "deed": "waited_at_the_fair_gate",
+                    "you": "You stood in his queue like everybody else.",
+                    "company": "Your company stood in his queue like everybody else.",
+                    "you_ru": "Ты стоишь в его очереди, как все.",
+                    "company_ru": "Твой отряд отстоял его очередь, как все."
+                },
+                {
+                    "deed": "killed_niko",
+                    "you": "You killed Niko. The children came to the fair and there were no fireworks.",
+                    "company": "Niko died, and your company was there. The children came to the fair and there were no fireworks.",
+                    "you_ru": "Нико погиб от твоей руки. Дети пришли на ярмарку, а фейерверка не было.",
+                    "company_ru": "Нико погиб, и твой отряд был рядом. Дети пришли на ярмарку, а фейерверка не было."
                 }
             ],
-            "notes": "Walks the Saltmouth fair ground with a staff in fair week. Tired, fair-minded, short with anyone who draws a blade inside the gate."
+            "notes": "Walks the Saltmouth fair ground with a staff in fair week. Tired, fair-minded, short with anyone who draws a blade inside the gate. Has a Wand of Magic Detection from the harbourmaster, and points it at dice."
         },
         {
             "id": "odda_vell",
@@ -351,6 +499,14 @@
                     "company": "Your company was in the fight where her horse fell.",
                     "you_ru": "В той драке, где у неё пала лошадь, она видела тебя рядом.",
                     "company_ru": "Твой отряд был в той драке, где у неё пала лошадь."
+                },
+                {
+                    "deed": "odda_settled_it",
+                    "you": "You let her speak for her own sacks.",
+                    "company": "Your company let her speak for her own sacks.",
+                    "you_ru": "Ты не мешаешь ей самой говорить за свои мешки.",
+                    "company_ru": "Твой отряд дал ей самой говорить за свои мешки.",
+                    "told": true
                 }
             ],
             "notes": "The caravan's owner on Fair in Wend; on The Way Back she hands the company to Fenn at Saltmouth. Her prose is the pack's prose/npcs/odda_vell.md."
@@ -397,9 +553,80 @@
                     "company": "Your company took Odda's purse at her wheel.",
                     "you_ru": "Кошель Одды у колеса её фургона ушёл тебе в карман.",
                     "company_ru": "Кошель Одды твой отряд забрал себе у колеса её фургона."
+                },
+                {
+                    "deed": "fenn_gave_credit",
+                    "you": "You talked him into salt on credit. He does not expect to see the money.",
+                    "company": "Your company talked him into salt on credit. He does not expect to see the money.",
+                    "you_ru": "Ты уговариваешь его отпустить соль в долг. Денег он увидеть не надеется.",
+                    "company_ru": "Твой отряд уговорил его отпустить соль в долг. Денег он увидеть не надеется.",
+                    "told": true
+                },
+                {
+                    "deed": "fenn_said_no",
+                    "you": "You asked him for salt on credit for the farm woman, and he had to say no with her standing there.",
+                    "company": "Your company asked him for salt on credit for the farm woman, and he had to say no with her standing there.",
+                    "you_ru": "Ты просишь у него соли в долг для женщины с фермы, и отказывать ему приходится при ней.",
+                    "company_ru": "Твой отряд попросил у него соли в долг для женщины с фермы, и отказывать ему пришлось при ней.",
+                    "told": true
+                },
+                {
+                    "deed": "paid_for_the_ridge_salt",
+                    "you": "You paid for the farm woman's salt. He ticked it off.",
+                    "company": "Your company paid for the farm woman's salt. He ticked it off.",
+                    "you_ru": "Ты платишь за соль для женщины с фермы. Он ставит галочку.",
+                    "company_ru": "Твой отряд заплатил за соль для женщины с фермы. Он поставил галочку.",
+                    "told": true
+                },
+                {
+                    "deed": "lost_salt_to_the_rain",
+                    "you": "You pushed on through the rain, and he watched his salt run out of the sacks.",
+                    "company": "Your company pushed on through the rain, and he watched his salt run out of the sacks.",
+                    "you_ru": "Ты идёшь дальше сквозь дождь, а он смотрит, как его соль вытекает из мешков.",
+                    "company_ru": "Твой отряд пошёл дальше сквозь дождь, а он смотрел, как его соль вытекает из мешков.",
+                    "told": true
+                },
+                {
+                    "deed": "gave_their_cloaks_to_the_salt",
+                    "you": "You put your cloak over his sacks. The salt stayed dry and you did not.",
+                    "company": "Your company put its cloaks over his sacks. The salt stayed dry and the company did not.",
+                    "you_ru": "Ты укрываешь его мешки своим плащом. Соль сухая, плащ приходится выжимать.",
+                    "company_ru": "Твой отряд укрыл его мешки своими плащами. Соль осталась сухой, плащи пришлось выжимать.",
+                    "told": true
+                },
+                {
+                    "deed": "fenn_wrote_oddas_line",
+                    "you": "You handed him Odda's board, and he wrote her last line.",
+                    "company": "Your company handed him Odda's board, and he wrote her last line.",
+                    "you_ru": "Ты отдаёшь ему доску Одды, и последнюю строку на ней пишет он.",
+                    "company_ru": "Твой отряд отдал ему доску Одды, и последнюю строку на ней написал он."
+                },
+                {
+                    "deed": "scared_off_the_iron_thieves",
+                    "you": "Your shout woke him, and the iron was still on the wagon.",
+                    "company": "Your company's shout woke him, and the iron was still on the wagon.",
+                    "you_ru": "Его разбудил твой крик, и железо осталось на фургоне.",
+                    "company_ru": "Его разбудил крик твоего отряда, и железо осталось на фургоне.",
+                    "told": true
+                },
+                {
+                    "deed": "tracked_the_iron",
+                    "you": "At first light you went after the two men with the handcart.",
+                    "company": "At first light your company went after the two men with the handcart.",
+                    "you_ru": "На рассвете ты идёшь по следу тех двоих с тележкой.",
+                    "company_ru": "На рассвете твой отряд пошёл по следу тех двоих с тележкой.",
+                    "told": true
                 }
             ],
-            "notes": "The caravan's owner on The Way Back. Knows why salt is dear and never says it; his prose is the pack's prose/npcs/fenn_lusk.md."
+            "notes": "The caravan's owner on The Way Back. Knows why salt is dear and never says it; his prose is the pack's prose/npcs/fenn_lusk.md. Has one packet of Dust of Dryness. It dries a ford, not a sky, and he is saving it.",
+            "carries": {
+                "items": [
+                    {
+                        "item": "dust_of_dryness",
+                        "quantity": 1
+                    }
+                ]
+            }
         },
         {
             "id": "bel_corrin",
@@ -489,6 +716,14 @@
                     "company": "Your company led the wagon away before she reached it.",
                     "you_ru": "Фургон ушёл с тобой, пока она до него не дошла.",
                     "company_ru": "Твой отряд увёл фургон, пока она до него не дошла."
+                },
+                {
+                    "deed": "searched_the_roadfolk_cart",
+                    "you": "You went through her cart for a missing sack and found kettles.",
+                    "company": "Your company went through her cart for a missing sack and found kettles.",
+                    "you_ru": "Ты ищешь в её повозке пропавший мешок и находишь котлы.",
+                    "company_ru": "Твой отряд искал в её повозке пропавший мешок и нашёл котлы.",
+                    "told": true
                 }
             ],
             "notes": "Halfling roadfolk, Tam's mother. Takes no coin for a seat at her fire, because the road is free; tells news as gossip, never as a warning."
@@ -578,6 +813,13 @@
                     "company": "Your company sent him home in his mother's cart.",
                     "you_ru": "Домой в повозке матери его отправило твоё слово.",
                     "company_ru": "Твой отряд отправил его домой в повозке матери."
+                },
+                {
+                    "deed": "tam_followed",
+                    "you": "You told him to go home. He came along behind.",
+                    "company": "Your company told him to go home. He came along behind.",
+                    "you_ru": "Ты велишь ему идти домой. Он идёт следом.",
+                    "company_ru": "Твой отряд велел ему идти домой. Он пошёл следом."
                 }
             ],
             "notes": "Tam Corrin, Bel's son, about ten. Wants the fair, a sword and the one Blade he has picked; a consequence on the young."
@@ -592,7 +834,7 @@
                 "Седж",
                 "матушка Седж"
             ],
-            "monster": "commoner",
+            "monster": "nat20_demo::monster.bog_wife",
             "attitude": "indifferent",
             "look": "An old woman in black knitted fingerless gloves, with a crow on her shoulder and a basket of knotted charms.",
             "look_ru": "Старуха в чёрных вязаных митенках, с вороной на плече и корзиной узелковых оберегов.",
@@ -641,9 +883,57 @@
                     "company": "Your company gave her jar back to her.",
                     "you_ru": "Кувшинчик вернулся к ней из твоих рук.",
                     "company_ru": "Твой отряд вернул ей кувшинчик."
+                },
+                {
+                    "deed": "owes_sedge_a_favour",
+                    "you": "You sent for her, and she came down for your horse. You owe her a favour.",
+                    "company": "Your company sent for her, and she came down for the horse. The company owes her a favour.",
+                    "you_ru": "Ты посылаешь за ней, и она приходит к хромой лошади. Теперь за тобой должок.",
+                    "company_ru": "Твой отряд послал за ней, и она пришла к хромой лошади. Теперь за отрядом должок.",
+                    "told": true
+                },
+                {
+                    "deed": "sedge_forgave",
+                    "you": "You walked back up the track and asked her to look at the horse.",
+                    "company": "Your company walked back up the track and asked her to look at the horse.",
+                    "you_ru": "Ты возвращаешься по тропе и просишь её взглянуть на лошадь.",
+                    "company_ru": "Твой отряд вернулся по тропе и попросил её взглянуть на лошадь.",
+                    "told": true
+                },
+                {
+                    "deed": "spilled_sedges_jar",
+                    "you": "Gwyn told her what became of the jar once you had it.",
+                    "company": "Gwyn told her what became of the jar once your company had it.",
+                    "you_ru": "Гвин рассказала ей, что стало с кувшинчиком, пока он был у тебя.",
+                    "company_ru": "Гвин рассказала ей, что стало с кувшинчиком, пока он был у твоего отряда.",
+                    "told": true
+                },
+                {
+                    "deed": "hung_sedges_charm",
+                    "you": "You hung her charm on the horse lines. She found horsehair in the knot.",
+                    "company": "Your company hung her charm on the horse lines. She found horsehair in the knot.",
+                    "you_ru": "Ты вешаешь её оберег у коновязи. В узелке она находит конский волос.",
+                    "company_ru": "Твой отряд повесил её оберег у коновязи. В узелке она нашла конский волос.",
+                    "told": true
+                },
+                {
+                    "deed": "slept_under_sedges_charm",
+                    "you": "You slept with her charm by the fire. She found soot in the knot.",
+                    "company": "Your company slept with her charm by the fire. She found soot in the knot.",
+                    "you_ru": "Ты спишь у костра с её оберегом. В узелке она находит сажу.",
+                    "company_ru": "Твой отряд спал у костра с её оберегом. В узелке она нашла сажу.",
+                    "told": true
                 }
             ],
-            "notes": "The bog-wife of the hill moss. Talks only to Gwyn, so what the Blades do in front of her reaches the Highsteads and nobody else."
+            "notes": "The bog-wife of the hill moss. Talks only to Gwyn, so what the Blades do in front of her reaches the Highsteads and nobody else. Wears a Periapt of Health and has not had a cold since she was a girl. She casts a little, for beasts and for leaving no tracks, and calls none of it magic.",
+            "carries": {
+                "items": [
+                    {
+                        "item": "periapt_of_health",
+                        "quantity": 1
+                    }
+                ]
+            }
         },
         {
             "id": "sister_agna",
@@ -708,6 +998,20 @@
                     "company": "Your company gave her coin for the road home.",
                     "you_ru": "Деньги на дорогу домой она получила от тебя.",
                     "company_ru": "Твой отряд дал ей денег на дорогу домой."
+                },
+                {
+                    "deed": "thanked_agna",
+                    "you": "You thanked her for the drawing in the mud and did not look at it for long.",
+                    "company": "Your company thanked her for the drawing in the mud and did not look at it for long.",
+                    "you_ru": "Ты благодаришь её за рисунок в грязи и почти сразу отводишь глаза.",
+                    "company_ru": "Твой отряд поблагодарил её за рисунок в грязи и почти сразу отвёл глаза."
+                },
+                {
+                    "deed": "agna_rubbed_it_out",
+                    "you": "You looked at her drawing in the mud for a long time, and she rubbed it out.",
+                    "company": "Your company looked at her drawing in the mud for a long time, and she rubbed it out.",
+                    "you_ru": "Ты долго смотришь на её рисунок в грязи, и она его стирает.",
+                    "company_ru": "Твой отряд долго смотрел на её рисунок в грязи, и она его стёрла."
                 }
             ],
             "notes": "One of Embra's pilgrims, under a vow of silence until the sea at Saltmouth. Will not ride a wagon that carries grave coins."
@@ -794,6 +1098,27 @@
                     "company": "Your company asked him to come with it.",
                     "you_ru": "От тебя он услышал: пойдём вместе.",
                     "company_ru": "Твой отряд позвал его с собой."
+                },
+                {
+                    "deed": "heard_of_the_hollow_king",
+                    "you": "He told you a name and wished he hadn't.",
+                    "company": "He told your company a name and wished he hadn't.",
+                    "you_ru": "Он назвал тебе одно имя и сразу об этом пожалел.",
+                    "company_ru": "Он назвал твоему отряду одно имя и сразу об этом пожалел."
+                },
+                {
+                    "deed": "heard_tobins_lie",
+                    "you": "You asked about his hands, and he told you a funny story.",
+                    "company": "Your company asked about his hands, and he told a funny story.",
+                    "you_ru": "Ты спрашиваешь про его руки, и он рассказывает смешную историю.",
+                    "company_ru": "Твой отряд спросил про его руки, и он рассказал смешную историю."
+                },
+                {
+                    "deed": "let_tobin_go",
+                    "you": "He saw the fight from the bend, and you let him go his way.",
+                    "company": "He saw the fight from the bend, and your company let him go his way.",
+                    "you_ru": "Он видел драку с поворота, и ты отпускаешь его идти своей дорогой.",
+                    "company_ru": "Он видел драку с поворота, и твой отряд отпустил его идти своей дорогой."
                 }
             ],
             "notes": "Once a battle-mage's assistant in the lord's border war, the war the Undersigned fought in; his spells mostly fizzle. The valley's loudest carrier: what is done in front of him reaches the fair."
@@ -873,9 +1198,41 @@
                     "company": "Your company faced him down at his own stall.",
                     "you_ru": "У его же прилавка его поставило на место твоё слово.",
                     "company_ru": "Твой отряд поставил его на место у его же прилавка."
+                },
+                {
+                    "deed": "forded_the_company_toll",
+                    "you": "His clerk watched you turn the wagon upstream, away from the bridge.",
+                    "company": "His clerk watched your company turn the wagon upstream, away from the bridge.",
+                    "you_ru": "Его писарь видел, как ты уводишь фургон от моста вверх по ручью.",
+                    "company_ru": "Его писарь видел, как твой отряд увёл фургон от моста вверх по ручью.",
+                    "told": true
+                },
+                {
+                    "deed": "asked_after_the_brothers",
+                    "you": "You asked his clerk at the bridge about two brothers. The clerk had never heard of them.",
+                    "company": "Your company asked his clerk at the bridge about two brothers. The clerk had never heard of them.",
+                    "you_ru": "Ты спрашиваешь его писаря на мосту про двух братьев. Писарь о них впервые слышит.",
+                    "company_ru": "Твой отряд спросил его писаря на мосту про двух братьев. Писарь о них впервые слышал.",
+                    "told": true
+                },
+                {
+                    "deed": "let_the_sack_go",
+                    "you": "He heard a sack went missing from your wagon and nobody went looking for it.",
+                    "company": "He heard a sack went missing from your company's wagon and nobody went looking for it.",
+                    "you_ru": "Он слышал, что с твоего фургона пропал мешок и никто его не искал.",
+                    "company_ru": "Он слышал, что с фургона твоего отряда пропал мешок и никто его не искал.",
+                    "told": true
                 }
             ],
-            "notes": "Buys hill farmers' debts and the harvest on paper. Set Col and Dunn on the Millbeck bridge to slow Odda's wagon; never says so."
+            "notes": "Buys hill farmers' debts and the harvest on paper. Set Col and Dunn on the Millbeck bridge to slow Odda's wagon; never says so. Carries one of two Sending Stones; his clerk at the bridge has the other. That is how he knows what the bridge knows. The two drovers who counted the sacks at the river fires were his, and they took the missing one.",
+            "carries": {
+                "items": [
+                    {
+                        "item": "sending_stones",
+                        "quantity": 1
+                    }
+                ]
+            }
         },
         {
             "id": "col",
@@ -924,6 +1281,22 @@
                     "company": "Your company left him in the stocks.",
                     "you_ru": "В колодках он остался по твоему слову.",
                     "company_ru": "Твой отряд оставил его в колодках."
+                },
+                {
+                    "deed": "fed_the_toll_men",
+                    "you": "You gave him and his brother food for the road instead of a toll.",
+                    "company": "Your company gave him and his brother food for the road instead of a toll.",
+                    "you_ru": "Ты даёшь им с братом еды в дорогу вместо пошлины.",
+                    "company_ru": "Твой отряд дал им с братом еды в дорогу вместо пошлины.",
+                    "told": true
+                },
+                {
+                    "deed": "heard_of_rufus_paper",
+                    "you": "He told you about the debt paper, there on the bridge.",
+                    "company": "He told your company about the debt paper, there on the bridge.",
+                    "you_ru": "Про долговую бумагу он рассказывает тебе там же, на мосту.",
+                    "company_ru": "Про долговую бумагу он рассказал твоему отряду там же, на мосту.",
+                    "told": true
                 }
             ],
             "notes": "Of the two brothers from the farm on Bald Hill, the one who does the talking; counts every coin by cutting a notch in a stick he cut himself, the way the reeve keeps the chest. Sat on the bridge to pay Rufus a farm debt."
@@ -995,6 +1368,13 @@
                     "company": "Your company showed the crowd the receipt for the bridge toll.",
                     "you_ru": "Расписку за пошлину на мосту толпа увидела в твоих руках.",
                     "company_ru": "Твой отряд показал толпе расписку за пошлину на мосту."
+                },
+                {
+                    "deed": "wendford_turned_cold",
+                    "you": "You pushed at the crowd on the green, and nobody moved. She counted them.",
+                    "company": "Your company pushed at the crowd on the green, and nobody moved. She counted them.",
+                    "you_ru": "Ты идёшь прямо на толпу на площади, и никто не двигается с места. Она всех считает.",
+                    "company_ru": "Твой отряд пошёл прямо на толпу на площади, и никто не двинулся с места. Она всех сосчитала."
                 }
             ],
             "notes": "Osric's niece, about eight. Does the crowd's sums out loud and wrong on purpose; a year on she is the one who moves to the web-kneelers (compass, Nell's road)."
@@ -1195,7 +1575,13 @@
             "carries": {
                 "coins": {
                     "gp": 20
-                }
+                },
+                "items": [
+                    {
+                        "item": "eyes_of_charming",
+                        "quantity": 1
+                    }
+                ]
             },
             "look": "A man with a long list and a grey knitted tie with a square bottom, tucked between the buttons of his shirt.",
             "look_ru": "Человек с длинным списком; серый вязаный галстук с прямым концом заправлен между пуговицами рубашки.",
@@ -1222,7 +1608,7 @@
                     "company_ru": "После твоего отряда ворота на сушу стояли открытые. Ему пришлось записать, чьих рук это дело."
                 }
             ],
-            "notes": "Counts beasts and hands for the harbourmaster on Cork Island, from The Yellow Flag (same id there). Has no place here: he comes only with a pack whose scene stands him."
+            "notes": "Counts beasts and hands for the harbourmaster on Cork Island, from The Yellow Flag (same id there). Has no place here: he comes only with a pack whose scene stands him. Has a pair of lenses, the Eyes of Charming, for crews on their tenth day of quarantine. He never uses them on the party. Whoever he has charmed knows it afterwards, and he writes that down too."
         },
         {
             "id": "ships_mate",
@@ -1241,7 +1627,13 @@
             "carries": {
                 "coins": {
                     "gp": 15
-                }
+                },
+                "items": [
+                    {
+                        "item": "eyes_of_the_eagle",
+                        "quantity": 1
+                    }
+                ]
             },
             "look": "A woman in a brown windcheater, working a lost white drawstring back along the inside of its hem.",
             "look_ru": "Женщина в коричневой ветровке; пальцами она гонит по подолу изнутри убежавший белый шнурок.",
@@ -1261,7 +1653,7 @@
                     "company_ru": "Последний ларь открыли при твоём отряде, и её корабль ушёл на день позже."
                 }
             ],
-            "notes": "Runs the lord's beast ship while it waits, from The Yellow Flag (same id there). Has no place here: she comes only with that pack's scenes."
+            "notes": "Runs the lord's beast ship while it waits, from The Yellow Flag (same id there). Has no place here: she comes only with that pack's scenes. Wears the Eyes of the Eagle on watch."
         },
         {
             "id": "harbourmasters_boy",
@@ -1584,6 +1976,1057 @@
                 }
             ],
             "notes": "Amos's daughter, from Full Board (same id there). Has work of her own; never in a fight. Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "arn",
+            "name": "Arn, who watches the ridge",
+            "name_ru": "Арн, который следит за гребнем",
+            "names": [
+                "Arn",
+                "Арн",
+                "Арна",
+                "Арну",
+                "Арном",
+                "Арне"
+            ],
+            "monster": "scout",
+            "place": "highsteads",
+            "anchor": "track_down",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "sp": 3
+                },
+                "items": [
+                    {
+                        "item": "bracers_of_archery",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "efficient_quiver",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A long man with a bow, in a brown knitted balaclava rolled up into a cap.",
+            "look_ru": "Долговязый человек с луком, в коричневой вязаной балаклаве, подвёрнутой на манер шапки.",
+            "heard": "They say the steward owes him for two autumns of goblins.",
+            "heard_ru": "Говорят, управляющий должен ему за гоблинов уже за две осени.",
+            "remembers": [
+                {
+                    "deed": "left_the_cairn_stones",
+                    "you": "He read your wagon's tracks at the old cairn. The coppers were still on top.",
+                    "company": "He read your company's tracks at the old cairn. The coppers were still on top.",
+                    "you_ru": "По следам у старых камней он прочёл, что ты проходишь мимо. Медяки лежали на месте.",
+                    "company_ru": "По следам у старых камней он прочёл, что твой отряд прошёл мимо. Медяки лежали на месте.",
+                    "told": true
+                },
+                {
+                    "deed": "passed_the_barrow_lights",
+                    "you": "From the ridge he watched you walk past the lights in the barrows without stopping.",
+                    "company": "From the ridge he watched your company walk past the lights in the barrows without stopping.",
+                    "you_ru": "С гребня он видел, как ты идёшь мимо огней у курганов и не останавливаешься.",
+                    "company_ru": "С гребня он видел, как твой отряд прошёл мимо огней у курганов и не остановился.",
+                    "told": true
+                },
+                {
+                    "deed": "saw_the_barrow_lights",
+                    "you": "From the ridge he watched you walk in among the lights in the barrows and come out again.",
+                    "company": "From the ridge he watched one of your company walk in among the lights in the barrows and come out again.",
+                    "you_ru": "С гребня он видел, как ты уходишь к огням у курганов и возвращаешься.",
+                    "company_ru": "С гребня он видел, как кто-то из твоего отряда ушёл к огням у курганов и вернулся.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_lio",
+                    "you": "You killed Lio. The sheep have not come down since.",
+                    "company": "Lio died, and your company was there. The sheep have not come down since.",
+                    "you_ru": "Лио погиб от твоей руки. Овцы с тех пор не спускались.",
+                    "company_ru": "Лио погиб, и твой отряд был рядом. Овцы с тех пор не спускались."
+                }
+            ],
+            "notes": "Wants the steward's goblin bounty, two autumns unpaid. He has seen the same low fires Gwyn has, and told her she dreamt them, because a fire he reports is a fire he has to go and count. Reads tracks for anybody who asks. Wears Bracers of Archery; his arrows are in an Efficient Quiver."
+        },
+        {
+            "id": "lio",
+            "name": "Lio, who pipes the flocks down",
+            "name_ru": "Лио, который сгоняет отары дудкой",
+            "names": [
+                "Lio",
+                "Лио"
+            ],
+            "monster": "satyr",
+            "place": "highsteads",
+            "anchor": "fold_gate",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "cp": 22
+                },
+                "items": [
+                    {
+                        "item": "pipes_of_haunting",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "cloak_of_elvenkind",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A satyr with a set of pipes, in rust-coloured leg warmers that have slid down to his hooves.",
+            "look_ru": "Сатир со свирелью, в рыжих гетрах, съехавших до самых копыт.",
+            "heard": "They say the sheep come down to get away from the pipes.",
+            "heard_ru": "Говорят, овцы спускаются, лишь бы не слышать его свирели.",
+            "remembers": [
+                {
+                    "deed": "killed_arn",
+                    "you": "You killed Arn. Nobody watches the ridge at night.",
+                    "company": "Arn died, and your company was there. Nobody watches the ridge at night.",
+                    "you_ru": "Арн погиб от твоей руки. По ночам на гребень никто больше не смотрит.",
+                    "company_ru": "Арн погиб, и твой отряд был рядом. По ночам на гребень никто больше не смотрит."
+                }
+            ],
+            "notes": "Pipes the flocks down off the summer grass and is paid by the head. The goblins made this autumn's count short, and the farmers take it out of his pay. He believes the sheep like the music. The pipes are Pipes of Haunting; the Cloak of Elvenkind is for when the count is short and somebody wants a word."
+        },
+        {
+            "id": "vilma",
+            "name": "Vilma, the surveyor",
+            "name_ru": "землемерша Вильма",
+            "names": [
+                "Vilma",
+                "Вильма",
+                "Вильмы",
+                "Вильме",
+                "Вильму",
+                "Вильмой"
+            ],
+            "monster": "nat20_demo::monster.council_surveyor",
+            "place": "highsteads",
+            "anchor": "farmhouse_door",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 3
+                },
+                "items": [
+                    {
+                        "item": "helm_of_comprehending_languages",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "lantern_of_revealing",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A woman in a camel duffel coat with one toggle gone and a survey peg buttoned in its place.",
+            "look_ru": "Женщина в верблюжьем пальто с капюшоном; вместо одной деревянной пуговицы в петлю вдет межевой колышек.",
+            "heard": "They say she has been shown the end of the line many times, and never twice in one spot.",
+            "heard_ru": "Говорят, край межи ей показывали уже много раз, и всё в разных местах.",
+            "remembers": [
+                {
+                    "deed": "killed_nils",
+                    "you": "You killed Nils. The levy's clerk still has him down as sent home.",
+                    "company": "Nils died, and your company was there. The levy's clerk still has him down as sent home.",
+                    "you_ru": "Нильс погиб от твоей руки. У полкового писаря он до сих пор записан отпущенным домой.",
+                    "company_ru": "Нильс погиб, и твой отряд был рядом. У полкового писаря он до сих пор записан отпущенным домой."
+                }
+            ],
+            "notes": "A surveyor for the Wizards' Council, sent to find where the drawn line ends. When she finds it she can go home. Every family on the Highsteads shows her a different spot, each on a neighbour's grass, and every one of them swears. Understands them all: she wears a Helm of Comprehending Languages. Walks the line at night with a Lantern of Revealing. Casts if she must, and writes down that she did. One of several surveyors in the hills."
+        },
+        {
+            "id": "nils",
+            "name": "Nils, who guards the stones",
+            "name_ru": "Нильс, который сторожит камни",
+            "names": [
+                "Nils",
+                "Нильс",
+                "Нильса",
+                "Нильсу",
+                "Нильсом",
+                "Нильсе"
+            ],
+            "monster": "warrior_infantry",
+            "place": "highsteads",
+            "anchor": "farmhouse_door",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "cp": 9
+                },
+                "items": [
+                    {
+                        "item": "ring_of_warmth",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "goggles_of_night",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A soldier with a spear, a string vest showing at the open collar.",
+            "look_ru": "Солдат с копьём; в расстёгнутом вороте видна майка-сетка.",
+            "heard": "They say he guards the surveyor's stones all night, and in the morning there are fewer of them.",
+            "heard_ru": "Говорят, он всю ночь сторожит камни землемерши, а утром камней меньше.",
+            "remembers": [
+                {
+                    "deed": "killed_vilma",
+                    "you": "You killed Vilma. He goes out at night to look at her stones. Nobody pays him to.",
+                    "company": "Vilma died, and your company was there. He goes out at night to look at her stones. Nobody pays him to.",
+                    "you_ru": "Вильма погибла от твоей руки. Он ходит ночью смотреть на её камни. За это ему не платят.",
+                    "company_ru": "Вильма погибла, и твой отряд был рядом. Он ходит ночью смотреть на её камни. За это ему не платят."
+                }
+            ],
+            "notes": "Guards Vilma's boundary stones. They go in the night all the same, and he has never seen who. Wants his discharge. The levy's clerk has him down as already paid off, so nobody owes him a wage and nobody can let him go. Never cold: a Ring of Warmth. The Goggles of Night were issued to him and are down as returned."
+        },
+        {
+            "id": "zeb",
+            "name": "Zeb, the tooth-puller",
+            "name_ru": "зубодёр Зеб",
+            "names": [
+                "Zeb",
+                "Зеб",
+                "Зеба",
+                "Зебу",
+                "Зебом",
+                "Зебе"
+            ],
+            "monster": "nat20_demo::monster.tooth_puller",
+            "place": "wendford",
+            "anchor": "the_ford",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "sp": 11
+                },
+                "items": [
+                    {
+                        "item": "periapt_of_wound_closure",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "potion_of_poison",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A cheerful man in a white nylon barber's coat that buttons on the shoulder.",
+            "look_ru": "Весёлый человек в белом нейлоновом халате парикмахера с пуговицами на плече.",
+            "heard": "They say he works by the ford because the river is louder than the patients.",
+            "heard_ru": "Говорят, он работает у брода, потому что река громче пациентов.",
+            "remembers": [
+                {
+                    "deed": "scared_off_the_iron_thieves",
+                    "you": "He was up late when you shouted, and he put his light out so that nobody would see it.",
+                    "company": "He was up late when one of your company shouted, and he put his light out so that nobody would see it.",
+                    "you_ru": "Ты кричишь в темноте, а он ещё не ложился и гасит свет, чтобы его не увидели.",
+                    "company_ru": "Кто-то из твоего отряда закричал в темноте, а он ещё не ложился и погасил свет, чтобы его не увидели.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_dora",
+                    "you": "You killed Dora. He says there was not a bad tooth in her head.",
+                    "company": "Dora died, and your company was there. He says there was not a bad tooth in her head.",
+                    "you_ru": "Дора погибла от твоей руки. Он говорит, что зубы у неё были все до одного здоровые.",
+                    "company_ru": "Дора погибла, и твой отряд был рядом. Он говорит, что зубы у неё были все до одного здоровые."
+                }
+            ],
+            "notes": "Sure that Osric Hale's scarf hides a bad tooth, and wants to pull it. Osric says his teeth are his own business. Works at the ford so the river covers the noise. A cold touch numbs the jaw, a limp arm does not hit back, and for the worst ones he puts the light out. Wears a Periapt of Wound Closure over the coat, for trust. The Potion of Poison is for rats, and he says so before anybody asks."
+        },
+        {
+            "id": "dora",
+            "name": "Dora, who sells buttons",
+            "name_ru": "Дора, которая торгует пуговицами",
+            "names": [
+                "Dora",
+                "Дора",
+                "Доры",
+                "Доре",
+                "Дору",
+                "Дорой"
+            ],
+            "monster": "spy",
+            "place": "wendford",
+            "anchor": "alehouse_door",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 4,
+                    "sp": 6
+                },
+                "items": [
+                    {
+                        "item": "eyes_of_minute_seeing",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "ring_of_mind_shielding",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A woman with a tray of buttons, in a maroon velvet blazer that has one button missing.",
+            "look_ru": "Женщина с лотком пуговиц, в бордовом бархатном пиджаке, на котором одной пуговицы не хватает.",
+            "heard": "They say she never has the button you need, and stays to talk about it.",
+            "heard_ru": "Говорят, нужной пуговицы у неё никогда нет, зато поговорить об этом она всегда останется.",
+            "remembers": [
+                {
+                    "deed": "wendford_turned_cold",
+                    "you": "She watched from the alehouse door as you pushed at the crowd and nobody moved.",
+                    "company": "She watched from the alehouse door as your company pushed at the crowd and nobody moved.",
+                    "you_ru": "Она смотрела от дверей трактира, как ты идёшь на толпу, а толпа стоит.",
+                    "company_ru": "Она смотрела от дверей трактира, как твой отряд шёл на толпу, а толпа стояла.",
+                    "told": true
+                },
+                {
+                    "deed": "sold_salt_at_their_price",
+                    "you": "She stood at the alehouse door and counted the sacks you sold.",
+                    "company": "She stood at the alehouse door and counted the sacks your company sold.",
+                    "you_ru": "Она стояла в дверях трактира и считала мешки, которые ты продаёшь.",
+                    "company_ru": "Она стояла в дверях трактира и считала мешки, которые продал твой отряд.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_zeb",
+                    "you": "You killed Zeb. She sewed the shoulder of his coat before they buried him.",
+                    "company": "Zeb died, and your company was there. She sewed the shoulder of his coat before they buried him.",
+                    "you_ru": "Зеб погиб от твоей руки. Перед похоронами она пришила ему пуговицу на плечо.",
+                    "company_ru": "Зеб погиб, и твой отряд был рядом. Перед похоронами она пришила ему пуговицу на плечо."
+                }
+            ],
+            "notes": "Sells buttons and spies for Saltmouth's treasury. Wants the man who brought salt over the hill for years. He has stopped coming, and nobody will name him to a stranger. She knows why salt is dear and never says it. Wears a Ring of Mind Shielding, and counts sacks from the alehouse door through Eyes of Minute Seeing."
+        },
+        {
+            "id": "pia",
+            "name": "Pia, with the soup",
+            "name_ru": "Пия с супом",
+            "names": [
+                "Pia",
+                "Пия",
+                "Пии",
+                "Пие",
+                "Пию",
+                "Пией"
+            ],
+            "monster": "nat20_demo::monster.soup_sister",
+            "place": "wendford",
+            "anchor": "the_well",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "cp": 30
+                },
+                "items": [
+                    {
+                        "item": "decanter_of_endless_water",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "bead_of_nourishment",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A broad-shouldered woman with a ladle, in a knitted tank top with a diamond pattern.",
+            "look_ru": "Плечистая женщина с половником, в вязаной безрукавке ромбами.",
+            "heard": "They say there is always enough of her soup, and that this is what is wrong with it.",
+            "heard_ru": "Говорят, супа у неё всегда хватает на всех, в том-то и беда.",
+            "remembers": [
+                {
+                    "deed": "asked_osric_about_the_yielded",
+                    "you": "You asked the reeve about a goblin who gave up. She is waiting for his answer too.",
+                    "company": "Your company asked the reeve about a goblin who gave up. She is waiting for his answer too.",
+                    "you_ru": "Ты спрашиваешь старосту про гоблина, который сдался. Ответа ждёт и она.",
+                    "company_ru": "Твой отряд спросил старосту про гоблина, который сдался. Ответа ждёт и она.",
+                    "told": true
+                }
+            ],
+            "notes": "Embra's soup, by the well, for whoever comes. Was a soldier and still ladles like one. She can water the pot for ever, out of a Decanter of Endless Water, and has never found a way to thicken it. Keeps one Bead of Nourishment for whoever cannot wait. Heals what she can. If somebody hits a guest of hers, the ladle comes down with the light behind it."
+        },
+        {
+            "id": "zeyna",
+            "name": "Zeyna, the arms trader",
+            "name_ru": "торговка оружием Зейна",
+            "names": [
+                "Zeyna",
+                "Зейна",
+                "Зейны",
+                "Зейне",
+                "Зейну",
+                "Зейной"
+            ],
+            "monster": "commoner",
+            "place": "midwend",
+            "anchor": "roadside",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 18
+                },
+                "items": [
+                    {
+                        "item": "rapier_plus_1",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "arrow_plus_1",
+                        "quantity": 5
+                    },
+                    {
+                        "item": "shield_plus_1",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "spear_of_warning",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "adamantine_breastplate",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "mithral_chain_shirt",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "javelin_of_lightning",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "sentinel_shield",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A trader on the tail of a wagon full of long bundles, in coral plastic clip-on earrings.",
+            "look_ru": "Торговка на задке повозки с длинными свёртками, в ушах коралловые пластмассовые клипсы.",
+            "heard": "They say she will not sell you a sword, but she will let you have one.",
+            "heard_ru": "Говорят, меча она не продаст, но взять даст.",
+            "remembers": [
+                {
+                    "deed": "killed_lucy",
+                    "you": "You killed Lucy. She keeps the hound's belt under the goods.",
+                    "company": "Lucy died, and your company was there. She keeps the hound's belt under the goods.",
+                    "you_ru": "Люся погибла от твоей руки. Пояс собаки Зейна держит под товаром.",
+                    "company_ru": "Люся погибла, и твой отряд был рядом. Пояс собаки Зейна держит под товаром."
+                },
+                {
+                    "deed": "killed_paula",
+                    "you": "You killed Paula. Zeyna has the paper she signed, and has not read it.",
+                    "company": "Paula died, and your company was there. Zeyna has the paper she signed, and has not read it.",
+                    "you_ru": "Паула погибла от твоей руки. Бумага, которую она подписала, теперь у Зейны. Зейна её не читала.",
+                    "company_ru": "Паула погибла, и твой отряд был рядом. Бумага, которую она подписала, теперь у Зейны. Зейна её не читала."
+                }
+            ],
+            "notes": "Trades in arms from far off. Wants to sell at the fair, but caravans trade a mile from the town and never inside it, so she stops here. Her rule: one piece to a company, ever, and only against something of theirs she can see they would come back for; when the piece comes back, she gives it back. Never for coin.\nWhat she has, and where it came from: a rapier +1, pawned by a fencing master who wrote later that he had bought an armchair. Five arrows +1, the prize at an archers' feast nobody won for nine years; the town sold the prize. A shield +1 that hung over an inn called the Shield, until the new owner renamed it the Duck. A Spear of Warning, sold by a night watchman who wanted to sleep. An adamantine breastplate made to a duke's own measurements; nobody told the smith he had flattered himself. A mithral chain shirt a bride wore under the dress on her father's advice; the marriage went well. A Javelin of Lightning that stood on a barn roof sixty years and took every storm; the heirs sold the barn. A Sentinel Shield from a gatehouse, which went with the furniture when the town let its last gatekeeper go."
+        },
+        {
+            "id": "lucy",
+            "name": "Lucy, under the wagon",
+            "name_ru": "Люся под повозкой",
+            "names": [
+                "Lucy",
+                "Люся",
+                "Люси",
+                "Люсе",
+                "Люсю",
+                "Люсей"
+            ],
+            "monster": "hell_hound",
+            "place": "midwend",
+            "anchor": "roadside",
+            "attitude": "indifferent",
+            "look": "A black hound the size of a calf, smoke at the nostrils, chained under the wagon, with a wide elastic dress belt and its gilt butterfly clasp for a collar.",
+            "look_ru": "Чёрная псина ростом с телёнка, из ноздрей дымок; сидит на цепи под повозкой, а вместо ошейника широкий эластичный пояс от платья с золотой бабочкой на пряжке.",
+            "heard": "They say no one has robbed that wagon, and no one has parked hay near it twice.",
+            "heard_ru": "Говорят, эту повозку никто не грабил, а сено рядом с ней второй раз никто не ставил.",
+            "remembers": [
+                {
+                    "deed": "killed_zeyna",
+                    "you": "You killed Zeyna. Nobody took the chain off.",
+                    "company": "Zeyna died, and your company was there. Nobody took the chain off.",
+                    "you_ru": "Зейна погибла от твоей руки. Цепь так никто и не снял.",
+                    "company_ru": "Зейна погибла, и твой отряд был рядом. Цепь так никто и не снял."
+                }
+            ],
+            "notes": "A Hell Hound on a chain under Zeyna's wagon. Wants off the chain at the halt. Last time the hay went. Zeyna gains by her: no thief, and no firewood to buy. Understands what is said and answers with the ears. Lucy counts as a person: she is asked, thanked and blamed like one."
+        },
+        {
+            "id": "goran",
+            "name": "Goran of the Free Host",
+            "name_ru": "Горан из Вольницы",
+            "names": [
+                "Goran",
+                "Горан",
+                "Горана",
+                "Горану",
+                "Гораном",
+                "Горане"
+            ],
+            "monster": "warrior_veteran",
+            "place": "midwend",
+            "anchor": "ahead",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 25
+                },
+                "items": [
+                    {
+                        "item": "boots_of_the_winterlands",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "gloves_of_missile_snaring",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A grey-whiskered horseman without a horse, in a brown suede waistcoat that has lost half its fringe.",
+            "look_ru": "Седоусый конник без коня, в коричневом замшевом жилете, у которого осталась половина бахромы.",
+            "heard": "They say he has come to buy iron and will not sign for it.",
+            "heard_ru": "Говорят, он приехал купить железа и не хочет за него расписываться.",
+            "remembers": [
+                {
+                    "deed": "killed_savva",
+                    "you": "You killed Savva. Goran still has to tell his wife that her brother is dead.",
+                    "company": "Savva died, and your company was there. Goran still has to tell his wife that her brother is dead.",
+                    "you_ru": "Савва погиб от твоей руки. Горану ещё говорить жене, что её брата больше нет.",
+                    "company_ru": "Савва погиб, и твой отряд был рядом. Горану ещё говорить жене, что её брата больше нет."
+                }
+            ],
+            "notes": "Of the Free Host, up from beyond the Dyke to buy iron for ploughs. The seller wants a signed paper. His people swear to a thing and sign nothing, so for eight days he has had the coin and no iron. Has already sworn, twice, louder the second time. Wears Boots of the Winterlands and Gloves of Missile Snaring."
+        },
+        {
+            "id": "savva",
+            "name": "Savva, who whispers",
+            "name_ru": "Савва, который шепчет",
+            "names": [
+                "Savva",
+                "Савва",
+                "Саввы",
+                "Савве",
+                "Савву",
+                "Саввой"
+            ],
+            "monster": "berserker",
+            "place": "midwend",
+            "anchor": "ahead",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "sp": 4
+                },
+                "items": [
+                    {
+                        "item": "stone_of_good_luck",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "An enormous man in a tie-dyed undershirt washed nearly grey, who speaks in a whisper.",
+            "look_ru": "Огромный человек в майке, крашенной узлами и застиранной почти до серого; говорит шёпотом.",
+            "heard": "They say he promised his sister something, and that everyone is grateful to her.",
+            "heard_ru": "Говорят, он что-то пообещал сестре, и все ей за это благодарны.",
+            "remembers": [
+                {
+                    "deed": "killed_goran",
+                    "you": "You killed Goran. Savva said his name out loud, once.",
+                    "company": "Goran died, and your company was there. Savva said his name out loud, once.",
+                    "you_ru": "Горан погиб от твоей руки. Савва один раз произнёс его имя вслух.",
+                    "company_ru": "Горан погиб, и твой отряд был рядом. Савва один раз произнёс его имя вслух."
+                }
+            ],
+            "notes": "Goran's wife's brother. A berserker, sworn to her not to raise his voice in the lord's country. Only she can release him, and she is beyond the Dyke, so he whispers: to horses, to Goran, in an argument. If he is ever made to shout, he is sorry before it is over. Keeps a Stone of Good Luck in his cheek, against talking."
+        },
+        {
+            "id": "paula",
+            "name": "Paula, who signed",
+            "name_ru": "Паула, которая подписала",
+            "names": [
+                "Paula",
+                "Паула",
+                "Паулы",
+                "Пауле",
+                "Паулу",
+                "Паулой"
+            ],
+            "monster": "nat20_demo::monster.clause_debtor",
+            "place": "midwend",
+            "anchor": "behind",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "sp": 7
+                },
+                "items": [
+                    {
+                        "item": "amulet_of_proof_against_detection_and_location",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "pearl_of_power",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A tidy woman with a rolled paper, in a cream blouse with a floppy bow at the neck.",
+            "look_ru": "Аккуратная женщина со свёрнутой бумагой, в кремовой блузке с мягким бантом у горла.",
+            "heard": "They say she asks people to listen to her read, and that nobody has stayed to the end.",
+            "heard_ru": "Говорят, она просит послушать, как она читает, и до конца ещё никто не дослушал.",
+            "remembers": [
+                {
+                    "deed": "read_the_company_paper",
+                    "you": "The clerk at the bridge told her that you read his paper to the end and paid nothing for it.",
+                    "company": "The clerk at the bridge told her that your company read his paper to the end and paid nothing for it.",
+                    "you_ru": "Писарь на мосту рассказал ей, что ты дочитываешь его бумагу до конца и ничего за это не платишь.",
+                    "company_ru": "Писарь на мосту рассказал ей, что твой отряд дочитал его бумагу до конца и ничего за это не заплатил.",
+                    "told": true
+                }
+            ],
+            "notes": "Signed the notary's paper without reading it. From first snow she holds his candle, every night, for as long as he writes. One clause lets her pass this on to anyone who hears the paper read to the end. She says so first, being honest, and nobody stays that long. The paper gave her what it promised: a bolt that never misses by much, a curse, and fire for whoever hurts her. Wears an Amulet of Proof against Detection and Location; he finds her anyway. The Pearl of Power was the advance."
+        },
+        {
+            "id": "dita",
+            "name": "Dita, who collects",
+            "name_ru": "Дита, которая собирает долги",
+            "names": [
+                "Dita",
+                "Дита",
+                "Диты",
+                "Дите",
+                "Диту",
+                "Дитой"
+            ],
+            "monster": "tough_boss",
+            "place": "wendmouth",
+            "anchor": "the_quay",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 2,
+                    "sp": 5
+                },
+                "items": [
+                    {
+                        "item": "dust_of_sneezing_and_choking",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "circlet_of_blasting",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A short, solid woman in a grey double-breasted jacket, the sleeves pushed up to the elbows.",
+            "look_ru": "Невысокая крепкая женщина в сером двубортном пиджаке с рукавами, поддёрнутыми до локтей.",
+            "heard": "They say she asks once, politely, and that most people only need the once.",
+            "heard_ru": "Говорят, она просит один раз, вежливо, и большинству хватает одного раза.",
+            "remembers": [
+                {
+                    "deed": "gave_rufus_back_his_coin",
+                    "you": "You gave Rufus's coin back to her men. She had no trouble that day.",
+                    "company": "Your company gave Rufus's coin back to her men. She had no trouble that day.",
+                    "you_ru": "Ты возвращаешь её людям монету Руфуса. В тот день хлопот у неё не было.",
+                    "company_ru": "Твой отряд вернул её людям монету Руфуса. В тот день хлопот у неё не было.",
+                    "told": true
+                },
+                {
+                    "deed": "refused_rufus_his_due",
+                    "you": "Her men went to you for Rufus's coin. The coin did not come back.",
+                    "company": "Her men went to your company for Rufus's coin. The coin did not come back.",
+                    "you_ru": "Её люди ходили к тебе за монетой Руфуса. Монета не вернулась.",
+                    "company_ru": "Её люди ходили к твоему отряду за монетой Руфуса. Монета не вернулась.",
+                    "told": true
+                },
+                {
+                    "deed": "warden_threw_out_the_bruisers",
+                    "you": "You went to the warden, and he put two of her men out of the fair.",
+                    "company": "Your company went to the warden, and he put two of her men out of the fair.",
+                    "you_ru": "Ты идёшь к смотрителю, и двоих её людей выставляют с ярмарки.",
+                    "company_ru": "Твой отряд пошёл к смотрителю, и двоих её людей выставили с ярмарки.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_emil",
+                    "you": "You killed Emil. Emil died still owing Rufus for the gauntlets.",
+                    "company": "Emil died, and your company was there. Emil died still owing Rufus for the gauntlets.",
+                    "you_ru": "Эмиль погиб от твоей руки. Он так и остался должен Руфусу за рукавицы.",
+                    "company_ru": "Эмиль погиб, и твой отряд был рядом. Он так и остался должен Руфусу за рукавицы."
+                }
+            ],
+            "notes": "Runs Rufus's collectors. Wants a day wage, like his clerk at the bridge. She is paid by the debt, and debtors run to the Free Host, so she walks for nothing. Has a Circlet of Blasting and one packet of Dust of Sneezing and Choking, and thinks both of them unprofessional."
+        },
+        {
+            "id": "emil",
+            "name": "Emil, the thin one",
+            "name_ru": "Эмиль, который худой",
+            "names": [
+                "Emil",
+                "Эмиль",
+                "Эмиля",
+                "Эмилю",
+                "Эмилем",
+                "Эмиле"
+            ],
+            "monster": "tough",
+            "place": "wendmouth",
+            "anchor": "the_quay",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "cp": 40
+                },
+                "items": [
+                    {
+                        "item": "gauntlets_of_ogre_power",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "necklace_of_adaptation",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A thin young man in striped clip-on braces and iron gauntlets a size too large.",
+            "look_ru": "Худой парень в полосатых подтяжках на зажимах и железных рукавицах не по размеру.",
+            "heard": "They say he once carried an anchor up the quay stairs because somebody asked him to.",
+            "heard_ru": "Говорят, однажды он поднял по лестнице на набережную якорь, потому что его попросили.",
+            "remembers": [
+                {
+                    "deed": "sent_the_drovers_away",
+                    "you": "He was one of the two drovers at your fire. You told them to find their own.",
+                    "company": "He was one of the two drovers at your company's fire. They were told to find their own.",
+                    "you_ru": "Он был одним из двух гуртовщиков у твоего костра. Ты велишь им искать свой.",
+                    "company_ru": "Он был одним из двух гуртовщиков у костра твоего отряда. Им велели искать свой.",
+                    "told": true
+                },
+                {
+                    "deed": "the_dog_growled_at_the_drovers",
+                    "you": "He was one of the two drovers at your fire. The dog growled at him.",
+                    "company": "He was one of the two drovers at your company's fire. The dog growled at him.",
+                    "you_ru": "Он был одним из двух гуртовщиков у твоего костра. Собака на него зарычала.",
+                    "company_ru": "Он был одним из двух гуртовщиков у костра твоего отряда. Собака на него зарычала.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_dita",
+                    "you": "You killed Dita. Nobody has told him who he works for now.",
+                    "company": "Dita died, and your company was there. Nobody has told him who he works for now.",
+                    "you_ru": "Дита погибла от твоей руки. Никто так и не сказал ему, на кого он теперь работает.",
+                    "company_ru": "Дита погибла, и твой отряд был рядом. Никто так и не сказал ему, на кого он теперь работает."
+                }
+            ],
+            "notes": "The thinnest of Dita's men and the only one who can lift the anchor: Gauntlets of Ogre Power. Wants to buy them out. Rufus holds the paper on them, and the price is what he has earned so far, always. Was one of the two drovers at the river fires, and is not proud of it. Dita hung a Necklace of Adaptation on him the week after she first opened her dust with him standing next to her; he has been charged for it by the month ever since."
+        },
+        {
+            "id": "lumm",
+            "name": "Lumm, who digs the harbour",
+            "name_ru": "Лумм, который чистит гавань",
+            "names": [
+                "Lumm",
+                "Лумм",
+                "Лумма",
+                "Лумму",
+                "Луммом",
+                "Лумме"
+            ],
+            "monster": "dretch",
+            "place": "wendmouth",
+            "anchor": "the_quay",
+            "attitude": "indifferent",
+            "carries": {
+                "items": [
+                    {
+                        "item": "potion_of_water_breathing",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "rope_of_climbing",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A squat grey thing up to its belly in harbour mud, in one green rubber boot.",
+            "look_ru": "Приземистое серое существо по брюхо в портовой тине, в одном зелёном резиновом сапоге.",
+            "heard": "They say it works for slops and is the only one in the harbour who is never late.",
+            "heard_ru": "Говорят, он работает за помои и один во всей гавани ни разу не опоздал.",
+            "notes": "A Dretch that digs out the harbour for slops, and wants them on time. The mud it digs today is the mud it dug yesterday, and it has started to recognise some of it. The boatmen's guild gains: it bills the town for ten men, and while the big ships cannot come in, it lives off the lighters. Has a Potion of Water Breathing it was told not to drink and a Rope of Climbing it is fond of. Lumm counts as a person."
+        },
+        {
+            "id": "ines",
+            "name": "Lady Ines",
+            "name_ru": "госпожа Инес",
+            "names": [
+                "Ines",
+                "Инес"
+            ],
+            "monster": "noble",
+            "place": "wendmouth",
+            "anchor": "fair_gate",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "sp": 2
+                },
+                "items": [
+                    {
+                        "item": "brooch_of_shielding",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "cloak_of_protection",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "An old lady with a straight back and a case of silver spoons, in a balding fake-leopard collar.",
+            "look_ru": "Старая дама с прямой спиной и футляром серебряных ложек, в облезлом воротнике под леопарда.",
+            "heard": "They say her family once owned the ground the fair stands on, and that she mentions it.",
+            "heard_ru": "Говорят, земля под ярмаркой когда-то была её семьи, и она об этом упоминает.",
+            "remembers": [
+                {
+                    "deed": "took_tam_to_bel",
+                    "you": "You took the boy off his barrel to find his mother, and people looked at her spoons again.",
+                    "company": "Your company took the boy off his barrel to find his mother, and people looked at her spoons again.",
+                    "you_ru": "Ты уводишь мальчика с бочки искать мать, и люди снова смотрят на её ложки.",
+                    "company_ru": "Твой отряд увёл мальчика с бочки искать мать, и люди снова стали смотреть на её ложки.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_vitt",
+                    "you": "You killed Vitt. She still asks her sleeve for advice.",
+                    "company": "Vitt died, and your company was there. She still asks her sleeve for advice.",
+                    "you_ru": "Витт погиб от твоей руки. Она до сих пор спрашивает совета у рукава.",
+                    "company_ru": "Витт погиб, и твой отряд был рядом. Она до сих пор спрашивает совета у рукава."
+                }
+            ],
+            "notes": "Selling the last of the family spoons. Wants the crest paid for; buyers pay for the silver. Introduces the thing in her sleeve as the family pug and does what it advises. Wears a Brooch of Shielding and a Cloak of Protection, and would sell neither: they are what is left of not being hurt."
+        },
+        {
+            "id": "vitt",
+            "name": "Vitt, the family pug",
+            "name_ru": "Витт, фамильный мопс",
+            "names": [
+                "Vitt",
+                "Витт",
+                "Витта",
+                "Витту",
+                "Виттом",
+                "Витте"
+            ],
+            "monster": "quasit",
+            "place": "wendmouth",
+            "anchor": "fair_gate",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 9
+                }
+            },
+            "look": "Something small and clawed in Lady Ines's sleeve, in a doll's crocheted poncho.",
+            "look_ru": "Кто-то мелкий и когтистый в рукаве у госпожи Инес, в кукольном вязаном пончо.",
+            "heard": "They say the pug has been in the family for four generations, and has a view on every sale.",
+            "heard_ru": "Говорят, этот мопс живёт в семье уже четвёртое поколение и о каждой продаже имеет своё мнение.",
+            "remembers": [
+                {
+                    "deed": "killed_ines",
+                    "you": "You killed Ines. He says he advised her against going out that day.",
+                    "company": "Ines died, and your company was there. He says he advised her against going out that day.",
+                    "you_ru": "Инес погибла от твоей руки. Он говорит, что не советовал ей в тот день выходить.",
+                    "company_ru": "Инес погибла, и твой отряд был рядом. Он говорит, что не советовал ей в тот день выходить."
+                }
+            ],
+            "notes": "A Quasit in Lady Ines's sleeve. Advises every sale for a share; four generations of shares come to more than what is left, and he has begun to worry about his own future. Ines gains by him, or thinks so: he remembers what everything cost. Polite, dry and always for selling. Vitt counts as a person."
+        },
+        {
+            "id": "niko",
+            "name": "Niko, who does the fireworks",
+            "name_ru": "Нико, который пускает фейерверки",
+            "names": [
+                "Niko",
+                "Нико"
+            ],
+            "monster": "nat20_demo::monster.firework_mage",
+            "place": "wendmouth",
+            "anchor": "the_quay",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "cp": 12
+                },
+                "items": [
+                    {
+                        "item": "wand_of_the_war_mage_plus_1",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "gem_of_brightness",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A lean man with burnt fingertips, in a petrol-blue satin bomber jacket singed at the cuffs.",
+            "look_ru": "Поджарый человек с обожжёнными пальцами, в атласной куртке цвета морской волны с подпалёнными манжетами.",
+            "heard": "They say he was a mage in the border war, and that the Council lets him do fireworks for children.",
+            "heard_ru": "Говорят, на пограничной войне он был магом, а теперь Совет разрешает ему только фейерверки для детей.",
+            "remembers": [
+                {
+                    "deed": "healed_tobins_hands",
+                    "you": "You mended a peddler's hands and asked nothing for it. Niko heard whose hands they were.",
+                    "company": "Your company mended a peddler's hands and asked nothing for it. Niko heard whose hands they were.",
+                    "you_ru": "Ты лечишь руки коробейнику и ничего не просишь взамен. Нико слышал, чьи это руки.",
+                    "company_ru": "Твой отряд вылечил руки коробейнику и ничего не попросил взамен. Нико слышал, чьи это руки.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_lumm",
+                    "you": "You killed Lumm. The boatmen said it was a pity and sent the town a bill.",
+                    "company": "Lumm died, and your company was there. The boatmen said it was a pity and sent the town a bill.",
+                    "you_ru": "Лумм погиб от твоей руки. Лодочники сказали, что им очень жаль, и выставили городу счёт.",
+                    "company_ru": "Лумм погиб, и твой отряд был рядом. Лодочники сказали, что им очень жаль, и выставили городу счёт."
+                }
+            ],
+            "notes": "A battle-mage of the border war. The Council forbids him fire for pay, so he does fireworks for children, for nothing, and lodges on credit. Tobin carried his books. He knows Tobin is about, and has not gone to ask after him. Has his old Wand of the War Mage +1 in the sleeve and a Gem of Brightness for the grand finish."
+        },
+        {
+            "id": "gaspar",
+            "name": "Gaspar, the notary",
+            "name_ru": "нотариус Гаспар",
+            "names": [
+                "Gaspar",
+                "Гаспар",
+                "Гаспара",
+                "Гаспару",
+                "Гаспаром",
+                "Гаспаре"
+            ],
+            "monster": "bearded_devil",
+            "place": "caravanserai",
+            "anchor": "by_the_wagon",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 30
+                },
+                "items": [
+                    {
+                        "item": "headband_of_intellect",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A notary with a wet, stirring beard, in black elasticated oversleeves.",
+            "look_ru": "Нотариус с влажной шевелящейся бородой, в чёрных нарукавниках на резинке.",
+            "heard": "They say he reads every paper aloud before you sign, and that it takes all night.",
+            "heard_ru": "Говорят, перед подписью он читает бумагу вслух, и на это уходит вся ночь.",
+            "remembers": [
+                {
+                    "deed": "killed_benno",
+                    "you": "You killed Benno. He dries his ink with sand.",
+                    "company": "Benno died, and your company was there. He dries his ink with sand.",
+                    "you_ru": "Бенно погиб от твоей руки. Чернила он сушит песком.",
+                    "company_ru": "Бенно погиб, и твой отряд был рядом. Чернила он сушит песком."
+                },
+                {
+                    "deed": "killed_selma",
+                    "you": "You killed Selma. Both copies of the contract are his.",
+                    "company": "Selma died, and your company was there. Both copies of the contract are his.",
+                    "you_ru": "Сельма погибла от твоей руки. Оба экземпляра договора остались у него.",
+                    "company_ru": "Сельма погибла, и твой отряд был рядом. Оба экземпляра договора остались у него."
+                }
+            ],
+            "notes": "A Bearded Devil and an honest notary. Wants one client who will hear him to the last line. Nobody ever has, and he lives on that. Selma gains by him: he witnesses her second copies. Wears a Headband of Intellect and is hurt when it is mentioned. Paula signed with him; the candle is his. Gaspar counts as a person."
+        },
+        {
+            "id": "benno",
+            "name": "Benno, the blotter",
+            "name_ru": "Бенно, промокашка",
+            "names": [
+                "Benno",
+                "Бенно"
+            ],
+            "monster": "lemure",
+            "place": "caravanserai",
+            "anchor": "by_the_wagon",
+            "attitude": "friendly",
+            "look": "Something soft and slowly dripping, in a ready-made bow tie clipped to nothing much.",
+            "look_ru": "Что-то мягкое, медленно оплывающее, с галстуком-бабочкой на зажиме, прицепленным почти ни к чему.",
+            "heard": "They say he lays a palm on wet ink and it comes up dry.",
+            "heard_ru": "Говорят, он кладёт ладонь на мокрые чернила, и они тут же высыхают.",
+            "remembers": [
+                {
+                    "deed": "killed_gaspar",
+                    "you": "You killed Gaspar. Now nobody can tell him how his contract ends.",
+                    "company": "Gaspar died, and your company was there. Now nobody can tell him how his contract ends.",
+                    "you_ru": "Гаспар погиб от твоей руки. Теперь никто не скажет ему, чем кончается его договор.",
+                    "company_ru": "Гаспар погиб, и твой отряд был рядом. Теперь никто не скажет ему, чем кончается его договор."
+                }
+            ],
+            "notes": "A Lemure, lent by Gaspar to Selma for her receipts: he lays a palm on wet ink and it comes up dry. Wants to hear the end of his own contract. Gaspar only ever starts from the beginning. Slow, patient, has few words and picks them well. Benno counts as a person."
+        },
+        {
+            "id": "selma",
+            "name": "Selma, who gives receipts",
+            "name_ru": "Сельма, которая выписывает расписки",
+            "names": [
+                "Selma",
+                "Сельма",
+                "Сельмы",
+                "Сельме",
+                "Сельму",
+                "Сельмой"
+            ],
+            "monster": "commoner",
+            "place": "caravanserai",
+            "anchor": "by_the_wagon",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "gp": 6
+                },
+                "items": [
+                    {
+                        "item": "philter_of_love",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "bag_of_holding",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "helm_of_telepathy",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "wand_of_secrets",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "potion_of_fire_resistance",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "medallion_of_thoughts",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "boots_of_elvenkind",
+                        "quantity": 1
+                    },
+                    {
+                        "item": "wand_of_magic_missiles",
+                        "quantity": 1
+                    }
+                ]
+            },
+            "look": "A woman with a receipt book on a string, in a long patchwork skirt.",
+            "look_ru": "Женщина с книжкой расписок на шнурке, в длинной лоскутной юбке.",
+            "heard": "They say everything on her shelf belonged to somebody who was glad to be rid of it.",
+            "heard_ru": "Говорят, всё на её полке раньше принадлежало кому-то, кто рад был от этого избавиться.",
+            "notes": "Wants one buyer who keeps his copy. They lose them, and come back shouting. Her rule: no coin from anyone who has to count it first. She swaps one for one, for the thing in your pack you would find hardest to explain, with a receipt in two copies.\nWhat she has, and where it came from: a Philter of Love, ordered by a husband and by his wife, each for themselves; neither came to collect. A Bag of Holding from a removal man who worked without a horse, until the carters had a word with him. A Helm of Telepathy, a judge's; he left the bench after a month. A Wand of Secrets, a rent collector's; it found three doors in his own house. A Potion of Fire Resistance, brewed for a fire-eater who had lost his nerve; his boy went on without it. A Medallion of Thoughts, a matchmaker's; trade fell off once she was always right. Boots of Elvenkind, a night nurse's, thirty years without waking a patient; she was buried in her other pair. A Wand of Magic Missiles, from a hunter who never missed; nobody would go out with him twice."
         }
     ]
 }
