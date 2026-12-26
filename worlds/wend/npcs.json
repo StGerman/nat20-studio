@@ -1292,6 +1292,298 @@
                 }
             ],
             "notes": "Draws every face off the boats at the outer quay, two sheets of each. From The Yellow Flag (same id there); the prologue has him too. Has no place here: he comes only with a pack whose scene stands him."
+        },
+        {
+            "id": "amos",
+            "name": "Amos, a debtor",
+            "name_ru": "должник Амос",
+            "names": [
+                "Amos",
+                "Амос",
+                "Амоса",
+                "Амосу",
+                "Амосом",
+                "Амосе"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 12
+                }
+            },
+            "look": "A man in brown mock-leather slip-ons with the backs trodden flat and a groove across each instep, where a rope has run.",
+            "look_ru": "Мужчина в коричневых шлёпанцах из кожзама со стоптанными задниками; поперёк каждого подъёма вытерта борозда от каната.",
+            "remembers": [
+                {
+                    "deed": "changed_over",
+                    "you": "You were there when he took his own bed back.",
+                    "company": "Your company was there when he took his own bed back.",
+                    "you_ru": "При тебе он вернулся на свою койку.",
+                    "company_ru": "При твоём отряде он вернулся на свою койку."
+                }
+            ],
+            "notes": "A debtor of the Lord's Larder and Nan's father, from Full Board (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "greta",
+            "name": "Greta, Orm's wife",
+            "name_ru": "Грета, жена Орма",
+            "names": [
+                "Greta",
+                "Грета",
+                "Греты",
+                "Грете",
+                "Грету",
+                "Гретой"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "A woman with a faded green plastic shopping basket on her arm, its split handle bound up with good linen.",
+            "look_ru": "Женщина с выцветшей зелёной пластмассовой корзинкой на локте; треснувшая ручка обмотана хорошим льняным лоскутом.",
+            "remembers": [
+                {
+                    "deed": "slept_in_the_row",
+                    "you": "The prison gate shut for the night with you on her side of it.",
+                    "company": "The prison gate shut for the night with your company on her side of it.",
+                    "you_ru": "Ворота тюрьмы закрылись на ночь, и ты с ней по одну сторону.",
+                    "company_ru": "Ворота тюрьмы закрылись на ночь, и твой отряд остался с ней по одну сторону."
+                },
+                {
+                    "deed": "orm_answered",
+                    "you": "Her husband went to the wall under another man's name, and you were in the yard.",
+                    "company": "Her husband went to the wall under another man's name, and your company was in the yard.",
+                    "you_ru": "Её муж ушёл на стену под чужим именем у тебя на глазах.",
+                    "company_ru": "Её муж ушёл на стену под чужим именем на глазах у твоего отряда."
+                },
+                {
+                    "deed": "killed_orm",
+                    "you": "Her husband died doing another man's time, the night you came.",
+                    "company": "Her husband died doing another man's time, the night your company came.",
+                    "you_ru": "Её муж умер при тебе, отсиживая чужой срок.",
+                    "company_ru": "Её муж умер при твоём отряде, отсиживая чужой срок."
+                }
+            ],
+            "notes": "Lodges in the Row under the Lord's Larder, from Full Board (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "orm",
+            "name": "Orm, who serves other people's time",
+            "name_ru": "Орм, который сидит за других",
+            "names": [
+                "Orm",
+                "Орм",
+                "Орма",
+                "Орму",
+                "Ормом",
+                "Орме"
+            ],
+            "monster": "doppelganger",
+            "attitude": "indifferent",
+            "look": "A plum-coloured cardigan gone into little balls under the arms. The face over it may be anybody's.",
+            "look_ru": "Сливовая кофта, вся в катышках под мышками. Лицо над ней может быть чьё угодно.",
+            "remembers": [
+                {
+                    "deed": "went_in_quiet",
+                    "you": "You got onto the ward without the captain's leave, and he saw it.",
+                    "company": "Your company got onto the ward without the captain's leave, and he saw it.",
+                    "you_ru": "Он видел, как ты без ведома капитана оказываешься в палате.",
+                    "company_ru": "Он видел, как твой отряд пробрался в палату без ведома капитана."
+                },
+                {
+                    "deed": "held_the_bed",
+                    "you": "He took on another man's winter with you sitting there.",
+                    "company": "He took on another man's winter with your company sitting there.",
+                    "you_ru": "Он при тебе взял на себя чужую зиму.",
+                    "company_ru": "Он при твоём отряде взял на себя чужую зиму."
+                },
+                {
+                    "deed": "left_bed_open",
+                    "you": "He left a bed early once in his life, and you were there.",
+                    "company": "He left a bed early once in his life, and your company was there.",
+                    "you_ru": "Один раз в жизни он ушёл с койки раньше срока, и было это при тебе.",
+                    "company_ru": "Один раз в жизни он ушёл с койки раньше срока, и было это при твоём отряде."
+                },
+                {
+                    "deed": "orm_turned_in",
+                    "you": "He asked you whether he was getting up for anybody, and then he turned in.",
+                    "company": "He asked your company whether he was getting up for anybody, and then he turned in.",
+                    "you_ru": "Он спросил у тебя, вставать ли ему за кого-нибудь, и лёг спать.",
+                    "company_ru": "Он спросил у твоего отряда, вставать ли ему за кого-нибудь, и лёг спать."
+                },
+                {
+                    "deed": "killed_greta",
+                    "you": "His wife died, and you were there.",
+                    "company": "His wife died, and your company was there.",
+                    "you_ru": "Его жена умерла при тебе.",
+                    "company_ru": "Его жена умерла при твоём отряде."
+                }
+            ],
+            "notes": "A doppelganger, from Full Board (same id there). Say what he is only to somebody who has seen it or been told. He keeps the cardigan whatever face he wears. Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "captain",
+            "name": "Captain Hask, who keeps the Larder",
+            "name_ru": "капитан Хаск, хозяйка Кладовой",
+            "names": [
+                "Hask",
+                "Captain Hask",
+                "Хаск",
+                "капитан Хаск"
+            ],
+            "monster": "guard_captain",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 8
+                }
+            },
+            "look": "A broad-shouldered woman with keys on her belt and a towelling wristband, once white, on the hand she turns them with.",
+            "look_ru": "Широкоплечая женщина с ключами на поясе; на той руке, которой она их поворачивает, махровый напульсник, когда-то белый.",
+            "remembers": [
+                {
+                    "deed": "stood_watch",
+                    "you": "You stood a night's watch on her ward.",
+                    "company": "Your company stood a night's watch on her ward.",
+                    "you_ru": "Одну ночь караул в её палате был на тебе.",
+                    "company_ru": "Одну ночь караул в её палате стоял твой отряд."
+                },
+                {
+                    "deed": "answered_together",
+                    "you": "Two men answered to one name, and she asked you which was hers.",
+                    "company": "Two men answered to one name, and she asked your company which was hers.",
+                    "you_ru": "На одно имя отозвались двое, и она спросила у тебя, который из них её.",
+                    "company_ru": "На одно имя отозвались двое, и она спросила у твоего отряда, который из них её."
+                },
+                {
+                    "deed": "killed_knight",
+                    "you": "The knight died in her yard, and his cart is still there.",
+                    "company": "The knight died in her yard, and his cart is still there.",
+                    "you_ru": "Рыцарь умер у неё во дворе, и телега его до сих пор там.",
+                    "company_ru": "Рыцарь умер у неё во дворе, и телега его до сих пор там."
+                }
+            ],
+            "notes": "Keeps the Lord's Larder, from Full Board (same id there). Hask is a woman. Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "knight",
+            "name": "Sir Vane",
+            "name_ru": "сэр Вейн",
+            "names": [
+                "Vane",
+                "Sir Vane",
+                "Вейн",
+                "Вейна",
+                "Вейну",
+                "Вейном",
+                "Вейне"
+            ],
+            "monster": "knight",
+            "attitude": "indifferent",
+            "look": "A tall man walking beside a cart with a shovel on his shoulder, the toes of his boots sticking out of worn blue nylon gaiters.",
+            "look_ru": "Высокий человек с лопатой на плече идёт рядом с телегой; из потёртых синих нейлоновых гамаш торчат носки сапог.",
+            "remembers": [
+                {
+                    "deed": "bed_unanswered",
+                    "you": "He called Amos once with you in the yard, and took another man.",
+                    "company": "He called Amos once with your company in the yard, and took another man.",
+                    "you_ru": "Он при тебе один раз позвал Амоса и увёл другого.",
+                    "company_ru": "Он при твоём отряде один раз позвал Амоса и увёл другого."
+                },
+                {
+                    "deed": "killed_captain",
+                    "you": "The captain died the night he slept at the Larder, and he had nobody's count to go by.",
+                    "company": "The captain died the night he slept at the Larder, and he had nobody's count to go by.",
+                    "you_ru": "Капитан умерла в ту ночь, когда он ночевал в Кладовой, и счёт сверить стало не с кем.",
+                    "company_ru": "Капитан умерла в ту ночь, когда он ночевал в Кладовой, и счёт сверить стало не с кем."
+                }
+            ],
+            "notes": "Mends the lord's walls along the Snake with prisoners from the Larder, from Full Board (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "una",
+            "name": "Una, the washerwoman",
+            "name_ru": "прачка Юна",
+            "names": [
+                "Una",
+                "Юна",
+                "Юны",
+                "Юне",
+                "Юну",
+                "Юной"
+            ],
+            "monster": "wererat",
+            "attitude": "indifferent",
+            "look": "A broad woman with the neatest parting on the ward and a pink plastic hair claw gone cloudy with age.",
+            "look_ru": "Широкая женщина с самым ровным пробором в палате; в волосах розовый пластмассовый «краб», помутневший от времени.",
+            "remembers": [
+                {
+                    "deed": "made_terms_with_una",
+                    "you": "You took the slab off her back and settled on shirts, sheets and stockings.",
+                    "company": "Your company took the slab off her back and settled on shirts, sheets and stockings.",
+                    "you_ru": "У вас с ней уговор: рубахи, простыни и чулки. А плиту с её спины снять было на тебе.",
+                    "company_ru": "Твой отряд снял плиту с её спины и сговорился на рубахи, простыни и чулки."
+                },
+                {
+                    "deed": "took_the_drain_road",
+                    "you": "You went out by her drain as she was coming home.",
+                    "company": "Your company went out by her drain as she was coming home.",
+                    "you_ru": "Она шла по стоку домой, а навстречу ей, наружу, ты.",
+                    "company_ru": "Она шла по стоку домой, а навстречу ей, наружу, твой отряд."
+                },
+                {
+                    "deed": "shut_the_drain",
+                    "you": "You were there when the slab went down on her way home.",
+                    "company": "Your company was there when the slab went down on her way home.",
+                    "you_ru": "Плита легла поперёк её дороги домой при тебе.",
+                    "company_ru": "Плита легла поперёк её дороги домой при твоём отряде."
+                }
+            ],
+            "notes": "A prisoner of the Lord's Larder who takes in washing at night, from Full Board (same id there). A wererat: say so to nobody who has not seen it. Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "nan",
+            "name": "Nan, who carries the breakfast pail",
+            "name_ru": "Нэн, которая носит завтрак",
+            "names": [
+                "Nan",
+                "Нэн"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "A girl of thirteen in yellow canvas plimsolls gone white along the creases, with rope ends tucked into her waistband.",
+            "look_ru": "Девочка лет тринадцати в жёлтых полукедах, побелевших на сгибах; за пояс заткнуты обрезки каната.",
+            "remembers": [
+                {
+                    "deed": "brought_amos",
+                    "you": "You brought her father down to the ward.",
+                    "company": "Your company brought her father down to the ward.",
+                    "you_ru": "Её отец спустился в палату вместе с тобой.",
+                    "company_ru": "Её отца привёл в палату твой отряд."
+                },
+                {
+                    "deed": "amos_answered",
+                    "you": "Her father answered to his own name with you in the yard.",
+                    "company": "Her father answered to his own name with your company in the yard.",
+                    "you_ru": "Её отец при тебе отозвался на своё имя.",
+                    "company_ru": "Её отец при твоём отряде отозвался на своё имя."
+                },
+                {
+                    "deed": "killed_amos",
+                    "you": "Her father died, and you were there.",
+                    "company": "Her father died, and your company was there.",
+                    "you_ru": "Её отец умер при тебе.",
+                    "company_ru": "Её отец умер при твоём отряде."
+                },
+                {
+                    "deed": "killed_una",
+                    "you": "Una died at the drain the morning you were there, and her sheets stayed out.",
+                    "company": "Una died at the drain the morning your company was there, and her sheets stayed out.",
+                    "you_ru": "Юна умерла у стока в то утро при тебе, и простыни её так и висят.",
+                    "company_ru": "Юна умерла у стока в то утро при твоём отряде, и простыни её так и висят."
+                }
+            ],
+            "notes": "Amos's daughter, from Full Board (same id there). Has work of her own; never in a fight. Has no place here: comes only with that pack's scenes."
         }
     ]
 }
