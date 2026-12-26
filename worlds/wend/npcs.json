@@ -1,5 +1,5 @@
 {
-    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`.",
+    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch, the people of The Yellow Flag) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`.",
     "peoples": [
         {
             "id": "roadfolk",
@@ -1096,6 +1096,202 @@
             "look_ru": "Крупный гоблин в помятой железной шапке и плаще из латаных овчин; зубы заточены, шею давит дешёвая цепь под золото.",
             "portrait": "gritch.jpg",
             "notes": "Boss of the Nettle Tooth band, from The Silent Mill's cellar (its `boss` creature carries npc gritch). Has no place here: he comes only with the Mill's cellar."
+        },
+        {
+            "id": "lora",
+            "name": "Lora, the keeper",
+            "name_ru": "смотрительница Лора",
+            "names": [
+                "Lora",
+                "the keeper",
+                "Лора",
+                "Лоры",
+                "Лоре",
+                "Лору",
+                "Лорой",
+                "смотрительница",
+                "смотрительницы",
+                "смотрительнице",
+                "смотрительницу",
+                "смотрительницей"
+            ],
+            "monster": "weretiger",
+            "attitude": "indifferent",
+            "look": "Square hands, black hair with a white band across the front, and a faded purple padded vest with most of the down gone round to the back.",
+            "look_ru": "Широкие ладони, чёрные волосы с белой прядью надо лбом и выцветший фиолетовый дутый жилет; почти весь пух в нём сбился на спину.",
+            "remembers": [
+                {
+                    "deed": "caged_the_keeper",
+                    "you": "You said nothing to the clerk, and she walked into the cage.",
+                    "company": "Your company said nothing to the clerk, and she walked into the cage.",
+                    "you_ru": "Писарь не узнал от тебя ничего, и она сама вошла в клетку.",
+                    "company_ru": "Твой отряд ничего не сказал писарю, и она сама вошла в клетку."
+                }
+            ],
+            "notes": "Keeper of the lord's beasts and their tiger, from The Yellow Flag (same id there). A weretiger: say so to nobody who has not seen it. Has no place here: she comes only with that pack's scenes."
+        },
+        {
+            "id": "loras_girl",
+            "name": "Rita, the keeper's girl",
+            "name_ru": "Рита, дочка смотрительницы",
+            "names": [
+                "Rita",
+                "Рита",
+                "Риты",
+                "Рите",
+                "Риту",
+                "Ритой"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "A girl of about ten with a frying pan, chalk on her cuffs and a slack elastic hairband sliding down over one eyebrow.",
+            "look_ru": "Девочка лет десяти со сковородой; манжеты в мелу, растянутая резинка для волос сползает на бровь.",
+            "remembers": [
+                {
+                    "deed": "killed_lora",
+                    "you": "Her mother died in the hold the day you came aboard.",
+                    "company": "Her mother died in the hold the day your company came aboard.",
+                    "you_ru": "Её мать умерла в трюме при тебе.",
+                    "company_ru": "Её мать умерла в трюме при твоём отряде."
+                },
+                {
+                    "deed": "bought_the_feed",
+                    "you": "You bought the yard's supper, and she had the evening to herself.",
+                    "company": "Your company bought the yard's supper, and she had the evening to herself.",
+                    "you_ru": "Ужин для всего двора куплен на твои деньги, и вечер у неё был свободный.",
+                    "company_ru": "Твой отряд купил ужин для всего двора, и вечер у неё был свободный."
+                },
+                {
+                    "deed": "left_the_pens_shut",
+                    "you": "You left the pens in the yard as they were, and she did the round alone.",
+                    "company": "Your company left the pens in the yard as they were, and she did the round alone.",
+                    "you_ru": "Загоны во дворе остались при тебе как были, и обход она делала одна.",
+                    "company_ru": "Твой отряд оставил загоны как были, и обход она делала одна."
+                },
+                {
+                    "deed": "left_the_bins_full",
+                    "you": "The bin stayed shut the night you were there. One pen went quiet.",
+                    "company": "The bin stayed shut the night your company was there. One pen went quiet.",
+                    "you_ru": "В ту ночь ларь при тебе остался закрытым. Один загон затих.",
+                    "company_ru": "В ту ночь ларь при твоём отряде остался закрытым. Один загон затих."
+                }
+            ],
+            "notes": "Lora's daughter, from The Yellow Flag (same id there). Has work of her own; never in a fight. Has no place here: she comes only with that pack's scenes."
+        },
+        {
+            "id": "quarantine_clerk",
+            "name": "the quarantine clerk",
+            "name_ru": "карантинный писарь",
+            "names": [
+                "the clerk",
+                "писарь",
+                "писаря",
+                "писарю",
+                "писарем",
+                "писаре"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 20
+                }
+            },
+            "look": "A man with a long list and a grey knitted tie with a square bottom, tucked between the buttons of his shirt.",
+            "look_ru": "Человек с длинным списком; серый вязаный галстук с прямым концом заправлен между пуговицами рубашки.",
+            "remembers": [
+                {
+                    "deed": "signed_the_keeper_off",
+                    "you": "Your word stands beside the keeper's name in his list.",
+                    "company": "Your company's word stands beside the keeper's name in his list.",
+                    "you_ru": "В его списке рядом с именем смотрительницы стоит твоё слово.",
+                    "company_ru": "В его списке рядом с именем смотрительницы стоит слово твоего отряда."
+                },
+                {
+                    "deed": "left_the_hold",
+                    "you": "He came up out of the hold after you, without his coat.",
+                    "company": "He came up out of the hold after your company, without his coat.",
+                    "you_ru": "Он вылез из трюма после тебя, уже без пальто.",
+                    "company_ru": "Он вылез из трюма после твоего отряда, уже без пальто."
+                },
+                {
+                    "deed": "opened_the_land_gate",
+                    "you": "The land gate was open after you. He had to put down who by.",
+                    "company": "The land gate was open after your company. He had to put down who by.",
+                    "you_ru": "После тебя ворота на сушу стояли открытые. Ему пришлось записать, чьих рук это дело.",
+                    "company_ru": "После твоего отряда ворота на сушу стояли открытые. Ему пришлось записать, чьих рук это дело."
+                }
+            ],
+            "notes": "Counts beasts and hands for the harbourmaster on Cork Island, from The Yellow Flag (same id there). Has no place here: he comes only with a pack whose scene stands him."
+        },
+        {
+            "id": "ships_mate",
+            "name": "the ship's mate",
+            "name_ru": "помощница капитана",
+            "names": [
+                "the mate",
+                "помощница",
+                "помощницы",
+                "помощнице",
+                "помощницу",
+                "помощницей"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "gp": 15
+                }
+            },
+            "look": "A woman in a brown windcheater, working a lost white drawstring back along the inside of its hem.",
+            "look_ru": "Женщина в коричневой ветровке; пальцами она гонит по подолу изнутри убежавший белый шнурок.",
+            "remembers": [
+                {
+                    "deed": "sold_the_beasts",
+                    "you": "Your name is on the paper for her beast.",
+                    "company": "Your company's name is on the paper for her beast.",
+                    "you_ru": "На бумаге о её звере стоит твоя подпись.",
+                    "company_ru": "На бумаге о её звере стоит подпись твоего отряда."
+                },
+                {
+                    "deed": "broached_the_stores",
+                    "you": "The last bin was opened with you there, and her ship sailed a day late.",
+                    "company": "The last bin was opened with your company there, and her ship sailed a day late.",
+                    "you_ru": "Последний ларь открыли при тебе, и её корабль ушёл на день позже.",
+                    "company_ru": "Последний ларь открыли при твоём отряде, и её корабль ушёл на день позже."
+                }
+            ],
+            "notes": "Runs the lord's beast ship while it waits, from The Yellow Flag (same id there). Has no place here: she comes only with that pack's scenes."
+        },
+        {
+            "id": "harbourmasters_boy",
+            "name": "the harbourmaster's boy",
+            "name_ru": "мальчик от капитана порта",
+            "names": [
+                "the harbourmaster's boy",
+                "мальчик от капитана порта"
+            ],
+            "monster": "commoner",
+            "attitude": "friendly",
+            "look": "A boy in a green quilted vest with the bottom popper gone and charcoal all down the side of his little finger.",
+            "look_ru": "Мальчик в зелёном стёганом жилете без нижней кнопки; мизинец сбоку весь в угле.",
+            "remembers": [
+                {
+                    "deed": "held_the_light",
+                    "you": "You found him a light to draw the girl by.",
+                    "company": "Your company found him a light to draw the girl by.",
+                    "you_ru": "Свет, при котором он рисовал девочку, у него был благодаря тебе.",
+                    "company_ru": "Свет, при котором он рисовал девочку, нашёл ему твой отряд."
+                },
+                {
+                    "deed": "left_her_undrawn",
+                    "you": "He never got to the girl with the pan, the night you were on the quay.",
+                    "company": "He never got to the girl with the pan, the night your company was on the quay.",
+                    "you_ru": "В ту ночь на пристани он при тебе так и не дошёл до девочки со сковородой.",
+                    "company_ru": "В ту ночь на пристани он при твоём отряде так и не дошёл до девочки со сковородой."
+                }
+            ],
+            "notes": "Draws every face off the boats at the outer quay, two sheets of each. From The Yellow Flag (same id there); the prologue has him too. Has no place here: he comes only with a pack whose scene stands him."
         }
     ]
 }
