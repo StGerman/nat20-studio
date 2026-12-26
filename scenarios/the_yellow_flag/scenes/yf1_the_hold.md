@@ -6,6 +6,8 @@ beat: social
 target_minutes: 25
 here: [lora, loras_girl, quarantine_clerk]
 later: [ships_mate]
+stands:
+  the_left_cage: [black_bear]
 endings:
   - id: caged_the_keeper
     xp: 150
@@ -42,9 +44,12 @@ The clerk has his eyes shut. You don't. She has noticed that.
 **Who is here**
 
 - One ladder, up to an open hatch (`hatch_ladder`), and the company at the foot of it. One narrow aisle (`narrow_aisle`) from there, with the clerk in it.
-- The black bear (`black_bear`) in the left cage (`left_cage`).
 - Lora (`lora`) and the girl (`loras_girl`) in front of the empty cage on the right (`right_cage`). Lora is `weretiger`. The girl is up the ladder by the end of the opening: move her to the hatch.
 - The mate is working on the deck above. She comes only if somebody calls.
+
+**Who is here: the_left_cage**
+
+- The black bear (`black_bear`) in the left cage (`left_cage`).
 
 **Running it**
 

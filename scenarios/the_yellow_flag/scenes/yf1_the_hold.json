@@ -179,5 +179,8 @@
             "remember": "left_the_hold",
             "xp": 150
         }
+    ],
+    "stands": [
+        "the_left_cage"
     ]
 }
