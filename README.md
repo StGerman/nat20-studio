@@ -4,7 +4,7 @@ The writers' studio of **Fine Print**, an AI-run tabletop role-playing game: the
 
 | Folder | What |
 |---|---|
-| `scenarios/` | Adventure packs: *The Silent Mill*, *Fair in Wend*, *The Way Back* |
+| `scenarios/` | Adventure packs: *The Silent Mill*, *Fair in Wend*, *The Way Back*, *The Yellow Flag* |
 | `worlds/` | Shared worlds: map, goods, people, places, decks, portraits, plans |
 | `characters/` | The shipped characters, `characters/<id>/` (`build.json`, `character.md`), and `templates/` |
 | `portraits/` | The party's and the creatures' faces the table serves; `heroes/`, the made hero's pencil doodles |

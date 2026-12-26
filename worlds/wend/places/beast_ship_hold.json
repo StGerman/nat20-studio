@@ -1,0 +1,315 @@
+{
+    "id": "beast_ship_hold",
+    "in": "quarantine_yard",
+    "name": "The hold of the beast ship",
+    "name_ru": "Трюм корабля со зверями",
+    "ground": "indoors",
+    "look": "One ladder down from an open hatch and one narrow aisle between two cages with rope-hung shutters; feed bins by the ladder, and past the cages a stout cross door shut on a longer aisle with three pens.",
+    "look_ru": "Одна лестница вниз из открытого люка и один узкий проход между двумя клетками с заслонками на верёвках; у лестницы лари с кормом, а за клетками крепкая поперечная дверь, за ней проход длиннее и три загона.",
+    "anchors": [
+        {
+            "id": "hatch_ladder",
+            "name": "the ladder up to the hatch",
+            "name_ru": "лестница к люку",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "quarantine_yard_ground"
+        },
+        {
+            "id": "narrow_aisle",
+            "name": "the narrow aisle between the cages",
+            "name_ru": "узкий проход между клетками",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 10.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "left_cage",
+            "name": "the cage on the left",
+            "name_ru": "клетка слева",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -9.0,
+                "y_ft": 11.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -15.0,
+                    5.0
+                ],
+                [
+                    -3.0,
+                    5.0
+                ],
+                [
+                    -3.0,
+                    17.0
+                ],
+                [
+                    -15.0,
+                    17.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 8.0
+        },
+        {
+            "id": "right_cage",
+            "name": "the cage on the right",
+            "name_ru": "клетка справа",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 9.0,
+                "y_ft": 11.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    3.0,
+                    5.0
+                ],
+                [
+                    15.0,
+                    5.0
+                ],
+                [
+                    15.0,
+                    17.0
+                ],
+                [
+                    3.0,
+                    17.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 8.0
+        },
+        {
+            "id": "feed_bins",
+            "name": "the feed bins",
+            "name_ru": "лари с кормом",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -9.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -14.0,
+                    -2.0
+                ],
+                [
+                    -4.0,
+                    -2.0
+                ],
+                [
+                    -4.0,
+                    2.0
+                ],
+                [
+                    -14.0,
+                    2.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 4.0
+        },
+        {
+            "id": "hold_crates",
+            "name": "the stacked crates",
+            "name_ru": "ящики у борта",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 10.0,
+                "y_ft": -1.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    6.0,
+                    -4.0
+                ],
+                [
+                    14.0,
+                    -4.0
+                ],
+                [
+                    14.0,
+                    2.0
+                ],
+                [
+                    6.0,
+                    2.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 5.0
+        },
+        {
+            "id": "cross_door",
+            "name": "the cross door",
+            "name_ru": "поперечная дверь",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 21.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "feeding_aisle",
+            "name": "the feeding aisle",
+            "name_ru": "проход для кормёжки",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 33.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "aisle_left_pen",
+            "name": "the left pen past the door",
+            "name_ru": "левый загон за дверью",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -12.0,
+                "y_ft": 34.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -20.0,
+                    25.0
+                ],
+                [
+                    -4.0,
+                    25.0
+                ],
+                [
+                    -4.0,
+                    43.0
+                ],
+                [
+                    -20.0,
+                    43.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 9.0
+        },
+        {
+            "id": "aisle_right_pen",
+            "name": "the right pen past the door",
+            "name_ru": "правый загон за дверью",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 12.0,
+                "y_ft": 34.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    4.0,
+                    25.0
+                ],
+                [
+                    20.0,
+                    25.0
+                ],
+                [
+                    20.0,
+                    43.0
+                ],
+                [
+                    4.0,
+                    43.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 9.0
+        },
+        {
+            "id": "aisle_end_pen",
+            "name": "the pen at the far end",
+            "name_ru": "загон в дальнем конце",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 53.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -14.0,
+                    46.0
+                ],
+                [
+                    14.0,
+                    46.0
+                ],
+                [
+                    14.0,
+                    60.0
+                ],
+                [
+                    -14.0,
+                    60.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 12.0
+        }
+    ],
+    "plans": [
+        {
+            "file": "beast-ship-hold-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -48.0,
+                "east_ft": 48.0,
+                "south_ft": -8.0,
+                "north_ft": 64.0
+            }
+        },
+        {
+            "file": "beast-ship-hold-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -48.0,
+                "east_ft": 48.0,
+                "south_ft": -8.0,
+                "north_ft": 64.0
+            }
+        },
+        {
+            "file": "beast-ship-hold-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -48.0,
+                "east_ft": 48.0,
+                "south_ft": -8.0,
+                "north_ft": 64.0
+            }
+        }
+    ]
+}

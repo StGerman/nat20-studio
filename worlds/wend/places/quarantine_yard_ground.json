@@ -1,0 +1,220 @@
+{
+    "id": "quarantine_yard_ground",
+    "in": "quarantine_yard",
+    "name": "The quarantine yard",
+    "name_ru": "Карантинный двор",
+    "ground": "yard",
+    "look": "A timber stage from the ship's side, a gate with a little roof, and a wall of upright timbers with a walk along the top; behind it two pens side by side, each with its own leaf in the land gate, and past the gate the rough grass of the south arm.",
+    "look_ru": "Бревенчатый помост от борта корабля, ворота под маленьким навесом и стена из стоячих брёвен с мостками поверху; за ней бок о бок два загона, у каждого своя створка в воротах на сушу, а за воротами жёсткая трава южного мыса.",
+    "anchors": [
+        {
+            "id": "ship_stage",
+            "name": "the stage from the ship",
+            "name_ru": "помост с корабля",
+            "kind": "door",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": -10.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "beast_ship_hold"
+        },
+        {
+            "id": "pay_roof",
+            "name": "the little roof by the yard gate",
+            "name_ru": "навес у ворот двора",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -14.0,
+                "y_ft": 4.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "supply_drawer",
+            "name": "the drawer in the wall",
+            "name_ru": "ящик в стене",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 27.0,
+                "y_ft": 4.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "feed_stack",
+            "name": "the feed under sailcloth",
+            "name_ru": "корм под парусиной",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 16.0,
+                "y_ft": 6.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    11.0,
+                    3.0
+                ],
+                [
+                    21.0,
+                    3.0
+                ],
+                [
+                    21.0,
+                    9.0
+                ],
+                [
+                    11.0,
+                    9.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 4.0
+        },
+        {
+            "id": "timber_walk",
+            "name": "the walk along the timbers",
+            "name_ru": "мостки поверх брёвен",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 16.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "left_pen",
+            "name": "the left pen",
+            "name_ru": "левый загон",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -17.0,
+                "y_ft": 33.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -33.0,
+                    19.0
+                ],
+                [
+                    -1.0,
+                    19.0
+                ],
+                [
+                    -1.0,
+                    47.0
+                ],
+                [
+                    -33.0,
+                    47.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 8.0
+        },
+        {
+            "id": "right_pen",
+            "name": "the right pen",
+            "name_ru": "правый загон",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 17.0,
+                "y_ft": 33.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    1.0,
+                    19.0
+                ],
+                [
+                    33.0,
+                    19.0
+                ],
+                [
+                    33.0,
+                    47.0
+                ],
+                [
+                    1.0,
+                    47.0
+                ]
+            ],
+            "solid": true,
+            "cover": "three_quarters",
+            "height_ft": 8.0
+        },
+        {
+            "id": "land_gate",
+            "name": "the land gate",
+            "name_ru": "ворота на сушу",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 49.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "spring_path",
+            "name": "the path to the spring",
+            "name_ru": "тропа к роднику",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 66.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "slip",
+            "name": "the slip down to the water",
+            "name_ru": "спуск к воде",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 44.0,
+                "y_ft": -10.0,
+                "z_ft": 0.0
+            }
+        }
+    ],
+    "plans": [
+        {
+            "file": "quarantine-yard-ground-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -14.0,
+                "north_ft": 64.0
+            }
+        },
+        {
+            "file": "quarantine-yard-ground-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -14.0,
+                "north_ft": 64.0
+            }
+        },
+        {
+            "file": "quarantine-yard-ground-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -14.0,
+                "north_ft": 64.0
+            }
+        }
+    ]
+}

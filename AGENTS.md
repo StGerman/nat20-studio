@@ -14,7 +14,7 @@ Report a finding only when the player would meet it at the table, the story woul
 ### What a scene may give
 
 - A scene gives a creature nothing the engine does not: no extra weapon, item or power. Every creature comes from the pack's `stat_blocks` or the SRD. Flag a new thing on a creature (STYLE.md, 2026-12-04).
-- The gods stay unnamed, and nobody comes back from the dead except by a story. A number the Narrator would say (a price, a count, a distance) comes from the engine or the ledger, never from prose.
+- The gods stay unnamed, and nobody comes back from the dead except by a story. A number the Narrator would say (a price, a count, a distance) is one the engine, the ledger or the pack's own text gives. Flag one the Narrator would have to work out or make up, and coin that changes hands without `give`.
 
 ### Who sees what
 
