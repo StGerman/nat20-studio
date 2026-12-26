@@ -92,7 +92,8 @@
             "id": "quarantine_yard",
             "name": "The quarantine yard",
             "name_ru": "карантинный двор",
-            "kind": "site"
+            "kind": "site",
+            "pack_slot": "the_yellow_flag"
         },
         {
             "_comment": "The lord's prison on the north shore, in sight of the gallows. Its gate faces the town track. Quest: Full Board.",

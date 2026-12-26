@@ -8,6 +8,8 @@ at the quay gate.
 - `light/<people>-<he|she>-<look>.webp`, `dark/…`: the same figure in the light page's and the dark
   page's `ink-2`, on a transparent ground, 396 px high (132 pt at the phone's 3x). The page tints
   nothing, as with the chapter drawings (`worlds/wend/chapter/`).
+- Every hero has one stature, 322 px from crown to sole, soles on the lower edge; a raised sword, bow or branch
+  goes into the room above.
 - The table picks the file from what the book holds and names both to the seat; the seat fetches
   them by the art route (`heroes/<theme>/<file>`).
 - People: `human`, `halfling`, `dwarf`, `gnome`, `elf`, `orc`, `goliath`, `dragonborn`, `tiefling`,
@@ -26,7 +28,9 @@ one, nothing drawn anew). The four looks of 2026-12-26 are `references/hero-dood
 
 ## Baking them again
 
-`bake.py` (Python 3 with Pillow) writes both folders from the cut figures. On the dark page a filled
+`bake.py` (Python 3 with Pillow) writes both folders from the cut figures, each scaled by its row in
+`sizes.tsv`: how many pixels its hero measures from crown to sole there. A new or changed figure needs its row
+measured again (`references/hero-doodles/scripts/size35.py /tmp/figures portraits/heroes/sizes.tsv`, needs numpy). On the dark page a filled
 shape would glow, so the kobolds' dark lenses are turned inside out there: the fill is left to the
 page, the rim and the glint are drawn.
 
