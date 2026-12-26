@@ -30,8 +30,6 @@ The mate is sitting on the lid of the third. Behind her the girl stands on the b
 
 "That's for the run north," says the mate. "Open it tonight and we'll be lying here with a fair wind up our backsides till somebody buys it all over again."
 
-From the far end of the hold comes the sound of a bolt jumping in its staples.
-
 **What the characters can notice**
 
 - The two cages by the ladder have their heavy shutters down. Past them a stout cross door closes off the feeding aisle. Its hook is on the ladder side.
@@ -53,7 +51,7 @@ From the far end of the hold comes the sound of a bolt jumping in its staples.
 
 **Who is here: the_wet_berth**
 
-- A brown back in the wet straw of the left pen (`aisle_left_pen`). The mouth of it (`hippopotamus`) opens till the lower teeth stand almost upright. There's a crushed iron bowl in the straw. It's the bolt of this pen that jumps.
+- A brown back in the wet straw of the left pen (`aisle_left_pen`). The mouth of it (`hippopotamus`) opens till the lower teeth stand almost upright. There's a crushed iron bowl in the straw. The bolt of this pen is jumping in its staples, and it can be heard from the ladder.
 - In the right pen (`aisle_right_pen`) a little head on a great length of neck (`plesiosaurus`) comes up out of a bath let into the deck and follows the light along the boards. Its teeth have met through a piece of old netting on the rail.
 
 **Running it**
@@ -86,4 +84,4 @@ The scene is over once supper has reached one pen, wherever it came from, and wh
 - `fed_from_ashore`: they're fed on something else, and the bin stays shut.
 - `left_the_bins_full`: they aren't fed.
 
-All of them go on to `yf4_the_quay`. The clerk takes the company back in the harbour boat, and the mate and the girl with them.
+All of them go on to `yf4_the_quay`. The clerk takes the company back in the harbour boat, and the mate and the girl with them, and Lora too if `signed_the_keeper_off`. If `left_the_hold`, he has her brought along for a fresh count, and she stays in the boat.
