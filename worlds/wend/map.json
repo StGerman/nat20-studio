@@ -100,7 +100,8 @@
             "id": "lords_larder",
             "name": "The Lord's Larder",
             "name_ru": "Господская кладовая",
-            "kind": "site"
+            "kind": "site",
+            "pack_slot": "full_board"
         },
         {
             "_comment": "The cape over the Cork. The lord's gallows stands on it, and every ship comes in under it. Quest: Dancers. The caves below are another place, reached only from the water.",

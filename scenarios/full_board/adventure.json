@@ -1,0 +1,174 @@
+{
+    "$schema": "../adventure.schema.json",
+    "_comment": "Full Board's skeleton (MAP-72 in nat20-table): four text scenes in the Lord's Larder and seven people. Everybody is neutral until a fight names them. Una and her rats come from MAP-86's accepted text. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'.",
+    "format_version": 2,
+    "id": "full_board",
+    "title": "Full Board",
+    "title_ru": "Полный пансион",
+    "licence": "CC-BY-NC-4.0",
+    "credit": "nat20-table contributors",
+    "prose": [
+        "prose/adventure.md"
+    ],
+    "lore": [
+        "../../lore/the_wend_valley.md"
+    ],
+    "site": {
+        "map": "wend",
+        "place": "lords_larder"
+    },
+    "npcs": [
+        {
+            "id": "amos",
+            "person": "amos",
+            "prose": "prose/npcs/amos.md",
+            "stat_block": "amos"
+        },
+        {
+            "id": "greta",
+            "person": "greta",
+            "prose": "prose/npcs/greta.md",
+            "stat_block": "greta"
+        },
+        {
+            "id": "orm",
+            "person": "orm",
+            "prose": "prose/npcs/orm.md",
+            "stat_block": "orm"
+        },
+        {
+            "id": "captain",
+            "person": "captain",
+            "prose": "prose/npcs/captain.md",
+            "stat_block": "captain"
+        },
+        {
+            "id": "knight",
+            "person": "knight",
+            "prose": "prose/npcs/knight.md",
+            "stat_block": "knight"
+        },
+        {
+            "id": "una",
+            "person": "una",
+            "prose": "prose/npcs/una.md",
+            "stat_block": "una"
+        },
+        {
+            "id": "nan",
+            "person": "nan",
+            "prose": "prose/npcs/nan.md",
+            "stat_block": "nan"
+        }
+    ],
+    "glossary_ru": {
+        "the Row": "Пристенок",
+        "the Lord's Larder": "Господская кладовая",
+        "ward": "палата",
+        "clean shirt": "чистая рубаха",
+        "hem": "подол",
+        "drain": "сток",
+        "grating": "решётка",
+        "paving slab": "плита",
+        "ropewalk": "канатный двор",
+        "breakfast pail": "ведро с завтраком",
+        "skipping rope": "скакалка",
+        "the count": "перекличка",
+        "the wall": "стена на Змее",
+        "Rats": "Крысы",
+        "Guard": "Стражник"
+    },
+    "glyphs": {
+        "_comment": "Turn-order glyphs for the human's panel (AGT-67).",
+        "bren": "🪖",
+        "torva": "🪓",
+        "kit": "🖋️",
+        "ilsa": "🔮",
+        "Orm": "🎭",
+        "Hask": "🗝️",
+        "Sir Vane": "⚔️",
+        "Una": "🐀",
+        "Rats": "🐀",
+        "Guard": "🛡️"
+    },
+    "stat_blocks": [
+        {
+            "id": "amos",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Amos",
+            "carries": {
+                "coins": {
+                    "gp": 12
+                }
+            }
+        },
+        {
+            "id": "greta",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Greta"
+        },
+        {
+            "id": "orm",
+            "monster": "doppelganger",
+            "side": "neutral",
+            "name": "Orm"
+        },
+        {
+            "id": "captain",
+            "monster": "guard_captain",
+            "side": "neutral",
+            "name": "Hask",
+            "carries": {
+                "coins": {
+                    "gp": 8
+                }
+            }
+        },
+        {
+            "id": "knight",
+            "monster": "knight",
+            "side": "neutral",
+            "name": "Sir Vane"
+        },
+        {
+            "id": "una",
+            "monster": "wererat",
+            "side": "neutral",
+            "name": "Una"
+        },
+        {
+            "id": "nan",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Nan"
+        },
+        {
+            "id": "guard",
+            "monster": "guard",
+            "side": "neutral",
+            "name": "Guard"
+        },
+        {
+            "id": "swarm_of_rats",
+            "monster": "swarm_of_rats",
+            "side": "neutral",
+            "name": "Rats"
+        }
+    ],
+    "scenes": [
+        {
+            "id": "fb1_the_gate"
+        },
+        {
+            "id": "fb2_the_ward"
+        },
+        {
+            "id": "fb3_the_drain"
+        },
+        {
+            "id": "fb4_ten_names"
+        }
+    ]
+}
