@@ -72,6 +72,7 @@ Placing a person:
 23. **More than one way out.** Every scene names at least two ways to leave it, to different places or endings, and where the scene asks the party for something, one of them is saying no.
 24. **A mere charm shows in what the character won't do.** The telling never says what they feel.
 25. **Two kinds at most.** A scene stands at most two kinds of creature that are not persons in one visit.
+26. **The way home was there all along.** What brings the party home is something it could already have found.
 
 **The measure**
 

@@ -73,6 +73,8 @@ The measure for every example here is a Vera reading: sample F is the reference 
 
 **25. Two kinds at most.** The cellar under the mill: two wolves in front of the millstone, and two giant rats that may come out of the grain chute in the third round. Gritch and his goblins are persons, so they are not counted. *Cut:* one list of six kinds for the Narrator to choose from; a model given six will use six.
 
+**26. The way home was there all along.** The low door onto the millrace. Bertil names it on the green when someone asks about the mill, a party that goes up under the alders finds it, and Snitt may let it slip while he haggles. From the cellar stair it is across the room, with a goblin in front of it; a party that broke in through it has it at its back. *Cut:* the rescuer nobody could have found, who lifts the party off the mountain because the story has run out of road (Stas, 2026-12-26: «А то получим толкиеновских орлов»).
+
 **The measure.** Two parties can bring Wenna home for the same pay. In one account the reeve wants to know how the herald knew the name. In another the miller takes the speaker aside to talk about his debt. Try swapping the responses. If either fits both runs, check what difference the players made ([paired retelling](../docs/design/witnesses-and-promises.md), Stas, 2026-12-18).
 
 ## Consequence
