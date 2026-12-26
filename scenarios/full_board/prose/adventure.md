@@ -22,6 +22,7 @@ They walked out from Saltmouth with a knight's cart, helping it over the bad gro
 - Orm has Amos's face from the first moment they see him. The cardigan is what tells them apart: say it whenever both are in a scene.
 - Always know three things: who is beside the seventh bed, who has the shirt, and which way out is open.
 - People move while the company talks: the gate, the knight's lantern, the pail, the names. Each scene says how.
+- In scenes 1 to 3 a round of talk counts against that clock only if nobody asked, offered or tried anything new in it. The names in scene 4 don't wait.
 - No roll moves Amos, Orm, Nan or Vane to a decision about that bed. What they're told and shown does.
 - Each scene's `endings` says what the world remembers. Close on the one that happened with `end_scene`, then load the next scene. The endings of a scene are worth the same. Never let the table feel a right one.
 - Somebody will find a way out that isn't written here. Let it work if it would. Close on an ending only if what it says is what happened. Otherwise close on none.

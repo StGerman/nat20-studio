@@ -69,7 +69,7 @@ She turns to you, still holding on.
 
 The scene is over as soon as one of these has happened. If two did, the first one down this list counts.
 
-- `stood_watch`: they take Hask's wage. Whoever they bring with them comes too. On to `fb2_the_ward`.
+- `stood_watch`: they take Hask's wage. "Anybody else with you?" she asks. Take the answer before the gate shuts. Whoever they bring with them comes too. On to `fb2_the_ward`.
 - `went_in_quiet`: they get themselves in without her leave. On to `fb2_the_ward`.
 - `brought_amos`: they walk Amos in at the gate and take no wage for it. Hask looks at the ground until he's past. On to `fb2_the_ward`.
 - `slept_in_the_row`: they say no to all of it, or let the gate shut on them. At the pie window somebody makes room on a floor. Amos sits down against the wall with the shirt across his knees. On to `fb4_ten_names`.
