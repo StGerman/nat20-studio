@@ -40,7 +40,7 @@ The girl lifts her pan up under her chin.
 
 **Who is here**
 
-- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship, and wants the basin left where he can reach it.
+- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship, and wants the basin left where he can reach it. He isn't placed at the opening. When somebody means to lay hands on him or cast something for him, stand him there first (`sick_man`).
 
 **Running it**
 
