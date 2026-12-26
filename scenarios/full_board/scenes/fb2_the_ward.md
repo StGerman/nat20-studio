@@ -24,19 +24,17 @@ endings:
 
 # Scene 2: the long rope
 
-**Read aloud.** A dozen beds stand down each side of a low room under the yard, and most of them have somebody in them. Halfway along on the left a man with Amos's face sits in his stockings and a plum-coloured cardigan, working the loose ends of a rope in and out of one another. The finished length runs away under the beds.
+**Read aloud.** You're in a low room under the yard, a dozen beds down each side, most with somebody in them. Halfway along on the left sits a man with Amos's face, in stockings and a plum-coloured cardigan, splicing a rope.
 
-From the stair a girl's voice calls down, "They've got shovels up there. Dad, they've called you for the wall."
+"Dad," a girl calls down the stair, "they've called you for the wall."
 
-The man puts his stocking foot on the loose ends. He looks at you.
-
-"You've come from outside," he says. "Did the other fellow hear?"
+He looks at you. "You've come from outside," he says. "Did the other fellow hear?"
 
 **What the characters can notice**
 
 - Beside the stair door (`ward_door`) a grating (`yard_grating`) lets in the yard at the level of the cobbles: boots, the bottom of a cart wheel, the kitchen step. A voice close to the iron carries both ways.
 - A lamp hangs on a hook halfway down the aisle (`ward_lamp`), between the beds on the left (`left_beds`) and the beds on the right (`right_beds`). The seventh on the left is Amos's (`amos_bed`). Somebody has laid the rope well clear of the lamp oil.
-- Each of the new ends in the rope is finished with the same small left-handed tuck as the cord round Amos's shirt.
+- He's working the loose ends of the rope in and out of one another, with a stocking foot on them to keep them still. The finished length runs away under the beds. Each of the new ends is finished with the same small left-handed tuck as the cord round Amos's shirt.
 - At the far end, beside the last bed on the right (`nightshirt_bed`), a man in a nightshirt is picking the grit out from round a paving slab with his thumbnail. The slab rocks when he leans on it. Next to it, at the foot of the wall, is the hole where the drain comes in (`drain_hole`).
 - The bed next to his is made and empty. A line scratched into the plaster over it runs well across the head of his.
 
@@ -49,8 +47,10 @@ The man puts his stocking foot on the loose ends. He looks at you.
 **Running it**
 
 - The question is who will be standing beside that bed at breakfast. Orm could leave whenever he likes. He has never once left early, and he won't tonight unless he hears or sees something that changes it.
-- What he says next depends on them. If Amos isn't with them: "Would somebody mind telling me where he is?" If a blade has the shirt: "Is that my shirt?" If Amos is with them, Orm moves up to make room on the bed. "You're early."
-- The cost, before anybody settles anything. Somebody on the ward says it if the company hasn't heard: an empty bed at breakfast doubles the debt and sends it to Nan's house, and so does an empty place on the wall.
+- If Amos came in with them, by any road, the opening ends another way. The man looks past them. "You're early," he tells Amos. "Did you hear what they read out?"
+- Nan comes on down with the rest of it: "They've got shovels up there."
+- What he says next depends on them. If Amos isn't with them: "Would somebody mind telling me where he is?" If a blade has the shirt: "Is that my shirt?" If Amos is with them, Orm moves up to make room on the bed.
+- The cost, before anybody settles anything. Somebody on the ward says it if the company hasn't heard: an empty bed at breakfast doubles the debt and sends it to Nan's house, and so does an empty place on the wall. And of the wall: "They didn't all come home last winter."
 - What moves Orm, and no roll does:
   - Amos beside the bed, telling him he's done. Then he's done, with a full month served.
   - Amos asking him to take the winter too. He'll do it, if Amos asks in front of Nan and goes home to her in the morning.

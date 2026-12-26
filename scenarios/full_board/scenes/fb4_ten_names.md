@@ -23,19 +23,11 @@ endings:
 
 # Scene 4: ten names
 
-**Read aloud.** A bed comes up the prison stair on end. At the top the man underneath it, in a nightshirt, puts his head through the ropes to see where he's going.
+**Read aloud.** The prisoners are standing their beds in rows in the yard. The gate is wide open. One or two look at it, then at their beds.
 
-"Is this the end?" he asks you, and sets it down. "I'm used to the end."
+A man in a nightshirt sets his down at the end of the row, next to you. "Is this the end? I'm used to the end."
 
-All across the yard, in the early light, beds stand in rows on the cobbles with a prisoner beside each. Steam comes off the breakfast pail.
-
-"I won't call names down a stair," says the knight.
-
-"And they won't have breakfast away from their beds," says the captain. "Mind the wheel with that one."
-
-The gate stands wide open. The knight takes his own shovel off the cart and leans it on the shaft.
-
-"Amos comes seventh," he says. "Which is his bed?"
+The knight takes his shovel off the cart. "Ten names, once each, and then we go," he says. "Amos comes seventh. Which is his bed?" he asks you.
 
 **What the characters can notice**
 
@@ -58,6 +50,7 @@ The gate stands wide open. The knight takes his own shovel off the cart and lean
 **Running it**
 
 - The question is who answers when the knight says "Amos". They have six names before his in which to settle it, and nobody in this yard will stop them trying.
+- Asked why the beds are up here: "I won't call names down a stair," says Vane. "And they won't have breakfast away from their beds," says Hask.
 - Hask pays the watch first. If `stood_watch`, she comes straight over with her purse: a `give` of 1 gold piece to each blade. If the watch turned out not to be for wages, she thanks them for it.
 - If Nan and her father haven't had their talk, play it before the first name, wherever he's standing. She takes him the end of the rope to hold. The words are in `fb2_the_ward`.
 - The men with the seventh bed stop by the company. "Which way round? The cart's coming through here." It goes down where they're told. In the cart's road, the cart waits till somebody shifts it.

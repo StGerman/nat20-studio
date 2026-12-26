@@ -23,19 +23,17 @@ endings:
 
 # Scene 3: breakfast in bed
 
-**Read aloud.** It is nearly light. Something is scratching in the hole at the foot of the wall, where the drain comes in.
+**Read aloud.** Nearly light. A bundle of wet washing is pushed out of the drain, then rats, over your boots. A prisoner in a nightshirt lets a paving slab fall across the hole.
 
-"Mind your feet," says the man in the next bed. "That's Una coming home."
+It stops a hand's width short, on furred fingers. "Ow," says somebody. A broad woman with a rat's whiskers gets her shoulders under the slab and heaves.
 
-A bundle of wet washing is pushed out of the hole, and then come the rats, a great many of them, over the bundle and over your boots. A prisoner in a nightshirt has a paving slab stood up on its edge. He has been waiting for this. He lets it fall across the hole.
+"Lean on it, somebody," says the man.
 
-It stops a hand's width short. There are fingers under it, furred to the wrist. The slab goes slowly up again, and under it, holding it on her back, is a broad woman with a rat's whiskers. Out on the stairs you can hear the breakfast pail.
-
-"If I miss mine," she tells him, "I'm having yours."
+The breakfast pail is on the stair. "That's mine," she tells you. "I live here."
 
 **What the characters can notice**
 
-- The company is nearer to the slab than anybody else. Its bottom edge rests in the joint the man cleaned out in the night.
+- The man has had the slab stood up on its edge, waiting for this. The company is nearer to it than anybody else. Its bottom edge rests in the joint the man cleaned out in the night.
 - The washing in the bundle is clean: white shirts buttoned up to the chin, stockings tucked into each other, sheets folded narrow. Una wants every piece of it back.
 - Behind her the drain slopes away to a patch of grey daylight and grass, outside the wall. It's a crawl, wet to the wrists, and the only way out of here that doesn't pass the knight.
 - There's a heel of bread on the sill over the last bed, and a clear run for the rats under the beds.
@@ -53,6 +51,7 @@ It stops a hand's width short. There are fingers under it, furred to the wrist. 
 
 **Running it**
 
+- Once the slab is up, a man two beds along says it, asked or not: "That's Una coming home." When the pail reaches the bottom step, she tells the nightshirt: "If I miss mine, I'm having yours."
 - The question is whether she comes in, and what that hole is worth to them open. Show the daylight at the end of it early. If Orm or anybody else has to be out of here by breakfast, that person looks at the hole, and then at the stair.
 - **The fight asks:** who is holding the slab? A fight starts when somebody attacks Una. It ends when the slab is off her back, or when she's been let go back down the hole. The rats leave as soon as she does.
 - What she offers is the price of being let in. The ward gets its washing done for nothing, and she comes home without waking anybody. The line on the plaster is the width of the bed she's saving up for.
