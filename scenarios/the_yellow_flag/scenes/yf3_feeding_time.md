@@ -59,9 +59,9 @@ From the far end of the hold comes the sound of a bolt jumping in its staples.
 **Running it**
 
 - The question is whether supper goes out, out of whose stores, and who goes past the cross door to free what's stuck. Something is: a tray, a cord or a bolt, as the beasts here have made it.
-- One try settles what's stuck. If it fails, it's still settled, and it costs something: the tray drops and the noise sets off the whole hold, or the bolt goes home bent and won't draw again till there's a smith. Never ask for a second roll on the same tray, cord or bolt, and never leave anybody holding one shut while the rest talk.
+- One try settles what's stuck. If it fails, it's still settled, and it costs something: the tray drops, or the cord snaps and the tray comes down with it, and the noise sets off the whole hold; or the bolt goes home bent and won't draw again till there's a smith. Never ask for a second roll on the same tray, cord or bolt, and never leave anybody holding one shut while the rest talk.
 - The mate won't be talked off the bin with a promise. She'll get up for whoever goes on deck first and tells the hands they'll lie here a day longer than the flag. "I told them we'd sail the hour it came down."
-- The hold's lot from the shore supplier is 6 gold pieces, and nobody has to go up for it. The clerk is the one who may put coin in the drawer. If they paid him the 6 in the yard, never ask again: the tub comes down at once. Otherwise he comes over for the coin and it's done. The drawer has it from him on his way out. He shouts the order up the hatch, and a tub of cut fish and roots comes down on a rope while he's still writing the 6 down. The company's own food would do for one pen, not for all of them.
+- The hold's lot from the shore supplier is 6 gold pieces, and nobody has to go up for it. The clerk is the one who may put coin in the drawer. If whoever buys gave him the 6 in the yard (`give`), never ask again: the tub comes down at once. Otherwise he comes over, they give it to him here, one `give` from the buyer's purse to his, and it's done. The coin stays with him: the drawer has it from him on his way out. He shouts the order up the hatch, and a tub of cut fish and roots comes down on a rope while he's still writing the 6 down. The company's own food would do for one pen, not for all of them.
 - The harbour boat is waiting to take the clerk back. When the talk has gone round once with no supper settled, a voice from the deck says so. The next time, the clerk puts the cap on his ink. "Fed or not fed? I have to put one of them." Ask the player. Answer a question first, then take what they do next as the answer.
 - Trays, cords and the shelf can be worked from the ladder side. Going into the aisle puts somebody in reach of a pen. Show what could reach them before they step.
 - A fight starts when somebody attacks, or goes on past a warning into a beast's reach, or when a bolt gives way because nobody saw to it. The people on the ladder side can shut the cross door. It ends when the door is hooked, or the beast has its supper.
@@ -80,7 +80,7 @@ From the far end of the hold comes the sound of a bolt jumping in its staples.
 
 **The ways out**
 
-The scene is over once supper from the shore or the bin has reached one pen and what's stuck has had its one try or been left, or once they've said there won't be any. The girl pulls the other cords in the same breath. Don't play out each pen. If only the company's own food went out, the ending is `left_the_bins_full`.
+The scene is over once supper has reached one pen, wherever it came from, and what's stuck has had its one try or been left, or once they've said there won't be any. The girl pulls the other cords in the same breath. Don't play out each pen. If only the company's own food went out, the ending is `left_the_bins_full`.
 
 - `broached_the_stores`: anything out of the bin went to a beast, as supper or as bait.
 - `fed_from_ashore`: they're fed on something else, and the bin stays shut.

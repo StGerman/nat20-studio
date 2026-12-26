@@ -70,4 +70,4 @@ The clerk still has the list over his face. You've seen the lot. She has noticed
 - `left_the_hold`: they say no and go up the ladder. The clerk comes up later without his coat, and the ship stays under the yellow flag.
 - They kill her. That is no ending of the scene's: the engine writes it down by itself (`killed_lora`). The girl comes down to her. Nobody tells her to go back up.
 
-All of them go on to `yf2_the_yard`, as soon as one of them has happened. The mate shouts down that the stage is out and she wants everybody up. If they killed Lora, she comes to the hatch and says it to the company only. The girl comes up when she's ready. There's no watch to set in the hold and nothing more to settle in it.
+All of them go on to `yf2_the_yard`, as soon as one of them has happened. The mate shouts down that the stage is out and she wants everybody up. If they killed Lora, there's no ending to write down, and nobody hurries them: the company says what it has to say first. Then the mate comes to the hatch and says it to the company only. The girl comes up when she's ready. There's no watch to set in the hold and nothing more to settle in it.
