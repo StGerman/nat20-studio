@@ -58,6 +58,18 @@
       "level": 3,
       "prompt_id": "choice.spells",
       "picks": ["scorching_ray"]
+    },
+    {
+      "_comment": "Level 4: Mage Hand, which reaches what the party shouldn't touch.",
+      "level": 4,
+      "prompt_id": "choice.cantrips",
+      "picks": ["mage_hand"]
+    },
+    {
+      "_comment": "Level 4: Misty Step, the way out of a melee.",
+      "level": 4,
+      "prompt_id": "choice.spells",
+      "picks": ["misty_step"]
     }
   ],
   "equipment": [

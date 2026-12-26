@@ -78,6 +78,22 @@
         "picks": [
           "hold_person"
         ]
+      },
+      {
+        "_comment": "Level 4: Light, for whoever walks in front.",
+        "level": 4,
+        "prompt_id": "choice.cantrips",
+        "picks": [
+          "light"
+        ]
+      },
+      {
+        "_comment": "Level 4: Prayer of Healing, the whole party's rest in ten minutes.",
+        "level": 4,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "prayer_of_healing"
+        ]
       }
     ],
     "equipment": [
