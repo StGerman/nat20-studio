@@ -89,6 +89,6 @@ If they do several of these, the first one down this list that happened is the o
 - `opened_the_land_gate`: at least one beast is loose on the south arm, or gone down the slip to the sea. If the sea is where it went, the path to the spring is clear: leave the loose beast and the spring out of scenes 3 and 4. The sick can't lie in the yard because the other pen is still full.
 - `sold_the_beasts`: the mate buys a beast, with two of the company down as witnesses.
 - `bought_the_feed`: the yard's lot is paid for and the racks are full.
-- `left_the_pens_shut`: they sign nothing, pay nothing and open nothing.
+- `left_the_pens_shut`: they've said no to all of it: they sign nothing, pay nothing and open nothing.
 
-All of them go on to `yf3_feeding_time`, when it is dark.
+All of them go on to `yf3_feeding_time`, when it is dark. Go there as soon as one of them has happened: the girl calls the company below, because the hold hasn't eaten yet.
