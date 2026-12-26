@@ -1,0 +1,253 @@
+{
+  "_comment": "The Ranger's defaults at level 1 (own-hero design §4.9, CHR-28): the Standard Array with Dexterity first and Wisdom next, a Soldier, the SRD's Explorer's Pack and Druidic Focus, the Soldier's gear, one Potion of Healing. The money is the trade's 7 GP and the Soldier's 14. Hunter's Mark is always prepared. Survival is left for the clerk: with it and Perception both held, an Elf who is an Acolyte has nothing left for Keen Senses.",
+  "trade": "ranger",
+  "hero": {
+    "id": "template_ranger",
+    "name": "Ranger",
+    "species": "nat20_core::species.human",
+    "background": "nat20_core::background.soldier",
+    "class": "nat20_core::class.ranger",
+    "level": 1,
+    "ability_scores": {
+      "strength": 12,
+      "dexterity": 15,
+      "constitution": 13,
+      "intelligence": 8,
+      "wisdom": 14,
+      "charisma": 10,
+      "plus_2": "dexterity",
+      "plus_1": "constitution"
+    },
+    "choices": [
+      {
+        "_comment": "Level 1 prepares two.",
+        "prompt_id": "choice.spells",
+        "picks": [
+          "nat20_core::spell.cure_wounds",
+          "nat20_core::spell.ensnaring_strike"
+        ]
+      }
+    ],
+    "skills": [
+      "nature",
+      "perception",
+      "stealth"
+    ],
+    "recommended": [
+      {
+        "_comment": "Level 2: Archery, for the bow.",
+        "level": 2,
+        "prompt_id": "choice.fighting_style",
+        "picks": [
+          "archery"
+        ]
+      },
+      {
+        "_comment": "Level 2 prepares a third.",
+        "level": 2,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "longstrider"
+        ]
+      },
+      {
+        "_comment": "Level 2, Deft Explorer: Expertise in Perception.",
+        "level": 2,
+        "prompt_id": "choice.skills",
+        "picks": [
+          "perception"
+        ]
+      },
+      {
+        "_comment": "Level 3: Colossus Slayer, once a turn more harm to whoever is hurt already.",
+        "level": 3,
+        "prompt_id": "choice.hunters_prey",
+        "picks": [
+          "colossus_slayer"
+        ]
+      },
+      {
+        "_comment": "Level 3 prepares a fourth.",
+        "level": 3,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "speak_with_animals"
+        ]
+      },
+      {
+        "_comment": "Level 4: Animal Friendship.",
+        "level": 4,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "animal_friendship"
+        ]
+      }
+    ],
+    "equipment": [
+      {
+        "item": "nat20_core::item.explorers_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.druidic_focus_sprig_of_mistletoe",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.potion_of_healing",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.spear",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.shortbow",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.arrows",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.gaming_set_dice",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.healers_kit",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.quiver",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.travelers_clothes",
+        "quantity": 1
+      }
+    ],
+    "money": "21 GP"
+  },
+  "arms": [
+    {
+      "_comment": "The SRD's bow and shorter blade.",
+      "id": "bow",
+      "items": [
+        {
+          "item": "nat20_core::item.studded_leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.longbow",
+          "quantity": 1,
+          "equip": "ranged_main_hand"
+        },
+        {
+          "item": "nat20_core::item.shortsword",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.arrows",
+          "quantity": 1
+        },
+        {
+          "item": "nat20_core::item.quiver",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "two_blades",
+      "items": [
+        {
+          "item": "nat20_core::item.studded_leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.scimitar",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.shortsword",
+          "quantity": 1,
+          "equip": "melee_off_hand"
+        }
+      ]
+    },
+    {
+      "id": "sword_and_shield",
+      "items": [
+        {
+          "item": "nat20_core::item.studded_leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.longsword",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.shield",
+          "quantity": 1,
+          "equip": "melee_off_hand"
+        }
+      ]
+    }
+  ],
+  "open": {
+    "_comment": "What the clerk may pick at level 1 (AGT-183, design §4.9): each list is SRD 5.2.1 and in core, the class skills less the background's.",
+    "ability": "dexterity",
+    "background_abilities": [
+      "strength",
+      "dexterity",
+      "constitution"
+    ],
+    "background_skills": [
+      "athletics",
+      "intimidation"
+    ],
+    "skills": {
+      "count": 3,
+      "from": [
+        "animal_handling",
+        "insight",
+        "investigation",
+        "nature",
+        "perception",
+        "stealth",
+        "survival"
+      ]
+    },
+    "choices": {
+      "choice.spells": {
+        "count": 2,
+        "from": [
+          "nat20_core::spell.alarm",
+          "nat20_core::spell.animal_friendship",
+          "nat20_core::spell.cure_wounds",
+          "nat20_core::spell.detect_magic",
+          "nat20_core::spell.detect_poison_and_disease",
+          "nat20_core::spell.ensnaring_strike",
+          "nat20_core::spell.longstrider",
+          "nat20_core::spell.speak_with_animals"
+        ]
+      }
+    }
+  },
+  "level_two_skills": {
+    "nat20_core::effect.ranger.deft_explorer": [
+      "perception",
+      "stealth",
+      "nature",
+      "survival",
+      "animal_handling",
+      "athletics",
+      "investigation",
+      "insight"
+    ]
+  }
+}

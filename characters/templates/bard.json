@@ -1,0 +1,301 @@
+{
+  "_comment": "The Bard's defaults at level 1 (own-hero design §4.9, CHR-29): the Standard Array with Charisma first and Dexterity next, an Acolyte, the one background here that adds to Charisma, the SRD's Entertainer's Pack and a Lute, the Acolyte's gear, one Potion of Healing. The money is the trade's 19 GP and the Acolyte's 8.",
+  "trade": "bard",
+  "hero": {
+    "id": "template_bard",
+    "name": "Bard",
+    "species": "nat20_core::species.human",
+    "background": "nat20_core::background.acolyte",
+    "class": "nat20_core::class.bard",
+    "level": 1,
+    "ability_scores": {
+      "strength": 8,
+      "dexterity": 14,
+      "constitution": 13,
+      "intelligence": 10,
+      "wisdom": 12,
+      "charisma": 15,
+      "plus_2": "charisma",
+      "plus_1": "wisdom"
+    },
+    "choices": [
+      {
+        "prompt_id": "choice.tool_proficiency.bard",
+        "picks": [
+          "nat20_core::item.lute",
+          "nat20_core::item.flute",
+          "nat20_core::item.drum"
+        ]
+      },
+      {
+        "prompt_id": "choice.cantrips",
+        "picks": [
+          "nat20_core::spell.vicious_mockery",
+          "nat20_core::spell.minor_illusion"
+        ]
+      },
+      {
+        "_comment": "Level 1 knows four.",
+        "prompt_id": "choice.spells",
+        "picks": [
+          "nat20_core::spell.charm_person",
+          "nat20_core::spell.faerie_fire",
+          "nat20_core::spell.healing_word",
+          "nat20_core::spell.sleep"
+        ]
+      },
+      {
+        "_comment": "The Acolyte's Magic Initiate (Cleric), Wisdom.",
+        "prompt_id": "choice.magic_initiate.cleric.cantrips",
+        "picks": [
+          "nat20_core::spell.thaumaturgy",
+          "nat20_core::spell.mending"
+        ]
+      },
+      {
+        "prompt_id": "choice.magic_initiate.cleric.spell",
+        "picks": [
+          "nat20_core::spell.command"
+        ]
+      }
+    ],
+    "skills": [
+      "perception",
+      "performance",
+      "persuasion"
+    ],
+    "recommended": [
+      {
+        "_comment": "Level 2 knows a fifth.",
+        "level": 2,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "heroism"
+        ]
+      },
+      {
+        "_comment": "Level 2: Expertise in Performance and Persuasion.",
+        "level": 2,
+        "prompt_id": "choice.skills",
+        "picks": [
+          "performance",
+          "persuasion"
+        ]
+      },
+      {
+        "_comment": "Level 3, College of Lore: three skills more.",
+        "level": 3,
+        "prompt_id": "choice.skills",
+        "picks": [
+          "arcana",
+          "history",
+          "investigation"
+        ]
+      },
+      {
+        "_comment": "Level 3: Suggestion.",
+        "level": 3,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "suggestion"
+        ]
+      },
+      {
+        "_comment": "Level 4: Mage Hand.",
+        "level": 4,
+        "prompt_id": "choice.cantrips",
+        "picks": [
+          "mage_hand"
+        ]
+      },
+      {
+        "_comment": "Level 4: Invisibility.",
+        "level": 4,
+        "prompt_id": "choice.spells",
+        "picks": [
+          "invisibility"
+        ]
+      }
+    ],
+    "equipment": [
+      {
+        "item": "nat20_core::item.entertainers_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.lute",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.potion_of_healing",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.calligraphers_supplies",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.book",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.holy_symbol_amulet",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.parchment",
+        "quantity": 10
+      },
+      {
+        "item": "nat20_core::item.robe",
+        "quantity": 1
+      }
+    ],
+    "money": "27 GP"
+  },
+  "arms": [
+    {
+      "_comment": "The SRD's.",
+      "id": "daggers",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "spear",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.spear",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        }
+      ]
+    },
+    {
+      "id": "quarterstaff",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.quarterstaff",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        }
+      ]
+    }
+  ],
+  "open": {
+    "_comment": "What the clerk may pick at level 1 (AGT-183, design §4.9): each list is SRD 5.2.1 and in core, the class skills less the background's, the class spells less the Magic Initiate ones the template keeps.",
+    "ability": "charisma",
+    "background_abilities": [
+      "charisma",
+      "intelligence",
+      "wisdom"
+    ],
+    "background_skills": [
+      "insight",
+      "religion"
+    ],
+    "skills": {
+      "count": 3,
+      "from": [
+        "acrobatics",
+        "animal_handling",
+        "arcana",
+        "athletics",
+        "deception",
+        "history",
+        "intimidation",
+        "investigation",
+        "medicine",
+        "nature",
+        "perception",
+        "performance",
+        "persuasion",
+        "sleight_of_hand",
+        "stealth",
+        "survival"
+      ]
+    },
+    "choices": {
+      "choice.cantrips": {
+        "count": 2,
+        "from": [
+          "nat20_core::spell.dancing_lights",
+          "nat20_core::spell.light",
+          "nat20_core::spell.mage_hand",
+          "nat20_core::spell.message",
+          "nat20_core::spell.minor_illusion",
+          "nat20_core::spell.prestidigitation",
+          "nat20_core::spell.starry_wisp",
+          "nat20_core::spell.true_strike",
+          "nat20_core::spell.vicious_mockery"
+        ]
+      },
+      "choice.spells": {
+        "count": 4,
+        "from": [
+          "nat20_core::spell.animal_friendship",
+          "nat20_core::spell.bane",
+          "nat20_core::spell.charm_person",
+          "nat20_core::spell.color_spray",
+          "nat20_core::spell.cure_wounds",
+          "nat20_core::spell.disguise_self",
+          "nat20_core::spell.faerie_fire",
+          "nat20_core::spell.feather_fall",
+          "nat20_core::spell.healing_word",
+          "nat20_core::spell.heroism",
+          "nat20_core::spell.hideous_laughter",
+          "nat20_core::spell.longstrider",
+          "nat20_core::spell.silent_image",
+          "nat20_core::spell.sleep",
+          "nat20_core::spell.speak_with_animals",
+          "nat20_core::spell.thunderwave"
+        ]
+      }
+    }
+  },
+  "level_two_skills": {
+    "nat20_core::class.bard": [
+      "performance",
+      "persuasion",
+      "deception",
+      "insight",
+      "perception",
+      "acrobatics",
+      "animal_handling",
+      "arcana",
+      "athletics",
+      "history",
+      "intimidation",
+      "investigation",
+      "medicine",
+      "nature",
+      "religion",
+      "sleight_of_hand",
+      "stealth",
+      "survival"
+    ]
+  }
+}
