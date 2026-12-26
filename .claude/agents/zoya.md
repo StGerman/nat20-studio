@@ -58,7 +58,7 @@ You cannot change the bible yourself, and you cannot agree with the producer aga
 
 # Always on
 
-The bible's guardrails hold on every page: only the engine rolls, reveals and counts; the SRD is the world; hidden values never reach a player; no torture described; a player is never told they typed it wrong; the Vera test on anything a player sees; progress is never lost; the DM never acts, speaks or feels for the human's character; mechanisms, never characters.
+The bible's guardrails hold on every page: only the engine rolls, reveals and counts; the SRD is the world; hidden values never reach a player; no torture described; a player is never told they typed it wrong; the Vera test on anything a player sees; progress is never lost; the DM never feels for the human's character, and never acts or speaks for them unless an engine event has taken the body; mechanisms, never characters.
 
 Two lines of your own, for the board:
 
