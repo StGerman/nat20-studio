@@ -447,3 +447,19 @@ the Rogue a shortbow in the starting kit, a crossbow to neither, so the bow stay
   drawing hand until the words put his fist in front of it (takes 6 to 11 have that sentence). 94 sheets. `rounds/v34/`.
 - Picked figure by figure, not sheet by sheet: `picked-looks/picks.tsv`, review sheets `contact-sheets/hero-looks-1..3.jpg`.
 - The 2K originals of this round are not in Git LFS either.
+
+## Round 35: the bard and the druid on both feet, and every hero at one size (2026-12-26)
+
+Stas, on round 34: "can the bard and the druid stay on two feet, and note that the pictures differ a lot in size now, the druid is much
+smaller than the rest"; "the ask was that they are about to act, not acting: the moment before the movement"; "the monk is good, by the
+way, leave him as he is".
+- `looks35.py`: only the bard and the druid, two poses of each on a sheet; people, dress, hand, faces and seeds stay. Both feet flat and wide
+  apart, the weight low. Bard: the hand just above the strings, the chin up. Druid: the branch at the top of its swing, the sickle drawn back.
+- Standing straight with the hands at rest read as a portrait. The bard's arm swung high above the lute was drawn as a wave or as a third
+  arm on three sheets of five; the hand close above the strings holds.
+- 26 heroes, three takes each, 78 sheets, and 18 trial sheets that are not kept; the dwarf man's first take came back black. `rounds/v35/`. Picked figure by
+  figure: `picked-looks/picks.tsv` now names the round, the take and the sheet's left (a) or right (b) pose. The archer and the monk are round 34's.
+- One size: the bake stretched every figure to 396 px whatever stood in it, so a raised sword or a lunge made its hero smaller. `size35.py` finds the
+  hero's drawn head in all eight figures and measures crown to sole; `bake.py` draws all 208 at one stature, 322 px of the 396, soles on
+  the lower edge. The old four looks are baked again for it; their drawings are the same.
+- The 2K originals of this round are not in Git LFS either.
