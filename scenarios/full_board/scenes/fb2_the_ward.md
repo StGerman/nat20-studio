@@ -76,10 +76,11 @@ The man puts his stocking foot on the loose ends. He looks at you.
 
   "I'd have come up."
 
-  Then leave them the floor. He'll answer whatever she asks. He wanted to come home with some of it paid off. She'd have spent some of it on supper.
+  Play this as soon as they're in one room, before anybody else speaks. If the company steps back, the two of them still talk. He'll answer whatever she asks. He wanted to come home with some of it paid off. She'd have spent some of it on supper.
+- Then Amos goes to the seventh bed, still holding his end of the rope, and gives Orm a good account of the ropewalk. He doesn't get to the winter. He turns to the company. "Would you ask a man that?" Ask the player, and stop there. What they say gets him to the end of it: he asks Orm for the winter, or tells him he's done, and Orm answers. If they leave it to him, he goes back to the ropewalk.
 - Sir Vane (`knight`) comes down once with his lantern, walks to the drain and back, and asks to see hands. "If there's no answer I take somebody else from beside the beds." Who? He hasn't seen all their hands yet. He spends longest over the man in the nightshirt's. "Mason?" "Plasterer." If the company isn't on the watch, his light stops on them. "You I paid off." He tells the captain how many she had, in the morning.
 - A blade who offers to stand by the bed instead hears it from whoever knows: that does for the count and not for the list. The house would be safe, and another man would still go.
-- The night goes by. When the talk has gone round once with nothing settled, Vane's lantern goes back up the stair. The next time, there's grey light between the spokes of the cart wheel, and Orm asks, "Am I getting up for anybody?" Ask the player. Answer a question first, then take what they do next as the answer. If it settles nothing, he winds the rope clear of the aisle and lies down, and that is `orm_turned_in`.
+- The night doesn't start to go until Orm's first question has been answered and, if Amos is down here, until Amos has put his own question to the company. When the talk has gone round once with nothing settled, Vane's lantern goes back up the stair. The next time, there's grey light between the spokes of the cart wheel, and Orm asks, "Am I getting up for anybody?" Ask the player. Answer a question first, then take what they do next as the answer. If it settles nothing, he winds the rope clear of the aisle and lies down, and that is `orm_turned_in`.
 - A fight starts if somebody lays hold of Orm to take him out by force. **The fight asks:** who is between him and the bed? He wants his hands free and nothing else, and it ends as soon as he's let go. Before a last blow he opens his hands and asks for room to sit down. If the party falls: Orm goes to the wall in the morning, as he'd meant to.
 
 **If it happened**
@@ -95,6 +96,6 @@ The scene is over as soon as one of these has happened.
 - `held_the_bed`: Orm has said he'll answer in the morning and take the winter on, and Amos or Nan has agreed to it.
 - `changed_over`: Amos is on his own bed and has told Orm he's done. Orm still has to get home: the gate at the top is shut till light.
 - `left_bed_open`: Orm is leaving, and nobody has undertaken to stand there.
-- `orm_turned_in`: nothing is settled, or they leave it to the two men. Orm sleeps in the bed as Amos, and hasn't been told whether Amos is coming.
+- `orm_turned_in`: they've been asked, and nothing is settled, or they leave it to the two men. Orm sleeps in the bed as Amos, and hasn't been told whether Amos is coming.
 
 All of them go on to `fb3_the_drain`, when it's nearly light. Nan goes up for the pail.

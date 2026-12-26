@@ -59,6 +59,8 @@ The gate stands wide open. The knight takes his own shovel off the cart and lean
 
 - The question is who answers when the knight says "Amos". They have six names before his in which to settle it, and nobody in this yard will stop them trying.
 - Hask pays the watch first. If `stood_watch`, she comes straight over with her purse: a `give` of 1 gold piece to each blade. If the watch turned out not to be for wages, she thanks them for it.
+- If Nan and her father haven't had their talk, play it before the first name, wherever he's standing. She takes him the end of the rope to hold. The words are in `fb2_the_ward`.
+- The men with the seventh bed stop by the company. "Which way round? The cart's coming through here." It goes down where they're told. In the cart's road, the cart waits till somebody shifts it.
 - Then the names. Before he eats, Vane reads out the ones he took up last winter and didn't bring back. There are more of them than ten. Then he unfolds the other sheet. Each time the talk goes round, he calls one name. A man puts down his mug and says yes, and a shovel comes off the cart. Say which number it was.
 - At the sixth, somebody says what comes next, so that everybody has heard it: if there's no answer he takes another man from beside the beds, and if a bed is empty when breakfast is over the debt is doubled and goes to the house. Stop there and ask the player. Then he calls "Amos", once. Let them act while mouths are opening. They can act again until the cart goes through the gate.
 - One man answers, and he goes. If Amos and Orm both answer, or both stand there as Amos, Vane looks from one to the other. "I've one shovel for him." Hask asks the company which of them stood the night, and takes their word. If they won't say, she points at the plum-coloured cardigan. "That one was here yesterday."
@@ -71,14 +73,14 @@ The gate stands wide open. The knight takes his own shovel off the cart and lean
 
 **If it happened**
 
-- If `slept_in_the_row`: Greta has been up all night. "He isn't home yet. It isn't breakfast yet either." The money is the same. The gate is open, there are six names before his, and everything that could have been settled below can be settled here. She points out the bed. Orm heard about the wall in the night, from Nan. When Nan sees her father at the gate she takes him the end of the rope to hold: play their meeting from `fb2_the_ward`, if it hasn't been played.
+- If `slept_in_the_row`: Greta has been up all night. "He isn't home yet. It isn't breakfast yet either." The money is the same. The gate is open, there are six names before his, and everything that could have been settled below can be settled here. She points out the bed. Orm heard about the wall in the night, from Nan.
 - If `went_in_quiet`, and she didn't catch them at the gate: Vane has told Hask how many she had down there. She looks at the company. "I make it four too many. Would somebody like to carry a bed?"
 - If `brought_amos`: "I let one Amos in," says Hask, not very loudly. "I'd like one Amos out."
 - If `held_the_bed`: when the shirt reaches him, Orm folds it over the end of the bed without trying it on. "He can have that in spring," he tells Nan. He asks her to keep his place in the rope.
 - If `changed_over`: Amos has his sleeves rolled already. He asks Orm, over the heads of everybody, whether the house was any trouble. "No trouble."
 - If `left_bed_open`: Nan stands the pail on the ground by the seventh bed and dishes up one bowl, and puts it on the blanket.
 - If `orm_turned_in`: Orm looks at the company each time a name is called, and then at the gate.
-- If `made_terms_with_una`: she comes round with the clean washing and holds up something small between two fingers. "You said shirts, sheets and stockings. This is a collar."
+- If `made_terms_with_una`: before the first name she comes to the company for her bundle. Somebody has laid something small on top. She holds it up between two fingers. "We said shirts, sheets and stockings. This is a collar."
 - If `took_the_drain_road`: Hask looks at the wet cuffs. "Did I let you out?" If they were on her watch, she pays them all the same. "The watch was till light. It's light." It's the same gold piece, not a second one.
 - If `shut_the_drain`: the bed next to the nightshirt's comes up with nobody beside it. Una (`una`) is out at the gate with her hair claw in her hand, asking the captain how late in the morning she'll let her in. Hask lets her in.
 - If `killed_una`: a folded sheet lies across the foot of the bed next to the nightshirt's. "Struck off," Hask tells the guard who is counting.
