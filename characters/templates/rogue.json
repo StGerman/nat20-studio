@@ -1,0 +1,172 @@
+{
+  "_comment": "The Rogue's defaults at level 1 (own-hero design §4.9, CHR-29): the Standard Array with Dexterity first and Constitution next, a Criminal, the SRD's Burglar's Pack and Thieves' Tools, the Criminal's gear, one Potion of Healing. The money is the trade's 8 GP and the Criminal's 16.",
+  "trade": "rogue",
+  "hero": {
+    "id": "template_rogue",
+    "name": "Rogue",
+    "species": "nat20_core::species.human",
+    "background": "nat20_core::background.criminal",
+    "class": "nat20_core::class.rogue",
+    "level": 1,
+    "ability_scores": {
+      "strength": 8,
+      "dexterity": 15,
+      "constitution": 14,
+      "intelligence": 12,
+      "wisdom": 10,
+      "charisma": 13,
+      "plus_2": "dexterity",
+      "plus_1": "intelligence"
+    },
+    "choices": [],
+    "skills": [
+      "acrobatics",
+      "investigation",
+      "perception",
+      "persuasion"
+    ],
+    "recommended": [],
+    "equipment": [
+      {
+        "item": "nat20_core::item.burglars_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.thieves_tools",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.potion_of_healing",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.dagger",
+        "quantity": 2
+      },
+      {
+        "item": "nat20_core::item.thieves_tools",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.crowbar",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.pouch",
+        "quantity": 2
+      },
+      {
+        "item": "nat20_core::item.travelers_clothes",
+        "quantity": 1
+      }
+    ],
+    "money": "24 GP"
+  },
+  "arms": [
+    {
+      "_comment": "The SRD's.",
+      "id": "shortsword_and_bow",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.shortsword",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.shortbow",
+          "quantity": 1,
+          "equip": "ranged_main_hand"
+        },
+        {
+          "item": "nat20_core::item.arrows",
+          "quantity": 1
+        },
+        {
+          "item": "nat20_core::item.quiver",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "two_daggers",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        },
+        {
+          "item": "nat20_core::item.dagger",
+          "quantity": 1,
+          "equip": "melee_off_hand"
+        }
+      ]
+    },
+    {
+      "id": "rapier",
+      "items": [
+        {
+          "item": "nat20_core::item.leather_armor",
+          "quantity": 1,
+          "equip": "armor"
+        },
+        {
+          "item": "nat20_core::item.rapier",
+          "quantity": 1,
+          "equip": "melee_main_hand"
+        }
+      ]
+    }
+  ],
+  "open": {
+    "_comment": "What the clerk may pick at level 1 (AGT-183, design §4.9): each list is SRD 5.2.1 and in core, the class skills less the background's.",
+    "ability": "dexterity",
+    "background_abilities": [
+      "dexterity",
+      "constitution",
+      "intelligence"
+    ],
+    "background_skills": [
+      "stealth",
+      "sleight_of_hand"
+    ],
+    "skills": {
+      "count": 4,
+      "from": [
+        "acrobatics",
+        "athletics",
+        "deception",
+        "insight",
+        "intimidation",
+        "investigation",
+        "perception",
+        "persuasion"
+      ]
+    },
+    "choices": {}
+  },
+  "level_one_skills": {
+    "nat20_core::class.rogue": [
+      "stealth",
+      "sleight_of_hand",
+      "perception",
+      "acrobatics",
+      "investigation",
+      "persuasion",
+      "deception",
+      "athletics",
+      "insight",
+      "intimidation"
+    ]
+  }
+}

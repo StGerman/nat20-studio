@@ -416,3 +416,34 @@ and #9; on his 20:20Z ask the 2K PNG originals went into Git LFS (`originals/<ro
 `lfs.fetchexclude` so a clone downloads none of them) and on his 20:24Z "do not forget all the prompts" the current words whole
 (`hero-doodles-prompts-v32.md`) and nine prompts missing beside unshown early sheets: nat20-studio #10, the same branch.
 `ORIGINALS=1 python3 -I build_refs.py <out>` copies the originals.
+
+## Round 33: the looks of the eight new trades (2026-12-26)
+
+Stas, 2026-12-24: twelve trades in the book, the drawings by look and not by trade ("12 классов, рисунки по облику"). Paladin wears the
+Fighter's figure, Sorcerer and Warlock the Wizard's. Four looks are new: `leather` (Ranger and Rogue), `bard`, `druid`, `monk`; 26 heroes,
+104 figures, one sheet of four per hero.
+- `looks33.py`: the words are `round5.py`'s at `VER=v32`; only what the hero wears and holds changes. Take 1 uses the seed of the sheet the
+  hero was picked from, and the last reference picture is that hero's own drawn head, so the new figures are the same person as the old four.
+- Zoya read the words before the batch. "Druid fails. Raised sickle plus tied bundle says harvest hand": the bundle became one living
+  branch. "Leather is fine. Hood down and an open bow say scout, not poacher." "Bard is fine. The lute carries it; no jester." "No clash
+  with Wend or the bible." Her smaller notes went in (`MENDS`).
+- The monk's first pose, an open palm held out, read as a host asking guests in; two wound fists in a quiet guard instead.
+- 26 heroes, three takes each; five for the goliath man, the tiefling woman and the goblin woman. `rounds/v33/`. Round 34 replaced all of them.
+- The 2K originals of this round are not in Git LFS; `rounds/v33/` has the 1280 px copies, prompts and seeds.
+
+## Round 34: the same four looks in action (2026-12-26)
+
+Stas, on round 33: the monks' stance is not a martial arts professional's; make sure the hero holds the bow correctly or is even drawing the
+string; every pose should look as if the hero is about to act. Bow or crossbow, by the rules: SRD 5.2.1 gives the Ranger a longbow and
+the Rogue a shortbow in the starting kit, a crossbow to neither, so the bow stays.
+- `looks34.py`: people, dress, hand, faces and seeds are round 33's; the four poses are new, and the sentence about each hero's standing
+  habit is gone. Archer side-on, the string pulled to the jaw; monk in a long low stance with two fists; bard with a foot up for the beat;
+  druid in a lunge with a living branch and the sickle drawn back.
+- An open front hand on the monk was drawn as a wave, a stop sign or a knife in every try. Two empty fists read at once.
+- Zoya read the words before the batch: "Monk fails. 'Blade of a knife' gets drawn"; "Druid half fails. Flying leaves are fireworks; the
+  big sickle says reaper"; "Leather reads"; "Bard reads. A high knee risks a jester"; "No bible clash". All answered in the words, and her
+  notes on each people's build (tails clear of the back leg, no boots on a satyr, the string in front of a long ear) are `BODY` and `HERO`.
+- 26 heroes, three takes each; five for the human woman, both orcs and the tiefling woman, eleven for the dwarf man, whose beard hid the
+  drawing hand until the words put his fist in front of it (takes 6 to 11 have that sentence). 94 sheets. `rounds/v34/`.
+- Picked figure by figure, not sheet by sheet: `picked-looks/picks.tsv`, review sheets `contact-sheets/hero-looks-1..3.jpg`.
+- The 2K originals of this round are not in Git LFS either.

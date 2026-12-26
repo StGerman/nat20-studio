@@ -1,0 +1,113 @@
+{
+  "_comment": "The Monk's defaults at level 1 (own-hero design §4.9, CHR-29): the Standard Array with Dexterity first and Wisdom next, a Soldier, the SRD's Explorer's Pack and a Flute, the Soldier's gear, one Potion of Healing. The money is the trade's 11 GP and the Soldier's 14. The first set of arms is empty hands, as the trade's line in the book says.",
+  "trade": "monk",
+  "hero": {
+    "id": "template_monk",
+    "name": "Monk",
+    "species": "nat20_core::species.human",
+    "background": "nat20_core::background.soldier",
+    "class": "nat20_core::class.monk",
+    "level": 1,
+    "ability_scores": {
+      "strength": 12,
+      "dexterity": 15,
+      "constitution": 13,
+      "intelligence": 10,
+      "wisdom": 14,
+      "charisma": 8,
+      "plus_2": "dexterity",
+      "plus_1": "constitution"
+    },
+    "choices": [
+      {
+        "prompt_id": "choice.tool_proficiency.monk",
+        "picks": [
+          "nat20_core::item.flute"
+        ]
+      }
+    ],
+    "skills": [
+      "acrobatics",
+      "insight"
+    ],
+    "recommended": [],
+    "equipment": [
+      {
+        "item": "nat20_core::item.explorers_pack",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.dagger",
+        "quantity": 5
+      },
+      {
+        "item": "nat20_core::item.flute",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.potion_of_healing",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.spear",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.shortbow",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.arrows",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.gaming_set_dice",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.healers_kit",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.quiver",
+        "quantity": 1
+      },
+      {
+        "item": "nat20_core::item.travelers_clothes",
+        "quantity": 1
+      }
+    ],
+    "money": "25 GP"
+  },
+  "arms": [
+    {
+      "_comment": "Empty hands, the one set: the clerk writes nothing under 'carries'. The SRD's daggers are in the pack, its spear is the Soldier's.",
+      "id": "empty_hands",
+      "items": []
+    }
+  ],
+  "open": {
+    "_comment": "What the clerk may pick at level 1 (AGT-183, design §4.9): each list is SRD 5.2.1 and in core, the class skills less the background's.",
+    "ability": "dexterity",
+    "background_abilities": [
+      "strength",
+      "dexterity",
+      "constitution"
+    ],
+    "background_skills": [
+      "athletics",
+      "intimidation"
+    ],
+    "skills": {
+      "count": 2,
+      "from": [
+        "acrobatics",
+        "history",
+        "insight",
+        "religion",
+        "stealth"
+      ]
+    },
+    "choices": {}
+  }
+}
