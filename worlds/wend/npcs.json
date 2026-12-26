@@ -1209,10 +1209,10 @@
                 },
                 {
                     "deed": "left_the_hold",
-                    "you": "You went up the ladder while the bear had him by the coat.",
-                    "company": "Your company went up the ladder while the bear had him by the coat.",
-                    "you_ru": "Медведь держал его за пальто, а на лестнице он видел твою спину.",
-                    "company_ru": "Медведь держал его за пальто, а твой отряд ушёл вверх по лестнице."
+                    "you": "He came up out of the hold after you, without his coat.",
+                    "company": "He came up out of the hold after your company, without his coat.",
+                    "you_ru": "Он вылез из трюма после тебя, уже без пальто.",
+                    "company_ru": "Он вылез из трюма после твоего отряда, уже без пальто."
                 },
                 {
                     "deed": "opened_the_land_gate",
