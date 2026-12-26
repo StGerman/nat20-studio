@@ -2,7 +2,7 @@
 
 The arrivals book closes on a page with the made hero's name. At its head goes a thumb-high pencil doodle of that hero:
 one for each people, trade and pronoun, 13 x 4 x 2 = 104 figures, and 104 more for the looks of the eight new trades
-(rounds 33 and 34). This folder keeps everything that was drawn on the way there, on 2026-12-18, 2026-12-19 and 2026-12-26, as
+(rounds 33 to 35). This folder keeps everything that was drawn on the way there, on 2026-12-18, 2026-12-19 and 2026-12-26, as
 references for whoever draws next.
 **The game loads none of it**, and the set is not final: where two rows of a hero exist, Stas has not chosen between them.
 
@@ -11,12 +11,12 @@ references for whoever draws next.
 | `picked/` | The current pick, cut into figures: `NN-<people>-<he\|she>-<trade>.png`, transparent, one ink, full size. `picks.tsv` names the sheet each hero was cut from |
 | `picked-new-sheet/` | A second sheet for 16 of the older heroes, drawn with the later barbarian (no rags); the same naming |
 | `final/` | The final pick (Stas, 2026-12-19): `picks-final.tsv` says, hero by hero, whether the figure comes from `picked/` or from `picked-new-sheet/` (the second sheet wherever there is one), and holds the figures swapped after that: the dwarf woman from take 3, since take 1 drew her no nose. The game's copies, baked for the page, are `portraits/heroes/` |
-| `picked-looks/` | Round 34, the looks of the eight new trades (`leather`, `bard`, `druid`, `monk`) in action, cut into figures with the same naming; `picks.tsv` names the take each figure was cut from |
+| `picked-looks/` | The looks of the eight new trades, a moment before they act (`leather` and `monk` from round 34, `bard` and `druid` from round 35), cut into figures with the same naming; `picks.tsv` names the round and the take each figure was cut from |
 | `contact-sheets/` | What was shown for review: numbered sample sheets, the hero-by-trade matrices (`hero-matrix-v25-1..3.jpg` is the latest), side-by-side comparisons, mock closing pages |
 | `rounds/<round>/` | Every generated sheet of that round, a JPEG 1280 px wide, with the exact prompt that drew it beside it (`…-prompt.txt`). `seeds.tsv` gives each sheet's seed. In `v19x` the model rewrote the prompt itself, and its own words are kept too (`…-expanded-prompt.txt`). One sheet holds one hero in the four trades, two by two |
 | `originals/<round>/` | The same sheets as the model returned them, PNG 2048 px, in Git LFS (2.3 GB), up to round 32. A clone does not download them: `git lfs pull --include "references/hero-doodles/originals" --exclude ""` does |
 | `prompts/` | `hero-doodles-prompts-v32.md` is the current words for all 26 heroes. Also: the whole prompts of a round in one file, the words per people, Zoya's read of the v23 words, and Stas's review of the jokes (`jokes-review-pasted-…`, in Russian) with Zoya's read of it |
-| `scripts/` | The scripts that built the prompts, called the model, cut the figures and laid out the sheets, kept as a record: their paths are the project's own. `round5.py` is the source of the words (`VER=v9` … `VER=v32`), `looks33.py` of round 33's, `looks34.py` of round 34's |
+| `scripts/` | The scripts that built the prompts, called the model, cut the figures and laid out the sheets, kept as a record: their paths are the project's own. `round5.py` is the source of the words (`VER=v9` … `VER=v32`), `looks33.py` of round 33's, `looks34.py` of round 34's, `looks35.py` of round 35's; `size35.py` measures how tall each hero is drawn, for the bake |
 | `LOG.md` | The working log, round by round: what was asked, what changed in the words, what the model did, what it cost |
 
 ## The rounds in one line each
@@ -32,6 +32,7 @@ references for whoever draws next.
 - `v26`: solid shields. `v27`: the goblin man with the Mill goblin's painted face as a reference. `v28` to `v31`: the goblin man with the goblin woman's face, dressed in hides, bones, teeth and feathers, a short mohawk. `v32`: the kobold man's axe arm.
 - `v33`: the four looks of the eight new trades, on the words, the seeds and the drawn faces of the heroes already picked.
 - `v34`: the same four looks a heartbeat before they act: the bow drawn, a low fighting stance, a stamped beat, a lunge.
+- `v35`: the bard and the druid on both feet, the moment before the movement; all 208 figures baked at one size.
 
 ## What the model taught, in short
 
