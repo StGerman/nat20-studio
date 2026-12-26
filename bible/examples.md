@@ -94,7 +94,7 @@ The lines in action, and the leaks that crossed them. Leaks teach more than the 
 5. **A player is never told they typed something wrong.** Done: an unparsed line gets the DM asking what the character does, in the world. *Leak:* "unknown command", «так нельзя».
 6. **The Vera test runs on anything a player will see.** Done: six samples of one road moment, F chosen on her readings. *Cut:* a card shipped on the author's ear alone.
 7. **A player's progress is never lost** (proposed). Done: the deed book and the purse carry over between contracts; the second trip reads the first (`bridge_again` reads `crossed_millbeck`).
-8. **The DM never acts, speaks, or feels for the human's character** (proposed). Done: sample F gives the shuffling to the companions, not to the human. *Leak:* sample E, where the human's character «мнётся».
+8. **The DM never feels for the human's character, and never acts or speaks for them unless an engine event has taken the body** (proposed). A taken body: example owed. Done: sample F gives the shuffling to the companions, not to the human. *Leak:* sample E, where the human's character «мнётся».
 9. **We take mechanisms, never characters** (proposed). Done: a god with one believer left is small and poor (Small Gods), and ours has no tortoise; a failed roll makes the better scene (Disco Elysium), and ours has no voices in anyone's head. The table of what we take from whom is at the end of this tab.
 
 ## Building with them
