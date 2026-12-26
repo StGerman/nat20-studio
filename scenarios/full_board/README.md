@@ -33,6 +33,7 @@ Every scene is a text scene. A company that turns everybody down goes from scene
 | `killed_una` | the engine, at her death | scene 4, Nan |
 | `killed_orm` | the engine, at his death | Greta |
 | `killed_amos` | the engine, at his death | Nan |
+| `killed_greta` | the engine, at her death | Orm |
 | `killed_captain` | the engine, at her death | Sir Vane |
 | `killed_knight` | the engine, at his death | Hask |
 | `amos_answered` | scene 4 | Nan |

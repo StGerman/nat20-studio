@@ -1410,6 +1410,13 @@
                     "company": "He asked your company whether he was getting up for anybody, and then he turned in.",
                     "you_ru": "Он спросил у тебя, вставать ли ему за кого-нибудь, и лёг спать.",
                     "company_ru": "Он спросил у твоего отряда, вставать ли ему за кого-нибудь, и лёг спать."
+                },
+                {
+                    "deed": "killed_greta",
+                    "you": "His wife died, and you were there.",
+                    "company": "His wife died, and your company was there.",
+                    "you_ru": "Его жена умерла при тебе.",
+                    "company_ru": "Его жена умерла при твоём отряде."
                 }
             ],
             "notes": "A doppelganger, from Full Board (same id there). Say what he is only to somebody who has seen it or been told. He keeps the cardigan whatever face he wears. Has no place here: comes only with that pack's scenes."
