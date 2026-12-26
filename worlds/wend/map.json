@@ -73,12 +73,75 @@
             "pack_slot": "lair_of_arachas"
         },
         {
-            "_comment": "The salt flats across the old channel, south of Saltmouth: the road runs six miles to the old ferry landing, and the flats are crossed on foot at low tide (lore, The old channel). A free slot for the next pack.",
+            "_comment": "The salt flats across the old channel, south of Saltmouth: the road runs six miles to the old ferry landing, and the flats are crossed on foot at low tide (lore, The old channel). Reserved for Kamen A (decision 0163, nat20-table).",
             "id": "salt_flats",
             "name": "The salt flats",
             "name_ru": "солончаки",
             "kind": "site",
             "pack_slot": "wendmouth_spare"
+        },
+        {
+            "_comment": "Where sea ships lie now that Saltmouth's harbour has silted up: the north arm of Cork Island, on the deep water of the Cork. Lighters load along it, and the harbourmaster's tower stands at the head of the bay. Quest: Low Water (decision 0163, nat20-table). The prologue's first scene stands here too.",
+            "id": "cork_outer_quay",
+            "name": "The outer quay",
+            "name_ru": "внешняя пристань",
+            "kind": "quay"
+        },
+        {
+            "_comment": "The south arm of Cork Island. Ships from far ports wait off it under a yellow flag; nobody from them goes up the firth until their days are out. Quest: The Yellow Flag.",
+            "id": "quarantine_yard",
+            "name": "The quarantine yard",
+            "name_ru": "карантинный двор",
+            "kind": "site"
+        },
+        {
+            "_comment": "The lord's prison on the north shore, in sight of the gallows. Its gate faces the town track. Quest: Full Board.",
+            "id": "lords_larder",
+            "name": "The Lord's Larder",
+            "name_ru": "Господская кладовая",
+            "kind": "site"
+        },
+        {
+            "_comment": "The cape over the Cork. The lord's gallows stands on it, and every ship comes in under it. Quest: Dancers. The caves below are another place, reached only from the water.",
+            "id": "dancers_cape",
+            "name": "Dancers' Cape",
+            "name_ru": "мыс Плясунов",
+            "kind": "site"
+        },
+        {
+            "_comment": "Holes in the rock at the waterline, with a lamp in one of them after dark. No path leads down from the Cape. Quest: The Dragon's Caves.",
+            "id": "cape_caves",
+            "name": "The caves under the Cape",
+            "name_ru": "пещеры под мысом",
+            "kind": "site"
+        },
+        {
+            "_comment": "The north-east corner of Sometimes Island: a square of walls, one gate, shut at dusk. A house for anyone who pays a night; it becomes an inn on the map when its quest, From Dusk, sets the price.",
+            "id": "caravanserai",
+            "name": "The caravanserai",
+            "name_ru": "караван-сарай",
+            "kind": "site"
+        },
+        {
+            "_comment": "The old earth bank along the far edge of the flats, and the border since last winter. The Council's marked stones stand along it by day. Quest: The Dam. Kamen A (nat20-table, docs/design/kamen-a-system-design.md) ends its road here.",
+            "id": "the_dyke",
+            "name": "The Dyke",
+            "name_ru": "Вал",
+            "kind": "site"
+        },
+        {
+            "_comment": "Summer huts and open grass above the farms, and an old limekiln with no roof. The flocks are up here from late spring to the first frost. Quest: Lambfall.",
+            "id": "high_pasture",
+            "name": "The high pasture",
+            "name_ru": "высокое пастбище",
+            "kind": "site"
+        },
+        {
+            "_comment": "The bare hill above the farms, with a ring of blackened stones on top. Col and Dunn's farm is on its shoulder. Quest: The Fires, after The Godmother.",
+            "id": "bald_hill",
+            "name": "Bald Hill",
+            "name_ru": "Лысая гора",
+            "kind": "site"
         }
     ],
     "roads": [
@@ -151,6 +214,87 @@
             "miles": 6,
             "terrain": "coastal",
             "zone": "coast"
+        },
+        {
+            "_comment": "By lighter down Saltmouth Firth, half a day on the tide (lore). The engine has no travel by water, so the lighter is a road; its zone keeps wagon scenes off the sea.",
+            "id": "firth_lighter",
+            "from": "wendmouth",
+            "to": "cork_outer_quay",
+            "miles": 15,
+            "terrain": "coastal",
+            "zone": "firth"
+        },
+        {
+            "_comment": "By boat round the bay of Cork Island. The yard and the quay are in plain sight of each other across it.",
+            "id": "yard_boat",
+            "from": "cork_outer_quay",
+            "to": "quarantine_yard",
+            "miles": 4,
+            "terrain": "coastal",
+            "zone": "firth"
+        },
+        {
+            "_comment": "By boat across the Cork, to the foot of the Cape.",
+            "id": "cork_crossing",
+            "from": "cork_outer_quay",
+            "to": "cape_caves",
+            "miles": 2,
+            "terrain": "coastal",
+            "zone": "firth"
+        },
+        {
+            "_comment": "The north shore on foot, from the town to the prison gate.",
+            "id": "north_shore",
+            "from": "wendmouth",
+            "to": "lords_larder",
+            "miles": 13,
+            "terrain": "coastal",
+            "zone": "coast"
+        },
+        {
+            "_comment": "The short walk between the prison and the gallows.",
+            "id": "gallows_walk",
+            "from": "lords_larder",
+            "to": "dancers_cape",
+            "miles": 1,
+            "terrain": "coastal",
+            "zone": "coast"
+        },
+        {
+            "_comment": "Across the old channel from the town: on foot at low water, rowed at high.",
+            "id": "channel_crossing",
+            "from": "wendmouth",
+            "to": "caravanserai",
+            "miles": 1,
+            "terrain": "coastal",
+            "zone": "coast"
+        },
+        {
+            "_comment": "Over the flats from the old channel to the earth bank, on foot at low tide. Zone and miles as Kamen A has them.",
+            "id": "flats_way",
+            "from": "salt_flats",
+            "to": "the_dyke",
+            "miles": 3,
+            "terrain": "coastal",
+            "zone": "flats"
+        },
+        {
+            "_comment": "The drove up from the farms to the summer huts.",
+            "id": "summer_drove",
+            "from": "highsteads",
+            "to": "high_pasture",
+            "miles": 3,
+            "terrain": "hill",
+            "zone": "pasture"
+        },
+        {
+            "_comment": "The turn off the barrow path to the top.",
+            "id": "hill_spur",
+            "from": "highsteads",
+            "to": "bald_hill",
+            "miles": 1,
+            "terrain": "hill",
+            "zone": "barrows"
         }
     ],
     "edges": [
