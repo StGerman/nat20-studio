@@ -29,7 +29,19 @@
       ]
     },
     {
-      "_comment": "Level 1 prepares four.",
+      "_comment": "Level 1 writes six into the book: what she readies, and two Rituals for whoever writes everything down, a letter in any tongue and what is magic here.",
+      "prompt_id": "choice.spellbook",
+      "picks": [
+        "nat20_core::spell.burning_hands",
+        "nat20_core::spell.magic_missile",
+        "nat20_core::spell.shield",
+        "nat20_core::spell.thunderwave",
+        "nat20_core::spell.comprehend_languages",
+        "nat20_core::spell.detect_magic"
+      ]
+    },
+    {
+      "_comment": "Level 1 readies four of them.",
       "prompt_id": "choice.spells",
       "picks": [
         "nat20_core::spell.burning_hands",
@@ -39,7 +51,12 @@
       ]
     },
     {
-      "_comment": "Level 2 prepares a fifth.",
+      "_comment": "Level 2 writes two more; Identify is a Ritual too.",
+      "prompt_id": "choice.spellbook",
+      "picks": ["nat20_core::spell.ice_knife", "nat20_core::spell.identify"]
+    },
+    {
+      "_comment": "Level 2 readies a fifth.",
       "prompt_id": "choice.spells",
       "picks": ["nat20_core::spell.ice_knife"]
     }
@@ -54,6 +71,18 @@
   ],
   "recommended": [
     {
+      "_comment": "Level 3 writes what a planner wants next: a way out, and what they think and don't say.",
+      "level": 3,
+      "prompt_id": "choice.spellbook",
+      "picks": ["misty_step", "detect_thoughts"]
+    },
+    {
+      "_comment": "Level 3, Evocation Savant: two evocations for free.",
+      "level": 3,
+      "prompt_id": "choice.evocation_savant",
+      "picks": ["scorching_ray", "shatter"]
+    },
+    {
       "_comment": "Level 3: Scorching Ray, an evocation for an Evoker.",
       "level": 3,
       "prompt_id": "choice.spells",
@@ -64,6 +93,12 @@
       "level": 4,
       "prompt_id": "choice.cantrips",
       "picks": ["mage_hand"]
+    },
+    {
+      "_comment": "Level 4: a thing that is missing, and a scribe nobody sees.",
+      "level": 4,
+      "prompt_id": "choice.spellbook",
+      "picks": ["locate_object", "invisibility"]
     },
     {
       "_comment": "Level 4: Misty Step, the way out of a melee.",
