@@ -4,7 +4,7 @@ One evening for four hired blades, about 90 minutes: a ship of hungry beasts und
 
 ## What the party knows
 
-They are short of money after a road job, and Saltmouth's harbour office is hiring. The office's clerk named the terms; the company put them on its own paper and read it aloud to the last line before he or they put a mark: one night on the shutters of a ship under the yellow flag, 2 gold pieces a head, and whoever goes aboard stays under the flag until it comes down. The clerk who hired them went out in the same boat, four miles from the quay.
+They are short of money after a road job, and Saltmouth's harbour office is hiring. The office's clerk named the terms; the company put them on its own paper and read it aloud to the last line before the clerk and the company put their marks on it: one night on the shutters of a ship under the yellow flag, 2 gold pieces a head, and whoever goes aboard stays under the flag until it comes down. The clerk who hired them went out in the same boat, four miles from the quay.
 
 ## The truth (the Narrator only)
 
