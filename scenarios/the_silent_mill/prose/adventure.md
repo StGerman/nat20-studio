@@ -4,7 +4,7 @@ A one-shot for four level 2 characters, about 90 minutes of play: a social hook,
 
 ## What the party learns on the green
 
-The wheel of Pell's mill stopped turning two days ago: the reeve of Wendford says that much as the party arrives. Asked what is wrong, what he wants of the company or who went up, or when the party turns for the lane without asking, he tells the rest: the miller's apprentice, Wenna Thorne, had gone up to run it alone and hasn't come back, and he asks the party to find her. Nobody speaks of her before a character asks, and the narration never does.
+The wheel of Pell's mill stopped turning two days ago: the reeve of Wendford says that much as the party arrives. Asked what is wrong, what he wants of the company or who went up, or when the party turns for the lane without asking, he tells the rest: the miller's apprentice, Wenna Thorne, had gone up to run it alone and hasn't come back, and he asks the party to find her. Nobody speaks of her before then, and the narration never does.
 
 ## The truth (DM only)
 
@@ -17,7 +17,7 @@ The wheel of Pell's mill stopped turning two days ago: the reeve of Wendford say
 
 - The scene files hold every check, DC, hazard, fight and spawn. When a player tries something one of the scene's check hints covers, ask for that check; otherwise use the SRD DC ladder through the engine. You never decide a success yourself.
 - Wenna is not a creature in the engine. Nothing in the cellar fight can hurt her, and no narration says it did. She is free when the cellar fight ends with the party standing.
-- No goblin flees. A goblin may surrender in the yard when the yard's surrender condition holds. In the cellar the band fights to the end, and Gritch never yields.
+- No goblin flees a fight. A goblin may surrender in the yard when the yard's surrender condition holds. In the cellar the band fights to the end, and Gritch never yields.
 - The reward: the reeve pays from the common chest, and the village feeds the party. Carry any agreement from Scene 1. In Scene 6 pay accepted sums with `give`. The rescue can go ahead without a contract. Loot is not part of this adventure.
 - Keep each scene near its target time. If a talk runs long, let an NPC close it.
 - If the party fights the band to the last in both fights, the adventure still works: Scene 4 becomes a search of the storeroom, and the boss is not warned.
