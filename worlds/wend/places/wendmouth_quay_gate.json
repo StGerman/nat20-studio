@@ -1,0 +1,123 @@
+{
+    "id": "wendmouth_quay_gate",
+    "_comment": "The town is Saltmouth on the map; wendmouth is only its id. The quay side of the quay gate: the fair ground inside it is wendmouth_quay.",
+    "in": "wendmouth",
+    "name": "The quay gate at Saltmouth",
+    "name_ru": "Ворота на пристань в Солтмуте",
+    "ground": "open",
+    "look": "The old quay under the town wall: steps up from the boats, wool bales where they unload, and a gate in the wall with a lane behind it.",
+    "look_ru": "Старая пристань под городской стеной: ступени от лодок, тюки шерсти там, где их разгружают, и ворота в стене, а за ними переулок в город.",
+    "anchors": [
+        {
+            "id": "quay_steps",
+            "name": "the steps up from the boats",
+            "name_ru": "ступени от лодок",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": -17.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "wool_bales",
+            "name": "the wool bales on the quay",
+            "name_ru": "тюки шерсти на пристани",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 19.0,
+                "y_ft": -4.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    14.0,
+                    -8.0
+                ],
+                [
+                    24.0,
+                    -8.0
+                ],
+                [
+                    24.0,
+                    0.0
+                ],
+                [
+                    14.0,
+                    0.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 4.0
+        },
+        {
+            "id": "gate_wall",
+            "name": "the wall beside the gate",
+            "name_ru": "стена у ворот",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -6.0,
+                "y_ft": 17.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "quay_gate",
+            "name": "the quay gate",
+            "name_ru": "ворота на пристань",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 22.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "town_lane",
+            "name": "the lane into the town",
+            "name_ru": "переулок в город",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 40.0,
+                "z_ft": 0.0
+            }
+        }
+    ],
+    "plans": [
+        {
+            "file": "saltmouth-quay-gate-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        },
+        {
+            "file": "saltmouth-quay-gate-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        },
+        {
+            "file": "saltmouth-quay-gate-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        }
+    ]
+}
