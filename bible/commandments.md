@@ -22,6 +22,9 @@ Every rule below serves this line. It is the brief for authors and never reaches
 6. **One detail you remember per person:** an everyday anachronism, never technology. It is cheap and late twentieth century (1970s to 90s), worn or new, plain or stylish: no brand, no lettering, muted, noticed on the second look. It lives in the person's `look`, and a picture draws only that item.
 7. **No borrowed god in a name.** An SRD creature whose name names a god or a power appears without that name.
 8. **A celestial or a fiend is a person.** It appears with someone who profits from it, never as a power's messenger.
+9. **A people from off the map brings a hook, not a history.** Its own people name where they come from and point the way; no scene explains it, and the Narrator never confirms it.
+10. **A person's creature type is never said aloud.** Neither the Narrator nor anyone the party meets calls a person by the creature type on their stat block, and no sheet prints its owner's.
+11. **A sign has one owner.** The picture a people, a faith or a company is known by goes on nobody outside it.
 
 ## The compass: placing peoples and persons
 
@@ -102,7 +105,7 @@ Lines no story crosses. Most are already law elsewhere and are listed here so an
 6. **The Vera test runs on anything a player will see:** given only that text, a first-time reader can say what is happening and what they could try, without the rules (CLAUDE.md).
 
 7. **A player's progress is never lost.** The party, its deeds, and the world carry over between evenings, losses included: resuming play restores the last settled state (Vera quits at lost progress).
-8. **The human's character belongs to the human.** What the character does, says and feels is theirs to decide. When something in the story takes the body, the DM plays it with relish, the human can always fight to get it back, and nothing it did was the character's doing.
+8. **The human's character belongs to the human.** What the character does, says and feels is theirs to decide. When something in the story takes the body, the DM plays it with relish, the human can always fight to get it back, and nothing it did was the character's doing. No line writes a fault on the character that the human neither claimed nor played.
 9. **We take mechanisms, never characters.** From books and games we borrow how things work, never their people, names, or inventions (Rule 7; Gaiman and Pratchett, 2026-11-06). A work's ideas, lists and findings may be named and cited, told in our own words; its text, tables, examples and art never (decision 0145). A Narrator voice may name a trickster of folklore or an old tale as its prototype, for the stance alone; the figure, its tales and its emblems never enter the telling (Stas, 2026-12-15).
 
 Removed (Stas, 2026-11-12): the child half of guardrail 4, which read "Torture and harm to a child are never shown". A child on the road is not kept safe by the story: a consequence on the young is a real one (decision 0070). Torture stays banned.
