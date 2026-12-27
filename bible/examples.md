@@ -27,6 +27,10 @@ Numbers follow the rules in Commandments. Card ids are from the deck *Faces of t
 
 **7 and 8** have no scene yet; the examples are owed.
 
+9. **A people from off the map brings a hook, not a history.** A satyr says he came through a door, and each names a different one. The clerk of the arrivals book writes "behind the door" under "from" and does not ask which: "The one before you said a well. The two of you can compare." *Cut:* a page that says what lies behind the door, and a Narrator who agrees with whoever told it best.
+10. **A person's creature type is never said aloud.** Lady Ines carries something small and clawed in her sleeve, and it is the family pug (`vitt`). Gaspar is a notary with a wet, stirring beard (`gaspar`). The name of a people or a trade is not a type: goblin, satyr, and Greta's plain "doppelganger" are said freely. *Outside the rule:* a power's own name on a sheet (Fey Ancestry, Turn Undead), and what a hero's own power shows that hero, who may say it. *Cut:* "Fey" on a goblin's sheet; "the fiend at the caravanserai".
+11. **A sign has one owner.** The round loaf scored with a cross is Embra's, and her pilgrim carries one under her arm (`agna`). Seven small crosses on a sleeve are the Undersigned's, and a stranger takes them for a count of the living. Green teeth are the Nettle Tooth band's; another band's are plain. *Outside the rule:* a borrowing the scene is about, such as Col's notched stick, cut the way the reeve keeps his. *Cut:* a web anywhere near the arrivals clerk: it would explain the cult, or the cult would explain him.
+
 ## The compass
 
 - **A people placed.** The Saltmouth houses live by trade under a lord's charter: an outline over the Market columns, rows 4 to 7, never a point. Fair face: the paper keeps the houses from eating each other, and a toll under a seal is at least a toll you can read (`bridge_again`, *Ask to read the paper*). Dark face: Rufus, whose coin comes back for the wagon at the fair gate (`rufus_offer`, `rufus_due`). The valley's nickname for them: paper men.
@@ -107,7 +111,7 @@ The lines in action, and the leaks that crossed them. Leaks teach more than the 
 5. **A player is never told they typed something wrong.** Done: an unparsed line gets the DM asking what the character does, in the world. *Leak:* "unknown command", «так нельзя».
 6. **The Vera test runs on anything a player will see.** Done: six samples of one road moment, F chosen on her readings. *Cut:* a card shipped on the author's ear alone.
 7. **A player's progress is never lost** (proposed). Done: the deed book and the purse carry over between contracts; the second trip reads the first (`bridge_again` reads `crossed_millbeck`).
-8. **The human's character belongs to the human** (proposed). A taken body: example owed. Done: sample F gives the shuffling to the companions, not to the human. *Leak:* sample E, where the human's character «мнётся».
+8. **The human's character belongs to the human** (proposed). A taken body: example owed. Done: sample F gives the shuffling to the companions, not to the human. *Leak:* sample E, where the human's character «мнётся». No fault written unclaimed: "It owes money in three taverns already. Ann the Second. The debts are the first Ann's." The trouble is the name's, and the hero did nothing. A person may still accuse the hero wrongly aloud; that is the accuser's dark face. *Cut:* a clerk who is told "strong" and writes down "stupid" (Vera: "I said 'strong', and he heard 'stupid'").
 9. **We take mechanisms, never characters** (proposed). Done: a god with one believer left is small and poor (Small Gods), and ours has no tortoise; a failed roll makes the better scene (Disco Elysium), and ours has no voices in anyone's head. The table of what we take from whom is at the end of this tab.
 
 ## Building with them
