@@ -88,7 +88,7 @@
                 { "check": "interrogate_release", "intent": "Explicitly promising to let him go in exchange for his answer." }
             ],
             "encounters": [
-                { "encounter": "yard_fight", "when": "Anyone attacks, or the goblins see the party; with an ambush, when the party acts." }
+                { "encounter": "yard_fight", "when": "Anyone attacks, or the goblins see the party; with an ambush, when the party acts. Not while the party stays outside the gate and only talks." }
             ],
             "exits": [
                 {
