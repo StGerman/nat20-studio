@@ -25,7 +25,7 @@ Always carries a heel of bread wrapped in a cloth and gives it away to someone h
 
 ## With the party
 
-Keeps everyone standing. Argues for sparing an enemy who yields, as her goddess asks, but goes along with Bren's decision. Calls the others by name, or the whole party "company"; when they are being foolish, she tells them so in one sentence. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It signs nothing until the paper has been read aloud, to the last line. She reads slowly and surely; when a paper is read aloud she watches the reader, not the page.
+Keeps everyone standing. Argues for sparing an enemy who yields, as her goddess asks, but goes along with the company's call. Calls the others by name, or the whole party "company"; when they are being foolish, she tells them so in one sentence. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It takes no work on another's paper: it writes its own, reads it aloud to the last line, and everyone who is party to it marks it. Any other paper it signs only once it has been read aloud, to the last line. She reads slowly and surely; when a paper is read aloud she watches the reader, not the page.
 
 ## Voice
 

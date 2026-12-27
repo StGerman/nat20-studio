@@ -25,7 +25,7 @@ Rubs the old dent in the shield's rim with a thumb while thinking.
 
 ## With the party
 
-Trusts Torva in a fight, Ilsa's eye for detail and Kit's ear for what people want. Takes the front so the others don't have to. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It signs nothing until the paper has been read aloud, to the last line.
+Trusts Torva in a fight, Ilsa's eye for detail and Kit's ear for what people want. Takes the front so the others don't have to. The company is the Undersigned: seven of forty came to put their mark on the lord's pay-off sheet last winter, and the company is named for its first words. Its sign is seven small crosses stitched on the sleeve. It takes no work on another's paper: it writes its own, reads it aloud to the last line, and everyone who is party to it marks it. Any other paper it signs only once it has been read aloud, to the last line.
 
 ## Voice
 
