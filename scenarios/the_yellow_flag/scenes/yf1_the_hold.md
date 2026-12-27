@@ -28,7 +28,7 @@ The next cage is empty. Lora, the keeper, takes off her purple vest and gives it
 
 **What the characters can notice**
 
-- The yellow flag is for sickness. In Saltmouth, money short, they had the hiring paper read out to the last line, and the flag was in it.
+- The yellow flag is for sickness. In Saltmouth, money short, the company wrote down the clerk's terms and read them out to the last line. The flag was in them.
 - The shutter runs in grooves outside the bars. Its rope comes down to a cleat by the ladder. The bear's paw is across the groove. The bottom edge of the shutter has a deep, round bite out of the wood.
 - The clerk's coat is buttoned right up under his chin. Undo it and he can be pulled out of it by the hands, forwards, and leave the coat to the bear. He won't let go of the list. The bear will be busy with the coat for as long as there's any left.
 - The empty cage opens inwards. A dish of fried liver has just been slid in, on a square of clean deck inside the door where the dish fits. In the grease on the rim the girl has drawn a little face with a great band of white across the forehead. She's left room beside it.
