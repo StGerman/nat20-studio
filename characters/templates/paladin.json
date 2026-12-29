@@ -1,5 +1,5 @@
 {
-  "_comment": "The Paladin's defaults at level 1 (own-hero design §4.9, CHR-28): the Standard Array with Strength first and Charisma next, a Soldier, the SRD's Priest's Pack, Holy Symbol and six Javelins, the Soldier's gear, one Potion of Healing. The money is the trade's 9 GP and the Soldier's 14. The oath of level 3 is not in the engine yet (nat20-table ENG-76).",
+  "_comment": "The Paladin's defaults at level 1 (own-hero design §4.9, CHR-28): the Standard Array with Strength first and Charisma next, a Soldier, the SRD's Priest's Pack, Holy Symbol and six Javelins, the Soldier's gear, one Potion of Healing. The money is the trade's 9 GP and the Soldier's 14. The oath of level 3, Devotion, always prepares Shield of Faith and Protection from Evil and Good, so neither is picked here.",
   "trade": "paladin",
   "hero": {
     "id": "template_paladin",
@@ -46,7 +46,7 @@
         "level": 2,
         "prompt_id": "choice.spells",
         "picks": [
-          "shield_of_faith"
+          "divine_favor"
         ]
       },
       {
@@ -58,11 +58,11 @@
         ]
       },
       {
-        "_comment": "Level 4: Protection from Evil and Good.",
+        "_comment": "Level 4: Command, for a foe a word can stop.",
         "level": 4,
         "prompt_id": "choice.spells",
         "picks": [
-          "protection_from_evil_and_good"
+          "command"
         ]
       }
     ],
