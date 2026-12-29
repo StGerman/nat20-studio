@@ -1,0 +1,284 @@
+{
+    "id": "halfway_yard",
+    "in": "midwend",
+    "name": "The yard of the Halfway inn",
+    "name_ru": "Двор трактира «На полпути»",
+    "ground": "yard",
+    "look": "A cobbled inn yard inside a wall, with one gate onto the river road. As you come in, the inn is on your left, a painted half wheel over its door; the stable is at the far end, loaded carts stand just inside the gate, and a long wagon painted all over with stars takes up the middle. A bed stands out in the open.",
+    "look_ru": "Мощёный двор трактира за каменной стеной, с одними воротами на речную дорогу. От ворот слева трактир, над дверью расписная половина колеса; в дальнем конце конюшня, у самых ворот гружёные возы, а посередине длинный фургон, весь в нарисованных звёздах. Под открытым небом стоит кровать.",
+    "anchors": [
+        {
+            "id": "yard_gate",
+            "name": "the yard gate",
+            "name_ru": "ворота двора",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": -45.0,
+                "y_ft": 2.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "gate_carts",
+            "name": "the wool and hay carts by the gate",
+            "name_ru": "возы с шерстью и сеном у ворот",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": -36.0,
+                "y_ft": 14.5,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -40.0,
+                    8.0
+                ],
+                [
+                    -32.0,
+                    8.0
+                ],
+                [
+                    -32.0,
+                    21.0
+                ],
+                [
+                    -40.0,
+                    21.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 6.0
+        },
+        {
+            "id": "dragon_head",
+            "name": "the head of the dragon",
+            "name_ru": "голова дракона",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -18.0,
+                "y_ft": 2.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "dragon_middle",
+            "name": "the middle of the dragon",
+            "name_ru": "середина дракона",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 2.0,
+                "y_ft": 2.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "dragon_tail",
+            "name": "the tail of the dragon",
+            "name_ru": "хвост дракона",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 20.0,
+                "y_ft": 2.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "show_wagon",
+            "name": "the wagon with the stars",
+            "name_ru": "фургон со звёздами",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 1.0,
+                "y_ft": -5.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -14.0,
+                    -8.0
+                ],
+                [
+                    16.0,
+                    -8.0
+                ],
+                [
+                    16.0,
+                    -2.0
+                ],
+                [
+                    -14.0,
+                    -2.0
+                ]
+            ],
+            "solid": true,
+            "cover": "total",
+            "height_ft": 9.0
+        },
+        {
+            "id": "wagon_tailboard",
+            "name": "the tailboard of the wagon",
+            "name_ru": "задок фургона",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 18.0,
+                "y_ft": -5.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "rye_cart",
+            "name": "the rye cart",
+            "name_ru": "телега с рожью",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 22.0,
+                "y_ft": 8.5,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    18.0,
+                    6.0
+                ],
+                [
+                    26.0,
+                    6.0
+                ],
+                [
+                    26.0,
+                    11.0
+                ],
+                [
+                    18.0,
+                    11.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 5.0
+        },
+        {
+            "id": "the_rut",
+            "name": "the rut in the cobbles",
+            "name_ru": "колея в булыжнике",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 11.0,
+                "y_ft": 9.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "the_bed",
+            "name": "the bed in the yard",
+            "name_ru": "кровать посреди двора",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 18.5,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    -2.0,
+                    15.0
+                ],
+                [
+                    2.0,
+                    15.0
+                ],
+                [
+                    2.0,
+                    22.0
+                ],
+                [
+                    -2.0,
+                    22.0
+                ]
+            ],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 3.0
+        },
+        {
+            "id": "inn_door",
+            "name": "the inn door",
+            "name_ru": "дверь трактира",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -12.0,
+                "y_ft": 33.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "kitchen_window",
+            "name": "the kitchen window",
+            "name_ru": "окно кухни",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 8.0,
+                "y_ft": 33.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "behind_the_wagon",
+            "name": "the gap behind the wagon",
+            "name_ru": "проход за фургоном",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 18.0,
+                "y_ft": -13.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "stable_door",
+            "name": "the stable door",
+            "name_ru": "дверь конюшни",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 33.0,
+                "y_ft": -14.0,
+                "z_ft": 0.0
+            }
+        }
+    ],
+    "plans": [
+        {
+            "file": "halfway-yard-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        },
+        {
+            "file": "halfway-yard-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        },
+        {
+            "file": "halfway-yard-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -52.0,
+                "east_ft": 52.0,
+                "south_ft": -30.0,
+                "north_ft": 48.0
+            }
+        }
+    ]
+}
