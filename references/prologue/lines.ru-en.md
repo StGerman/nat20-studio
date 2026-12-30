@@ -135,7 +135,7 @@
 | Весной я дракона продать могу. А ты попробуй продай зиму в карауле. | I can sell a dragon come spring. Try selling a winter on guard. |
 | Давно хотелось смастерить такую штуку, чтобы самой внутрь влезть. | I wanted to make something big enough to get inside. |
 | А что ещё он должен был сделать, кроме как вернуть мешок? | What else was he supposed to do besides give the sack back? |
-| Мы, возчики, что завтра выходим из «На полпути», нанимаем Нижеподписавшихся идти с нашими подводами до площади в Вендфорде и беречь людей и груз. В базарное утро на лугу платим им [условленную сумму]. | We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them [agreed fee] on the green. |
+| Мы, возчики, что завтра выходим из «На полпути», нанимаем Нижеподписавшихся идти с нашими подводами до площади в Вендфорде и беречь людей и груз. В базарное утро на площади платим им [условленную сумму]. | We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them [agreed fee] on the green. |
 | Одна строчка твоя. Поспорим. | One line’s yours. We’ll argue. |
 | Кто ранен, тот едет. | Whoever’s hurt rides. |
 | Встала одна подвода — встают все. | If a cart stops, we all stop. |

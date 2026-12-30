@@ -45,6 +45,10 @@ When every one of the company is down in the yard, by day or at dusk, the hour e
 
 If the company falls anywhere else, or the hero dies in a yard the company holds, the hour ends there and nothing follows it. Close on no ending.
 
+## If one of the people dies
+
+The scenes are written with everyone alive, and the engine's record wins over them. Whoever it shows dead is dead in every scene after: they are not among who is here, nobody says their lines, and nobody stands in for them. Coin they were to pay is not paid: with the owner dead no share is paid, in the yard or at the wagon, and with the eldest carter dead another driver says his words at the wagon and the paper is made as written, but the fee was in the dead man's purse, so on the green the escort is owed and not paid; say so once, plainly. A scene whose telling rests on one of the dead is told without them: the others still take the road, and nobody goes to a well or a door who cannot. Close on the ending that is still true. Edna saw nothing she was not alive to see.
+
 ## If the hero will not go
 
 A hero can decline a paper and still walk the road. A hero who will not go up the road at all has answered. Ask once whether they leave it there, then end the adventure as refused. Close on no ending.
