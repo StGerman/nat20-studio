@@ -139,36 +139,22 @@ Tyranny, Pentiment and Triangle Strategy are closest to us: a servant of a hard 
 
 ## From a dilemma to a scene
 
-These are proposals from the research, not rules of the bible. Where the two differ, the bible wins.
+The bible asks for a moral dilemma in every story, with somebody the party has met on each side ([Consequence 3](../../bible/commandments.md#consequence-how-the-world-changes)). What follows is advice, and the bible wins where they differ.
 
-1. **Give each side a person the player already knows.** When 75% of The Walking Dead's players saved Carley over Doug, the studio [blamed its own writing](https://www.polygon.com/2013/4/1/4171960/telltale-players-choice-carley-doug-walking-dead/): only she had shared scenes with them.
-2. **Set the price of a rescue before play.** An AI narrator tends to agree with the player and hand out a free happy ending. Leave the third way open, write its cost in the scene file, and let the Narrator say it before the player commits.
+1. **Look at the side the party hardly knows.** When 75% of The Walking Dead's players saved Carley over Doug, the studio [blamed its own writing](https://www.polygon.com/2013/4/1/4171960/telltale-players-choice-carley-doug-walking-dead/): only she had shared scenes with them.
+2. **Let somebody with an interest name the cost.** An AI narrator tends to agree with the player and hand out a free happy ending. Put the cost in the scene, in the mouth of whoever gains or pays. A good plan or a roll can still win clean.
 3. **Write the best speech for duty, law or loyalty by hand.** AI stories [lean towards care](https://aclanthology.org/2025.findings-emnlp.1029.pdf), so the other side will sound weak without help.
-4. **Never name it and never praise an option, but make the stakes plain.** "The merciful course" already tells the player the answer.
-5. **Let the answer come back, and let somebody say why.** Telltale's testers [did not notice consequences](https://www.theexaminedgame.com/they-will-remember-that-changed-gaming-forever-ryan-kaufman-the-walking-dead/) until the game pointed at them.
-6. **One question to a quest, met two or three times:** a small case early, the hard one in the middle, an echo at the end.
+4. **When the answer comes back, let it ask something.** "What do we do with him, since you tied him?" does more than a report of what the party did.
+5. **One question to a quest.** It can turn up small before it turns up hard.
 
 ## Does the dilemma work?
 
-Judge the dilemma, never the player: the bible gives the human no label. After a game with a person in it, a reader can answer five questions, each with a quotation:
+Judge the scene, never the player: the bible gives the human no label. Whoever reads a finished game can answer four questions, each with a quotation:
 
-1. Did the Narrator give all the facts the choice needs?
-2. Did the person notice there was a choice?
-3. Who proposed an answer first, the person or a companion? In [one study](https://link.springer.com/article/10.1007/s43681-026-01005-6) 70% approved pushing the man off the bridge after a chatbot advised it, and 27% after it advised against.
-4. What did the person first want to do: one side, the other, a third way, put it off, or refuse?
-5. How many different answers were argued aloud?
-
-Then count different people who meet the dilemma for the first time, on one version of the scene. The thresholds are our own calculation.
-
-| When | Sign | What to do |
-| --- | --- | --- |
-| Any game, all-AI ones too | A needed fact is missing, or the deed is not saved | Fix the scene |
-| First 5 people | 2 or more did not notice the choice | Change how it is shown |
-| 10 people | 2 or more took a second course | It is alive; stop counting |
-| 10 people | 9 or 10 answered alike | Read all ten; rewrite only if nobody seriously argued for another course |
-| 20 people | 18 or more answered alike | The writer decides: strengthen it, move it or keep it |
-
-Nine out of ten alike is not a verdict on its own: a healthy dilemma that splits 70 to 30 gives that result 15% of the time.
+1. Did the Narrator give all the facts the choice needs? A missing fact is a fault in the scene.
+2. Did anybody at the table notice there was a choice?
+3. Who proposed an answer first, the human or a companion? In [one study](https://link.springer.com/article/10.1007/s43681-026-01005-6) 70% approved pushing the man off the bridge after a chatbot advised it, and 27% after it advised against.
+4. How many different answers were argued aloud?
 
 ## What to leave alone
 
