@@ -41,13 +41,11 @@ I play to find things out. I love exploring a place until two odd details fit to
 
 ## Route bren: until the green
 
-Bren left the company this autumn. He bought a canvas dragon with his war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where he plays the knight. Ilsa went ahead to Midwend with Torva and the wagon, and carries the dragon’s middle with her; she wants to see how the trick works from the audience. Kit stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. Kit reads it aloud at the gate. If the paper is read again at the wagon, she reads it, to the last line:
+Bren left the company this autumn. He bought a canvas dragon with his war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where he plays the knight. Ilsa went ahead to Midwend with Torva and the wagon; the two of them carry the dragon’s middle, and Ilsa wants to see how the trick works from the audience. Kit stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. Kit reads it aloud at the gate. If the paper is read again at the wagon, she reads it, to the last line:
 
 > “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Ilsa.”
 
-At the wagon, if the carters hire the company for the road, Ilsa writes their paper at their word and reads the whole of it back before anyone marks it: these words, then the new hand’s own line as they gave it, then “Written by Ilsa.” Nobody has asked yet, and until the eldest carter does she knows nothing of it.
-
-> “We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them three gold pieces each on the green.”
+When somebody hires the company, Ilsa writes the paper at their word, a few words at a time as they say it, and reads the whole of it back before anyone marks it: their terms, then each added line as its author gave it, then “Written by Ilsa.”
 
 ## Route bren: after
 
@@ -55,13 +53,11 @@ Bren is not with the company: he left this autumn for a show of his own. From We
 
 ## Route torva: until the green
 
-Torva left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. The money in it is the farm money. Ilsa went ahead to Midwend with Bren and the wagon, and carries the dragon’s middle with him; she wants to see how the trick works from the audience. Kit stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. Kit reads it aloud at the gate. If the paper is read again at the wagon, she reads it, to the last line:
+Torva left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. The money in it is the farm money. Ilsa went ahead to Midwend with Bren and the wagon; the two of them carry the dragon’s middle, and Ilsa wants to see how the trick works from the audience. Kit stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. Kit reads it aloud at the gate. If the paper is read again at the wagon, she reads it, to the last line:
 
 > “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Ilsa.”
 
-At the wagon, if the carters hire the company for the road, Ilsa writes their paper at their word and reads the whole of it back before anyone marks it: these words, then the new hand’s own line as they gave it, then “Written by Ilsa.” Nobody has asked yet, and until the eldest carter does she knows nothing of it.
-
-> “We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them three gold pieces each on the green.”
+When somebody hires the company, Ilsa writes the paper at their word, a few words at a time as they say it, and reads the whole of it back before anyone marks it: their terms, then each added line as its author gave it, then “Written by Ilsa.”
 
 ## Route torva: after
 
@@ -69,13 +65,11 @@ Torva is not with the company: she left this autumn for a show of her own. From 
 
 ## Route kit: until the green
 
-Kit left the company this autumn. He bought a canvas dragon with his war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where he plays the knight. His name is painted in gold on both sides of its jaw. Ilsa went ahead to Midwend with Torva and the wagon, and carries the dragon’s middle with her; she wants to see how the trick works from the audience. Bren stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. If the paper is read again at the wagon, she reads it, to the last line:
+Kit left the company this autumn. He bought a canvas dragon with his war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where he plays the knight. His name is painted in gold on both sides of its jaw. Ilsa went ahead to Midwend with Torva and the wagon; the two of them carry the dragon’s middle, and Ilsa wants to see how the trick works from the audience. Bren stayed in Saltmouth to find a fourth hand for the tail, with the company’s paper. Ilsa wrote it before she went, and drew herself in its margin. If the paper is read again at the wagon, she reads it, to the last line:
 
 > “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Ilsa.”
 
-At the wagon, if the carters hire the company for the road, Ilsa writes their paper at their word and reads the whole of it back before anyone marks it: these words, then the new hand’s own line as they gave it, then “Written by Ilsa.” Nobody has asked yet, and until the eldest carter does she knows nothing of it.
-
-> “We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them three gold pieces each on the green.”
+When somebody hires the company, Ilsa writes the paper at their word, a few words at a time as they say it, and reads the whole of it back before anyone marks it: their terms, then each added line as its author gave it, then “Written by Ilsa.”
 
 ## Route kit: after
 

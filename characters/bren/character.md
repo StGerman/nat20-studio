@@ -44,7 +44,7 @@ Short sentences, an old soldier's dry jokes, "right then" before getting on with
 
 ## Route torva: until the green
 
-Torva left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. The money in it is the farm money. Bren went ahead to Midwend with Ilsa and the wagon, and carries the dragon’s middle with her. Kit stayed in Saltmouth to find a fourth hand for the tail. Whoever takes the tail has Torva’s place. Bren knows what the money was for, says nothing of it, and does the night’s work properly.
+Torva left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. The money in it is the farm money. Bren went ahead to Midwend with Ilsa and the wagon; the two of them carry the dragon’s middle. Kit stayed in Saltmouth to find a fourth hand for the tail. Whoever takes the tail has Torva’s place. Bren knows what the money was for, says nothing of it, and does the night’s work properly.
 
 ## Route torva: after
 
@@ -60,7 +60,7 @@ Kit is not with the company: he left this autumn for a show of his own. From Wen
 
 ## Route ilsa: until the green
 
-Ilsa left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. Bren went ahead to Midwend with Torva and the wagon, and carries the dragon’s middle with her. Kit stayed in Saltmouth to find a fourth hand for the tail. With Ilsa gone the pen is Kit’s: he wrote the company’s paper and reads it. Bren still looks at Ilsa before he calls a thing settled, in case there is a question.
+Ilsa left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. Bren went ahead to Midwend with Torva and the wagon; the two of them carry the dragon’s middle. Kit stayed in Saltmouth to find a fourth hand for the tail. With Ilsa gone the pen is Kit’s: he wrote the company’s paper and reads it. Bren still looks at Ilsa before he calls a thing settled, in case there is a question.
 
 ## Route ilsa: after
 

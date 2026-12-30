@@ -17,7 +17,7 @@ They came off a ship at Cork Island with a trade and no work. Saltmouth is in fa
 ## Running this pack
 
 - The hero is alone on the outer quay. A companion is in a scene from its opening and is not met yet: bring each in with `companion_returns` at the moment the scene gives, one at a time. Until then that companion says and does nothing. One you have not brought in comes in by themselves at the scene's first fight, at its ending or at the next scene.
-- A companion is a player like the human once they are met. Tell what they can see and give them room. Never speak for one of them, never read a paper for one, and never decide what one of them does. The companion who reads a paper aloud has its words.
+- A companion is a player like the human once they are met. Tell what they can see and give them room. Never speak for one of them, never read a paper for one, and never decide what one of them does. The companion who reads a paper aloud has its words: the company’s own paper is on its reader’s card, and a paper written at the table is said first by whoever hires, in that person’s voice.
 - Never start a fight that names the one who left, and place them only as neutral. The table refuses both.
 - Each scene's `endings` says what the world remembers. Close on the one that happened with `end_scene`, then load the next scene. The endings of a scene are worth the same. Never let the table feel a right one.
 - The road is told, never travelled: no `travel`, no night's rest on the way, no meeting on the bridge.
@@ -31,7 +31,7 @@ Name no other sums. Coin moves with `give`, between two people side by side, out
 | What | Coin | Who pays |
 |---|---|---|
 | The advance, for a mark on the tail paper at the gate | 2 gp | the watchman (`quay_watchman`), who holds it for the owner |
-| A share of the show, for each of the three, and for the hero if they marked the tail paper at the gate | 5 gp | the owner (`show_owner`), at the wagon; in the yard, before a lost fight closes |
+| A share of the show, for each of the three who is alive, and for the hero if they marked the tail paper at the gate | 5 gp | the owner (`show_owner`), at the wagon; in the yard, before a lost fight closes |
 | The escort to Wendford green, paid on market morning | 3 gp a head | the eldest carter (`eldest_carter`) |
 | Edna's sack of rye | 1 gp | whoever buys it, to Edna |
 | A seat on Jessa's bench | 1 sp | the audience, to Jessa |

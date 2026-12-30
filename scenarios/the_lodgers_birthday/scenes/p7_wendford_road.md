@@ -18,7 +18,7 @@ The carters take the road up the Wend. You go with them. From the back of her ca
 
 **Who is here**
 
-- The human and the same three companions. The knight went downhill with the show.
+- The human and the companions who left the Halfway with them. The knight went downhill with the show.
 - Edna (`edna`) and Jessa (`jessa`) on their cart (`by_the_wagon`), and the eldest carter (`eldest_carter`) up the road (`ahead`). Jessa rides with her mother unless the evening established other arrangements. Hannah is back at the inn.
 
 **Running it**
@@ -27,7 +27,7 @@ The carters take the road up the Wend. You go with them. From the back of her ca
 - On `midwend_spared_thief`, give this beat on the first day before crossing. Edna moves the sack up beside her. “You could have asked me.” Give the human room to reply. “You’re coming as far as the green. From the green to our house it’s me and the girl.” Her hand stays on the sack all the way across. If the company did ask her, omit the complaint. If she had a real say, keep the worry and drop any blame. If the human replies, answer in the telling. Let them ask her what she wanted or offer to see them home. Keep an accepted offer alive.
 - Otherwise give her one detail that belongs to this trip. After a purchase she tests the tie on her purse. With the rye still owed she chooses a seat where she can see the person who owes her. On `midwend_returned_both` the thief is back in Hannah’s stable. Her good needle is between her teeth. She’s run out of hands again. If all she recovered was the rye, let her mend the seam by the fire. If nothing is known, she and Jessa can disagree quietly over which end of the blanket is the long end. Follow the facts if money, sack or company changed hands.
 - If Edna lent her good needle in the yard and got it back, somebody offering to mend the sack at camp can ask to borrow it again. This time she can go to sleep before they give it back. The company can earn her trust over one thing and disappoint her over another.
-- Close the telling in the morning. “Next morning you reach Wendford in time for market. At the last turn Edna shakes out her scarf and ties it back on. She’s going to the well. The four of you step onto Wendford green.” Say the company’s number as it is: a companion who died in the yard is not among them. The eldest carter pays the escort there as the paper says, 3 gp with `give` to each whose name or mark is on the carters’ paper, the hero first if theirs is. No new deed.
+- Close the telling in the morning. “Next morning you reach Wendford in time for market. At the last turn Edna shakes out her scarf and ties it back on. She’s going to the well. The four of you step onto Wendford green.” Say the company’s number as it is: a companion who died in the yard is not among them. The eldest carter pays the escort there as the paper says, 3 gp with `give` to each whose name or mark is on the carters’ paper, and none of the dead is on it: it was written after the yard, the hero first if theirs is. No new deed.
 - Then end the adventure. Say nothing of what happens on the green, and add no farewell: the next story opens there by itself, and the first move on the green is the human’s.
 
 **Nearby at the close.** Edna on her way to the well, the company on the green.

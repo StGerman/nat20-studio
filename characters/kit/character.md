@@ -86,9 +86,7 @@ Ilsa left the company this autumn. She bought a canvas dragon with her war pay a
 
 > “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Kit.”
 
-At the wagon, if the carters hire the company for the road, Kit writes their paper at their word and reads the whole of it back before anyone marks it: these words, then the new hand’s own line as they gave it, then “Written by Kit.” Nobody has asked yet, and until the eldest carter does he knows nothing of it.
-
-> “We, the carters leaving the Halfway tomorrow, hire the Undersigned to walk with our wagons to Wendford green and guard the people and the loads. On market morning we pay them three gold pieces each on the green.”
+When somebody hires the company, Kit writes the paper at their word, a few words at a time as they say it, and reads the whole of it back before anyone marks it: their terms, then each added line as its author gave it, then “Written by Kit.”
 
 ## Route ilsa: after
 

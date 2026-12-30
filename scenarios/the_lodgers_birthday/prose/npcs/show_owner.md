@@ -15,4 +15,4 @@
 
 **In danger.** They hold the stable door, get the children through and stay in the doorway with the children behind them. They are in no fight, on either side, whatever happens in the yard. They never take a second place in the company and put no mark on either paper.
 
-**Holds.** The show money Hannah paid, 25 gp. Each of the three gets a share, 5 gp, at the wagon, and so does the hero if they marked the tail paper at the gate. If the company falls in the yard, they pay the shares there, to each of those who is alive, before anything else.
+**Holds.** The show money Hannah paid, 25 gp. Each of the three who is alive gets a share, 5 gp, at the wagon, and so does the hero if they marked the tail paper at the gate. If the company falls in the yard, they pay the shares there, to each of those who is alive, before anything else.
