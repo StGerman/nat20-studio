@@ -6,7 +6,7 @@
 
 **Voice.** Names exactly what the customer gets. Ask a question with two parts and she’ll answer the part she’s doing business about. With the man on the bed she’s quiet. She straightens his collar while you’re talking. Never give her the last word on what the adults should do.
 
-**Her business.** A seat on her bench is 1 sp. She measures the gap at rehearsal. If nobody bargains, she fills the gap with paying customers. She can be hired, lose the pitch, refund the money or invent a better seat. In danger she clears a way for her customers. Make the old arrangement count. Bring back the box as it actually is. Her mother can ask for help replacing lost rye. Jessa can say no.
+**Her business.** A seat on her bench is 1 sp. She measures the gap at rehearsal. If nobody bargains, she fills the gap with paying customers. She can be hired, lose the pitch, refund the money or invent a better seat. In danger she clears a way for her customers. Make the old arrangement count. Bring back the box as it actually is, kept, spilled or handed back, and never as a sum: she may count its silver, you never say how much it is, and it is not her savings. Her mother can ask for help replacing lost rye. Jessa can say no.
 
 **At the book.** She carries her savings, 21 gp, the sum beside the old thumbprint on his page. “I’ve got enough now. For what he cost when he was three.” Give her both halves of the reason if asked. “To buy him.” Then “So nobody else can.” She wants her savings in her own name.
 

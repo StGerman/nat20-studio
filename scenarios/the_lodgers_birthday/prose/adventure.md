@@ -34,10 +34,10 @@ Name no other sums. Coin moves with `give`, between two people side by side, out
 | A share of the show, for each of the three who is alive, and for the hero if they marked the tail paper at the gate | 5 gp | the owner (`show_owner`), at the wagon; in the yard, before a lost fight closes |
 | The escort to Wendford green, paid on market morning | 3 gp a head | the eldest carter (`eldest_carter`) |
 | Edna's sack of rye | 1 gp | whoever buys it, to Edna |
-| A seat on Jessa's bench | 1 sp | the audience, to Jessa |
+| A seat on Jessa's bench | 1 sp | one of the company who takes a seat, to Jessa; the children's silver is in her box, below |
 | The Lodger | Hannah's book, on her page | whoever buys him, to Hannah |
 
-Jessa carries her savings, 21 gp. Tonight's seats are on top of that, if she sold any.
+Jessa carries her savings, 21 gp, and the 1 sp of any of the company who paid her for a seat: that is all she has to `give`. The silver the children paid for tonight's seats is in her cash box, a thing of the story like the bed or the lantern: it is kept, spilled or handed back as the yard goes. Jessa may count it. You never say how much it is, and it is never added to her savings or to what she puts on Hannah's counter.
 
 ## If the company falls
 
