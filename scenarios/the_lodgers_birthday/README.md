@@ -24,7 +24,7 @@ Every scene is a text scene. Three goblins, a Goblin Warrior and two Goblin Mini
 
 ## Story XP
 
-Every ending pays when its scene closes, and every way through the hour comes to the 300 XP of level 2 before the fight's own XP. The level is taken at the wagon, or at the Mill's first scene where the yard was lost.
+Every ending pays when its scene closes, and every way through the hour comes to the 300 XP of level 2 before the fight's own XP; the road's ending adds its 50 on top for a company that left the Halfway. The level is taken at the wagon, or at the Mill's first scene where the yard was lost.
 
 | Scene | Endings | XP |
 |---|---|---|
@@ -35,6 +35,7 @@ Every ending pays when its scene closes, and every way through the hour comes to
 | 4 | `midwend_yard_lost`, which closes the hour | 200 |
 | 5 | `claimed_the_lodger`, `bought_the_lodger`, `words_said_over_the_lodger`, `lodger_crowned_again` | 50 |
 | 6 | `escort_paper_marked`, `joined_at_the_wagon` | 50 |
+| 7 | `settled_ednas_rye`, `promised_edna_home`, `reached_the_green` | 50 |
 
 ## Money
 
@@ -44,12 +45,13 @@ Coin is what a creature carries and moves only by `give`: the advance from the w
 
 | Deed | Written by | Read by |
 |---|---|---|
-| `signed_the_tail_paper`, `walked_with_the_tail` | scene 2, or scene 6 for a late mark | scene 6 (the shares and the second offer); *The Silent Mill* (owed, MAP-93) |
+| `signed_the_tail_paper`, `walked_with_the_tail` | scene 2, or scene 6 for a late mark | scene 6 (the shares and the second offer); *The Silent Mill*, the paper on the green and the pay |
 | `told_hannah_never_saw_you`, `told_hannah_she_may_say`, `told_hannah_say_nothing` | scene 3 | Hannah's stop in *The Way Back* (owed) |
-| `midwend_yard_lost` | scene 3 or 4 | *The Silent Mill*, Edna at the well (owed, MAP-93) |
-| `midwend_returned_both`, `midwend_spared_thief`, `midwend_bought_rye`, `midwend_rye_owed`, `midwend_rye_returned`, `midwend_show_over` | scene 4 | scenes 6 and 7 (Edna and the rye); Edna at the well (owed, MAP-93) |
+| `midwend_yard_lost` | scene 3 or 4 | *The Silent Mill*: the sentence before its opening, and Edna at the well |
+| `midwend_returned_both`, `midwend_spared_thief`, `midwend_bought_rye`, `midwend_rye_owed`, `midwend_rye_returned`, `midwend_show_over` | scene 4 | scenes 6 and 7 (Edna and the rye); *The Silent Mill*, Edna at the well. Rye still owed after the Mill is *The Way Back*'s (owed) |
 | `claimed_the_lodger`, `bought_the_lodger`, `words_said_over_the_lodger`, `lodger_crowned_again` | scene 5 | scene 6 (Hannah in the doorway); Hannah's stop in *The Way Back* (owed) |
-| `escort_paper_marked` | scene 6 | nothing yet: scene 7 reads the paper's own words from the Narrator's notes (owed, MAP-93) |
+| `escort_paper_marked` | scene 6 | scene 7 reads the paper's own words from the Narrator's notes; *The Silent Mill* only says the escort is paid |
+| `settled_ednas_rye`, `promised_edna_home` | scene 7 | *The Silent Mill*, Edna at the well and at the close. Whether she was walked home is no deed (owed) |
 
 ## Check it
 

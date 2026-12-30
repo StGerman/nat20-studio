@@ -41,5 +41,21 @@
     ],
     "party_start": [
         "by_the_wagon"
+    ],
+    "endings": [
+        {
+            "id": "settled_ednas_rye",
+            "remember": "settled_ednas_rye",
+            "xp": 50
+        },
+        {
+            "id": "promised_edna_home",
+            "remember": "promised_edna_home",
+            "xp": 50
+        },
+        {
+            "id": "reached_the_green",
+            "xp": 50
+        }
     ]
 }

@@ -58,17 +58,7 @@
         },
         {
             "id": "eldest_carter",
-            "name": "the eldest carter",
-            "name_ru": "старший возчик",
-            "names": [
-                "the eldest carter",
-                "eldest carter",
-                "старший возчик",
-                "старшего возчика",
-                "старшему возчику",
-                "старшим возчиком",
-                "старшем возчике"
-            ],
+            "person": "eldest_carter",
             "prose": "prose/npcs/eldest_carter.md",
             "stat_block": "eldest_carter"
         },
