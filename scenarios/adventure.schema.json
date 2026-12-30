@@ -145,7 +145,7 @@
             "pattern": "^[A-Za-z0-9_-]+$"
           },
           "name": {
-            "description": "What the characters call them. Only without `person`, and then required, but for the entry with `role: left`, which has no name of its own.",
+            "description": "What the characters call them. Only without `person`, and then required.",
             "type": "string",
             "minLength": 1
           },
@@ -171,13 +171,6 @@
             "description": "An entry of `stat_blocks` (format 2): what the NPC fights as when the story turns violent and the scene doesn't place them, such as town_guard. The DM brings them in with place_creature under that entry (MON-11).",
             "type": "string",
             "pattern": "^[A-Za-z0-9_-]+$"
-          },
-          "role": {
-            "description": "`left` for the companion who left the company, in a pack seated by role (nat20-table CON-153; scenarios/README.md, \"A pack seated by role\"): the entry has `prose` and `stat_block` and no `person`, `name` or `names`, and the table gives it the name, look and pronoun of whoever left on the route played. One entry of such a pack has it, and no entry of any other pack.",
-            "type": "string",
-            "enum": [
-              "left"
-            ]
           },
           "creatures": {
             "description": "When the NPC is also an engine creature (it can be fought, talked down or captured): the scene and handle it has. Several entries when any one of them may become the NPC, such as whichever goblin surrenders.",
@@ -660,11 +653,6 @@
         "place"
       ],
       "additionalProperties": false
-    },
-    "then": {
-      "description": "adventure.json only (nat20-table CON-153, CON-155; scenarios/README.md, \"A pack seated by role\"): the id of the pack that follows this one at the same table, a folder beside this pack's. Both have a `site` on one map, and its first scene stands the company's four seats as party creatures. This pack's endings bring the hero to it with level 2's Experience Points.",
-      "type": "string",
-      "pattern": "^[A-Za-z0-9_-]+$"
     }
   },
   "required": [
