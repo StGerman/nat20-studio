@@ -62,6 +62,36 @@
       "skills": ["deception"]
     }
   ],
+  "recommended": [
+    {
+      "_comment": "Level 3, the oath to his own name (Devotion): it always prepares Protection from Evil and Good and Shield of Faith. His own pick is Purify Food and Drink: a feast that people will remember who gave.",
+      "level": 3,
+      "prompt_id": "choice.spells",
+      "picks": ["purify_food_and_drink"]
+    },
+    {
+      "_comment": "Level 4: Charisma 18 and Constitution 14.",
+      "level": 4,
+      "prompt_id": "choice.feat",
+      "picks": ["ability_score_improvement"]
+    },
+    {
+      "level": 4,
+      "prompt_id": "choice.ability_first",
+      "picks": ["charisma"]
+    },
+    {
+      "level": 4,
+      "prompt_id": "choice.ability_second",
+      "picks": ["constitution"]
+    },
+    {
+      "_comment": "Level 4: Heroism, courage lent to whoever stands beside him.",
+      "level": 4,
+      "prompt_id": "choice.spells",
+      "picks": ["heroism"]
+    }
+  ],
   "equipment": [
     { "item": "nat20_core::item.chain_mail", "quantity": 1, "equip": "armor" },
     { "item": "nat20_core::item.longsword", "quantity": 1, "equip": "melee_main_hand" },
