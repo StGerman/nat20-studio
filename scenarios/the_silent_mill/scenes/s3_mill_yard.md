@@ -30,7 +30,7 @@ If `party_ambushes` is set, end it instead with: "Nobody has seen you yet. A gob
 
 **Running it**
 
-- Start one fight with all of them and the whole party, as soon as anyone attacks or as soon as the goblins see the party. If `party_ambushes` is set (the scouting on the road succeeded), start it when the party acts, with the goblins and wolves surprised. The party is never the surprised side.
+- Start one fight with all of them and the whole party, as soon as anyone attacks or as soon as the goblins see the party. If `party_ambushes` is set (the scouting on the road succeeded), start it when the party acts, with the goblins and wolves surprised unless they heard the party first. The party is never the surprised side.
 - The goblins yell to each other in Goblin, shoot from the woodpile and send the wolves in. They don't run.
 - The fight can end by surrender when at most one of the yard's goblins and wolves still stands: name all of them in the fight's surrender. Only a goblin gives up: the last one can throw down its bow and its blade and beg in broken Common: `drop` its `scimitar` and its `shortbow` at its feet. Once the fight is over, anyone within 5 feet can `pick_up` the blade; Snitt takes it back only as `prose/npcs/snitt.md` says. End the fight by surrender only if the party accepts it, and only then is that goblin Snitt (`snitt`); a goblin killed after begging stays nameless. A wolf never gives up: never offer a wolf's surrender, and if the last one standing is a wolf, the fight goes on to the end.
 - Before the cellar, a spared goblin can answer here: Snitt's one interrogation runs across both rooms (`prose/npcs/snitt.md`). Raising the sluice gate starts the wheel again, which the village will hear.

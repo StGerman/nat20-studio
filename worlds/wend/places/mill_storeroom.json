@@ -163,7 +163,7 @@
         {
             "file": "storeroom-snitt.jpg",
             "time": "any",
-            "when": "snitt_yielded",
+            "when": "captive_bound",
             "people": [],
             "shows": "Your prisoner sits by the open hatch, one wrist roped to a post, grinning; one eye is bigger than the other, and a scuffed belt bag hangs across his chest.",
             "shows_ru": "Ваш пленник сидит у открытого люка, одно запястье привязано к столбу, и скалится; один глаз у него больше другого, через грудь висит потёртая бананка.",
