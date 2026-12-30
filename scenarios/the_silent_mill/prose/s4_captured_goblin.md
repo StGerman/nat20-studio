@@ -21,7 +21,7 @@ After the cellar (the party went in by the millrace door, won below, and came ro
 
 - As the scene opens, lay the rope on the post: `place_item` item `rope`, handle `rope`, at `prisoner_post`. It lies there until someone takes it.
 - Snitt is tied when the engine says he is bound, and by whom it says, never before. Whoever ties him with the rope on the post takes it off first (`pick_up`), then ties him with it; a character may use a rope or Manacles of their own instead, and then the rope stays on the post. The rope stays on the sheet of whoever tied him; while the knot holds, never tell it as in their hands.
-- The post stands by the hearth, and Snitt is not fastened to it; tied or not, he can talk. Working at the knot is his to try when nobody is looking: call `break_free`, and the knot holds until the engine says he is loose.
+- Tied with a rope, he sits by the hearth with one wrist made fast to the post, as the picture shows him; in Manacles, or untied, he is fastened to nothing. Either way he can talk. Working at the knot is his to try when nobody is looking: call `break_free`, and the knot holds until the engine says he is loose.
 - Before the cellar, for a prisoner use Snitt's one interrogation (`prose/npcs/snitt.md`). Keep the result from the yard even if Snitt is gone.
 - Without a prisoner the party can search the storeroom for the bedding, hatch and stair.
 - Anyone who calls down the stair or through the hatch is heard: Wenna shouts back, and the grinding stops. Remember that the cellar is warned.
