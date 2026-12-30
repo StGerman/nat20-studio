@@ -60,7 +60,7 @@ on_end:
 - Four goblin warriors (`goblin_warrior`): two at the woodpile (`woodpile`), two at the mill door (`mill_door`).
 ```
 
-- The header holds only what the engine or another scene reads later. `place` and `title` are required. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, `light` (`bright`, `dim` or `darkness`; absent is bright, API-80), `endings`, the written endings that give story XP, each `{ id, xp, remember? }` with the deed it writes (API-79; the engine's `end_scene` names one), `finds`, the magic things lying in the scene, each `{ item, at }` with an item id and a place anchor (MAP-73: the Narrator lays it there when somebody finds it, and the prose says how it is found), and `enter`, the place anchor the party comes in by (the place's first door or edge without it).
+- The header holds only what the engine or another scene reads later. `place` and `title` are required. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, `light` (`bright`, `dim` or `darkness`; absent is bright, API-80), `endings`, the written endings that give story XP, each `{ id, xp, remember? }` with the deed it writes (API-79; the engine's `end_scene` names one), `finds`, the magic things lying in the scene, each `{ item, at }` with an item id and a place anchor (MAP-73: the Narrator lays it there when somebody finds it, and the prose says how it is found), and `enter`, the place anchor the party comes in by (the place's first door or edge without it). `company` and `closes` are for a pack seated by role, below.
 - **Read aloud** is 80 words at most: where the characters stand, who is there, what is happening now that needs them. The player acts within half a phone screen. How they came here is one clause; the other lines and details go under What the characters can notice or Running it, and play when somebody looks, asks or acts. A second opening for another way in has 80 words of its own.
 - Everything else is sentences: who stands where ("Who is here", with the creature-list entry and the anchor in backticks), how a fight starts and can end, where the scene leads (the next scene's id in backticks). The Narrator places the creatures and names each fight's terms; the engine writes every deed. A person of `here` stands under their own id as the creature's handle, as a scene creature that is a person does, so the seat's person card finds them.
 - A scene that can hold one of several kinds of creature lists them in the header's `stands`: up to three variants, each a name and at most two entries of `stat_blocks`, or none for an empty place (API-98):
@@ -78,5 +78,46 @@ on_end:
 - *The Silent Mill* carries `scenes/s3_mill_yard.md` beside its hand-written yard: the text of the proof (MAP-46). The Mill does not list it and plays its JSON yard; the TS table's proof that played a copy of the Mill with that yard left with the TS table (CON-56).
 
 Format 2 adds `stat_blocks`: the creatures the DM may bring in beyond the scene files (API-33, AGT-24), each with an entry id, a stat block, a side, an optional name and what it carries. Only a pack that lists some gives the DM `place_creature` and `start_fight`; the DM names an entry, never a stat block or coin. `pack load` places each entry beside the party in the last scene, so an unknown stat block, side or item is caught before play. A format 1 pack, such as *The Silent Mill*, lists none. Whoever a text scene's `here` lists needs one too: the NPC's `stat_block` in `adventure.json` names their entry, which holds their coin, and the table stands them by it (MAP-71).
+
+## A pack seated by role
+
+A pack may gather the company in front of the player: the hero the player made comes to it alone and meets the others on the way (nat20-table CON-153, CON-154, CON-155; its `docs/design/prologue-party-and-handoff-design.md`). One of the four companions left the company this autumn, the one whose work is nearest the hero's, and the hero takes that seat. Who left is the *route*: `bren`, `torva`, `kit` or `ilsa`. Of the other three, one waited at Saltmouth to find a fourth hand (Kit, or Bren when Kit is the one who left) and two went ahead to the Halfway inn. Four fields say this, and a pack with none of them reads as before.
+
+- **`company`, in every scene's header:** who of the company stands in the scene beside the hero, by role.
+
+  ```yaml
+  # one of these three
+  company: []                     # the hero alone
+  company: [saltmouth]            # and the one who waited at Saltmouth
+  company: [saltmouth, halfway]   # and the two who went ahead
+  ```
+
+  A pack one of whose headers has `company` is seated by role, and then every scene is a text scene and every header has it. A role that stands in a scene stands in every later one. A companion who joins is in the scene and not yet met: the table keeps them out of the talk until the Narrator introduces them, a fight starts or the scene ends, so the prose says where they are met.
+- **`closes`, in a scene's header:** the ids of the scene's own `endings` after which the story still goes on to the pack that follows when the whole party is down, such as a fight written to be lost. Any other end with the party down ends the table's game.
+
+  ```yaml
+  endings:
+    - {id: yard_won, xp: 100, remember: yard_won}
+    - {id: yard_lost, xp: 100, remember: yard_lost}
+  closes: [yard_lost]
+  ```
+- **`then`, in `adventure.json`:** the id of the pack that follows this one at the same table, a folder beside this pack's. When the game ends in play with the hero alive, after the last scene or after an ending under `closes`, the table saves the party and opens that pack with it. Both packs have a `site` on one map, so the deeds cross with the party, and the first scene of the pack that follows stands all four companions as party creatures, since the party comes to it as the company's four seats. The hero comes to it at level 2: each scene's lowest ending, added up, gives 300 XP, and so does each ending under `closes` on top of the scenes before it.
+- **`role: left`, on one entry of `npcs`:** the companion who left, met as a person. The entry has `prose` and a `stat_block` and no `person`, `name` or `names`: the table gives it the name, look and pronoun of whoever left on this route, and refuses a fight that lists them. Its `id` is not a companion's, and no NPC, stat block or scene creature of the pack has a companion's id, since a party creature takes that handle when it joins. Every companion's `character.md` has `pronouns`, for the route where they are that person.
+
+Each companion's card holds two notes for every route but its own, six in all, each under its own heading and running to the card's next heading:
+
+```markdown
+## Route torva: until the green
+
+Torva left at Saltmouth this autumn. You have not met the new hand before the quay. ...
+
+## Route torva: after
+
+What stays true once the company has reached Wendford green.
+```
+
+In a pack seated by role a companion's prompt carries both notes of the route played. At any other table with a made hero it carries the *after* note alone, and at a table with no made hero neither. A paper the company reads aloud is a block of `>` lines in the scene, and an *until the green* note that sets it off repeats it word for word.
+
+`pack load` checks all of the above with no model and then, once for each route with a level 1 hero of that trade, loads every scene in order with the party and those who join.
 
 A pack committed to this repo carries only our own text or CC-BY text (Rule 7). A private pack built from a published adventure stays outside the repo.
