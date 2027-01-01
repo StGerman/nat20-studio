@@ -154,10 +154,11 @@
                     "you": "You killed Arn. Nobody is left to tell her she dreamt the fires.",
                     "company": "Arn died, and your company was there. Nobody is left to tell her she dreamt the fires.",
                     "you_ru": "Арн погиб от твоей руки. Больше некому говорить ей, что костры ей приснились.",
-                    "company_ru": "Арн погиб, и твой отряд был рядом. Больше некому говорить ей, что костры ей приснились."
+                    "company_ru": "Арн погиб, и твой отряд был рядом. Больше некому говорить ей, что костры ей приснились.",
+                    "told": true
                 }
             ],
-            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her. Nobody has seen them with her: she counts the sheep out loud, and whoever sits up beside her is asleep before she is done. They wake within a minute, cross, and look at her instead of at the ridge. An elf would stay awake. The counting is Sleep. She does it on purpose for a sick lamb, for anyone who asks, and at whoever comes to the fold to shout; a shake or a blow wakes them, and she says sorry. On the Blades only if they ask, or raise a hand to her or the flock. Her rule: she never stops in the middle of a count. The farmers gain by it: they sleep through the total, write down one of their own, and take the difference out of Lio's pay. Keeps a Potion of Animal Friendship for the ram."
+            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her. Nobody has seen them with her: she counts the sheep out loud, and whoever sits up beside her has been asleep before she was done, every time so far. They wake within a minute, cross, and look at her instead of at the ridge. An elf would stay awake. The counting is Sleep, and somebody stubborn may sit through it. She does it on purpose for a sick lamb, for anyone who asks, and at whoever comes to the fold to shout; a shake or a blow wakes them, and she says sorry. On the Blades only if they ask, or raise a hand to her or the flock. Her rule: she never stops in the middle of a count. The farmers gain by it: they sleep through the total, write down one of their own, and take the difference out of Lio's pay. Keeps a Potion of Animal Friendship for the ram."
         },
         {
             "id": "osric_hale",
@@ -2145,7 +2146,8 @@
                     "you": "You killed Gwyn. That night Arn went up and counted the fires on the ridge himself.",
                     "company": "Gwyn died, and your company was there. That night Arn went up and counted the fires on the ridge himself.",
                     "you_ru": "Гвин погибла от твоей руки. В ту ночь Арн сам поднялся на гребень и сосчитал костры.",
-                    "company_ru": "Гвин погибла, и твой отряд был рядом. В ту ночь Арн сам поднялся на гребень и сосчитал костры."
+                    "company_ru": "Гвин погибла, и твой отряд был рядом. В ту ночь Арн сам поднялся на гребень и сосчитал костры.",
+                    "told": true
                 }
             ],
             "notes": "Wants the steward's goblin bounty, two autumns unpaid. He has seen the same low fires Gwyn has, and told her she dreamt them, because a fire he reports is a fire he has to go and count. Reads tracks for anybody who asks. Wears Bracers of Archery; his arrows are in an Efficient Quiver."
@@ -2826,7 +2828,8 @@
                     "you": "You killed Magda. He took his coat back, and he does not wear it.",
                     "company": "Magda died, and your company was there. He took his coat back, and he does not wear it.",
                     "you_ru": "Магда погибла от твоей руки. Своё пальто он забрал, но не носит.",
-                    "company_ru": "Магда погибла, и твой отряд был рядом. Своё пальто он забрал, но не носит."
+                    "company_ru": "Магда погибла, и твой отряд был рядом. Своё пальто он забрал, но не носит.",
+                    "told": true
                 }
             ],
             "notes": "The thinnest of Dita's men and the only one who can lift the anchor: Gauntlets of Ogre Power. Wants to buy them out. Rufus holds the paper on them, and the price is what he has earned so far, always. Was one of the two drovers at the river fires, and is not proud of it. Dita hung a Necklace of Adaptation on him the week after she first opened her dust with him standing next to her; he has been charged for it by the month ever since. His coat hangs on Magda's rail. She charmed him, he handed it in like a friend, and an hour later he knew. He would sooner be cold than ask for it."
@@ -3056,10 +3059,11 @@
                     "you": "You killed Emil. His coat is still on her rail.",
                     "company": "Emil died, and your company was there. His coat is still on her rail.",
                     "you_ru": "Эмиль погиб от твоей руки. Его пальто так и висит у неё на вешалке.",
-                    "company_ru": "Эмиль погиб, и твой отряд был рядом. Его пальто так и висит у неё на вешалке."
+                    "company_ru": "Эмиль погиб, и твой отряд был рядом. Его пальто так и висит у неё на вешалке.",
+                    "told": true
                 }
             ],
-            "notes": "Minds coats and bundles at the town gate, and hides people from Dita's collectors. Collectors know a man by his coat, so he leaves it with her and goes out over the flats without it. Wants one of them to send back for a coat. Nobody ever has. Debtors gain by her; whoever stood surety for them pays, and she says so if asked. Her rule: what hangs on a tag goes to whoever brings the tag. Silent Image is one more rail of coats with somebody sitting behind it; she asks people not to touch, because a hand goes through. Invisibility is for the walk out of the gate: an hour at most, and it ends if they hit anybody or cast. She can hold the rail or the walker, never both, so there is a moment with neither. Charm Person is for the collector: for an hour he is friendly to her and will not harm her, and afterwards he knows who did it. She tries it on a Blade only if the Blades come to collect. She will hide a Blade who asks, for the coat off their back. Emil's coat is on the rail: he handed it in while charmed."
+            "notes": "Minds coats and bundles at the town gate, and hides people from Dita's collectors. Collectors know a man by his coat, so he leaves it with her and goes out over the flats without it. Wants one of them to send back for a coat. Nobody ever has. Debtors gain by her; whoever stood surety for them pays, and she says so if asked. Her rule: what hangs on a tag goes to whoever brings the tag. Silent Image is one more rail of coats with somebody sitting behind it; she asks people not to touch, because a hand goes through. Invisibility is for the walk out of the gate: an hour at most, and it ends when they attack, hurt anybody or cast. She can hold the rail or the walker, never both, so there is a moment with neither. Charm Person is for the collector: for an hour he is friendly to her and will not harm her, and afterwards he knows who did it. She tries it on a Blade only if the Blades come to collect. She will hide a Blade who asks, for the coat off their back. Emil's coat is on the rail: he handed it in while charmed."
         },
         {
             "id": "gaspar",
