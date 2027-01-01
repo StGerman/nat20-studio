@@ -1,0 +1,148 @@
+{
+    "_comment": "A place of Secondhand Doors. The three plans are drawn by a script of ours from these anchors, no picture model; a model of the place replaces them (nat20-table MAP-105).",
+    "id": "goblin_hollow",
+    "in": "peat_hollow",
+    "name": "The hollow",
+    "name_ru": "Лощина",
+    "ground": "open",
+    "look": "A wet hollow under a hill with a ford at its mouth and houses dug into both banks; no front doors, only blankets, a table on its side and a boat; in the middle a big fire with a pot on it.",
+    "look_ru": "Сырая лощина под холмом, у входа брод, в обоих склонах вырыты дома; дверей нет, вместо них одеяла, стол набоку и лодка; посередине большой костёр с котлом.",
+    "anchors": [
+        {
+            "id": "beck_ford",
+            "name": "the ford",
+            "name_ru": "брод",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "peat_stair"
+        },
+        {
+            "id": "blue_house",
+            "name": "the lowest house",
+            "name_ru": "самый нижний дом",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -20.0,
+                "y_ft": 14.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "soup_fire",
+            "name": "the soup fire",
+            "name_ru": "костёр с супом",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 4.0,
+                "y_ft": 32.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "long_house",
+            "name": "the long house",
+            "name_ru": "длинный дом",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 24.0,
+                "y_ft": 40.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "dry_step",
+            "name": "the dry step",
+            "name_ru": "сухая ступенька",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 31.0,
+                "y_ft": 46.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "voice_rock",
+            "name": "the rock with a hole in it",
+            "name_ru": "скала с дырой",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 4.0,
+                "y_ft": 46.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    0.0,
+                    44.0
+                ],
+                [
+                    8.0,
+                    44.0
+                ],
+                [
+                    8.0,
+                    49.0
+                ],
+                [
+                    0.0,
+                    49.0
+                ]
+            ],
+            "solid": true,
+            "cover": "total",
+            "height_ft": 9.0
+        },
+        {
+            "id": "drain_path",
+            "name": "the path up the hill",
+            "name_ru": "тропа на холм",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": -10.0,
+                "y_ft": 64.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "funeral_road"
+        }
+    ],
+    "pictures": [],
+    "plans": [
+        {
+            "file": "goblin-hollow-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -53.0,
+                "east_ft": 53.0,
+                "south_ft": -9.0,
+                "north_ft": 70.5
+            }
+        },
+        {
+            "file": "goblin-hollow-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -53.0,
+                "east_ft": 53.0,
+                "south_ft": -9.0,
+                "north_ft": 70.5
+            }
+        },
+        {
+            "file": "goblin-hollow-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -53.0,
+                "east_ft": 53.0,
+                "south_ft": -9.0,
+                "north_ft": 70.5
+            }
+        }
+    ]
+}

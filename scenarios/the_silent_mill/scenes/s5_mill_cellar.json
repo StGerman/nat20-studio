@@ -226,7 +226,8 @@
             "id": "bought_wenna_from_gritch",
             "xp": 50,
             "remember": "bought_wenna_from_gritch"
-        }
+        },
+        { "id": "left_the_yard_unfought", "xp": 50, "remember": "left_the_yard_unfought" }
     ],
     "spawns": [
         {

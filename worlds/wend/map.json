@@ -145,6 +145,14 @@
             "name": "Bald Hill",
             "name_ru": "Лысая гора",
             "kind": "site"
+        },
+        {
+            "_comment": "A wet hollow two miles above the mill, under the old funeral road, where hill bands winter. Nobody in Wendford knows of it. Quest: Secondhand Doors, after The Silent Mill.",
+            "id": "peat_hollow",
+            "name": "The peat hollow",
+            "name_ru": "торфяная лощина",
+            "kind": "site",
+            "pack_slot": "secondhand_doors"
         }
     ],
     "roads": [
@@ -298,6 +306,15 @@
             "miles": 1,
             "terrain": "hill",
             "zone": "barrows"
+        },
+        {
+            "_comment": "The old coffin stair beside the west burn, from the mill up to the hollow. Its own zone: no road card is dealt on it.",
+            "id": "peat_stair",
+            "from": "pells_mill",
+            "to": "peat_hollow",
+            "miles": 2,
+            "terrain": "hill",
+            "zone": "peat_stair"
         }
     ],
     "edges": [

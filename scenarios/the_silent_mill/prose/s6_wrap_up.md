@@ -37,8 +37,8 @@ If the wheel doesn't turn, begin with "The wheel is still silent, and half of We
 - If the party learned of the loan on the green, Osric's eyes go to the turning wheel before they go to Wenna.
 - Before anyone asks about the goblin, read whose knot is on him: the engine's record of whom the party left behind says how Snitt was left and who tied him, and if he is here, `get_state` shows it on him. What you remembered since wins over that record: someone untied him, let him go or brought him along on the way out. Then find who picked up his `scimitar` in the yard (the pick-up in the story names the item's handle), and read that character's sheet (`get_sheet`) to see they still carry it. If they own a scimitar besides, go by the story: picked up, and not given away or dropped since. If Snitt was promised his freedom (`promised_snitt_his_freedom`) and is still a prisoner, and he is here to say so or someone has told the green, the question goes first to whoever promised it, "because you gave him your word". Otherwise the knot and the blade decide. When a villager asks what is to be done with the goblin, the question goes to whoever's knot is on Snitt, "because you tied him at the mill"; if nobody's is, to whoever picked up his blade and still carries it, "because you picked it up in the yard". If Snitt is here and holds his blade himself, the villager looks at the party instead of at him. When the story doesn't show who did it, or the thing has changed hands since, the villager asks the party as a whole.
 - If Snitt is here or someone has told the green he was left at the mill, tied or not, a villager asks what is to be done with the goblin. Whatever the party answers is the last word on it.
-- If foes of the cellar are here alive, or someone has told the green they were left at the mill, the villager asks about those too, and about nobody else: Gritch by name if he is among them, any other as "that one". The question goes to whoever's knot is on them, else to the party as a whole. `remember` the answer in words; the goblin's endings are Snitt's only.
-- If the party fought the yard to the end (`yard_to_the_end`), or you remembered that the yard's band left unfought, Osric asks whether any of them got away. If the answer is none, he nods: "Good. Then nobody carries word back to the hills," and Wenna looks at him a moment too long. On any other answer he looks up the lane toward the hills and says nothing more. If the party bought Wenna from Gritch and never fought him, this does not play: Gritch's whole band walked home.
+- If foes of the cellar are here alive, or someone has told the green they were left at the mill, the villager asks about those too, and about nobody else: Gritch by name if he is among them, any other as "that one". The question goes to whoever's knot is on them, else to the party as a whole. `remember` the answer in words. Gritch has endings of his own below, and if somebody gave him their word he would go free, ask once, before the answer, whether that still stands.
+- If the party fought the yard to the end (`yard_to_the_end`), or `left_the_yard_unfought`, Osric asks whether any of them got away. If the answer is none, he nods: "Good. Then nobody carries word back to the hills," and Wenna looks at him a moment too long. On any other answer he looks up the lane toward the hills and says nothing more. If the party bought Wenna from Gritch and never fought him, this does not play: Gritch's whole band walked home.
 - **The purse**, when Osric holds it out. Before the choice, the green hears the price: Bertil, behind Wenna, says to nobody, "Stone's not paid for. Two days dead, that's two days I can't pay him," and Osric does not look round; the reeve is the one who hires in Wendford. Never read the choices out as a menu: when a player's words are one of them, that choice is taken. Taking it leaves Bertil's stone unpaid; a share goes through the party's own `give` to Bertil, in a sum the player names (never propose a sum or a fraction); asking aloud is offered only when the party knows of the loan (`knows_miller_debt`, or Bertil told them under the oak), with its cause said ("you saw where his eyes went under the oak", or "Bertil told us"): Osric goes red and pushes the purse at them all the same.
 - Asked aloud before the purse is out, by a party that knows of the loan, that is the third choice taken. Wenna answers what is asked of her; a question put to the reeve waits for the reeve.
 - Only after an actual transfer of forty from the chest, the purse comes back to the porch empty. Nell, the reeve's niece, has been chalking the coins on her slate as he counts them out; she wipes the slate with her sleeve and holds it up to him, empty. Osric: "Go home, Nell." Nothing more is said about it, by her or by him; never say a sum, and never tie it to anything she does later.
@@ -47,7 +47,7 @@ If the wheel doesn't turn, begin with "The wheel is still silent, and half of We
 
 **The ways out**
 
-Call `end_scene` at the close, after the last coin has moved and before the closing line: first one from the goblin's list if one holds, then one from the purse's. Two calls at most.
+Call `end_scene` at the close, after the last coin has moved and before the closing line: first one from the goblin's list if one holds, then one from Gritch's, then one from the purse's. Three calls at most.
 
 The goblin, only if he gave up in the yard (`snitt_yielded`) and the green has seen or been told what became of him:
 
@@ -56,6 +56,13 @@ The goblin, only if he gave up in the yard (`snitt_yielded`) and the green has s
 - `let_snitt_go`: by the company's last word or act he is free: let go at the mill or here, or left there with no knot on him and not handed to Wendford since.
 - `settled_snitt_their_own_way`: the company has decided about him, and none of the three says it truly: he leaves with them, or waits for a plan of theirs in the morning.
 - If the green knows nothing of him, the question got no answer, or he slipped the knot or died by another's hand, call none.
+
+Gritch, only if the company beat him in the cellar and he is alive:
+
+- `promised_gritch_his_freedom`: he is still tied up or under guard, and somebody in the company has given him their word that he goes free, with a condition or without. Say the condition in what you `remember`.
+- `left_gritch_bound`: he is a prisoner, at the mill or here, and nobody has promised him anything.
+- `let_gritch_go`: by the company's last word or act he is free.
+- If he bought his way out with Wenna, or is dead, call none.
 
 The purse, one if it holds; none if coin left Osric any way but his own `give`:
 

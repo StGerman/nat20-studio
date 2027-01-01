@@ -47,4 +47,8 @@
 - By dusk nobody has come down from the mill, and there is a light in the window of Bertil's sister's house. She is Wenna's mother, if anyone asks whose window it is. Nobody comes to fetch the party. What happened at the mill is not known on the green, and the Narrator never says it.
 - The lane stays open, that night or the next morning. If a night has passed, count it wherever a later scene says two days or daylight.
 - The scene ends when the party sets off up the lane, on to `s2_mill_road`, knowing what the reeve let slip or not, with or without an agreement. If Osric distrusts the speaker he can address a companion. Don't hold up a departure for the offer. Before leaving, `remember` who agreed to what, whether a paper was marked and by whom, whether the offer was declined or whether pay never came up.
-- The scene also ends when a party that turned the ask down has nothing left to do in Wendford and says so: no next scene; the quest ends there. The closing line says which way they leave, who is with them and who went another way, and that nobody has come down from the mill.
+- The scene also ends when a party that turned the ask down has nothing left to do in Wendford and says so: no next scene; the quest ends there, on `turned_the_mill_down`. The closing line says which way they leave, who is with them and who went another way, and that nobody has come down from the mill.
+
+**The ways out**
+
+- `turned_the_mill_down`: the party turned Osric's ask down and is leaving Wendford, and not for the mill. Call it with the closing line. A party that sets off up the lane calls nothing here.

@@ -393,6 +393,53 @@
                     "company": "Pia died, and your company was there. There is no soup at the well.",
                     "you_ru": "Пия погибла от твоей руки. Супа у колодца больше нет.",
                     "company_ru": "Пия погибла, и твой отряд был рядом. Супа у колодца больше нет."
+                },
+                {
+                    "deed": "gate_to_the_mill",
+                    "you": "The winter water went through the mill, and your company was there that night.",
+                    "company": "The winter water went through the mill, and your company was there that night.",
+                    "you_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "told": true
+                },
+                {
+                    "deed": "gate_to_the_hollow",
+                    "you": "The winter water stayed on the hollow, and your company was there that night.",
+                    "company": "The winter water stayed on the hollow, and your company was there that night.",
+                    "you_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "told": true
+                },
+                {
+                    "deed": "gate_on_the_middle_tooth",
+                    "you": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "company": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "you_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "company_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "told": true
+                },
+                {
+                    "deed": "turned_the_mill_down",
+                    "you": "Your company would not go up to the mill when he asked.",
+                    "company": "Your company would not go up to the mill when he asked.",
+                    "you_ru": "Он просил, но на мельницу твой отряд не пошёл.",
+                    "company_ru": "Он просил, но на мельницу твой отряд не пошёл."
+                },
+                {
+                    "deed": "left_gritch_bound",
+                    "you": "Your company left him a goblin boss to look after.",
+                    "company": "Your company left him a goblin boss to look after.",
+                    "you_ru": "Твой отряд оставил на его попечение гоблинского вожака.",
+                    "company_ru": "Твой отряд оставил на его попечение гоблинского вожака.",
+                    "told": true
+                },
+                {
+                    "deed": "let_gritch_go",
+                    "you": "Your company let the goblins' boss go.",
+                    "company": "Your company let the goblins' boss go.",
+                    "you_ru": "Твой отряд отпустил вожака гоблинов.",
+                    "company_ru": "Твой отряд отпустил вожака гоблинов.",
+                    "told": true
                 }
             ],
             "notes": "Wendford's reeve: careful, proud, worried about money. Sent nobody to take a toll at the Millbeck bridge and is angry that someone does."
@@ -1518,6 +1565,34 @@
                     "company": "Your company said nothing while the green would not believe her.",
                     "you_ru": "Когда на площади ей не верили, от тебя она не услышала ни слова.",
                     "company_ru": "Твой отряд промолчал, когда на площади ей не верили."
+                },
+                {
+                    "deed": "gate_to_the_mill",
+                    "you": "The winter water went through the mill, and your company was there that night.",
+                    "company": "The winter water went through the mill, and your company was there that night.",
+                    "you_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_to_the_hollow",
+                    "you": "The winter water stayed on the hollow, and your company was there that night.",
+                    "company": "The winter water stayed on the hollow, and your company was there that night.",
+                    "you_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_on_the_middle_tooth",
+                    "you": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "company": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "you_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "company_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде."
+                },
+                {
+                    "deed": "left_the_yard_unfought",
+                    "you": "Your company went home and left the yard's band unfought.",
+                    "company": "Your company went home and left the yard's band unfought.",
+                    "you_ru": "Твой отряд ушёл домой, а с бандой во дворе так и не дрался.",
+                    "company_ru": "Твой отряд ушёл домой, а с бандой во дворе так и не дрался."
                 }
             ],
             "notes": "Bertil Pell's niece and apprentice from The Silent Mill (same id there). Lives at Wendford but has no place here: she stands only on the two mill cards, so a world where the Mill was never played never spawns her."
@@ -1579,7 +1654,38 @@
             "look": "A big goblin in a dented iron cap and a cloak of patched sheepskins, with teeth filed to points and a cheap gilt chain too tight for his neck.",
             "look_ru": "Крупный гоблин в помятой железной шапке и плаще из латаных овчин; зубы заточены, шею давит дешёвая цепь под золото.",
             "portrait": "gritch.jpg",
-            "notes": "Boss of the Nettle Tooth band, from The Silent Mill's cellar (its `boss` creature carries npc gritch). Has no place here: he comes only with the Mill's cellar."
+            "notes": "Boss of the Nettle Tooth band, from The Silent Mill's cellar (its `boss` creature carries npc gritch). Has no place here: he comes only with the Mill's cellar.",
+            "remembers": [
+                {
+                    "deed": "promised_gritch_his_freedom",
+                    "you": "Your company gave him its word that he would go free.",
+                    "company": "Your company gave him its word that he would go free.",
+                    "you_ru": "Твой отряд дал ему слово, что он выйдет на свободу.",
+                    "company_ru": "Твой отряд дал ему слово, что он выйдет на свободу."
+                },
+                {
+                    "deed": "left_gritch_bound",
+                    "you": "Your company left him tied up.",
+                    "company": "Your company left him tied up.",
+                    "you_ru": "Твой отряд оставил его связанным.",
+                    "company_ru": "Твой отряд оставил его связанным."
+                },
+                {
+                    "deed": "let_gritch_go",
+                    "you": "Your company beat him and let him go.",
+                    "company": "Your company beat him and let him go.",
+                    "you_ru": "Твой отряд побил его и отпустил.",
+                    "company_ru": "Твой отряд побил его и отпустил."
+                },
+                {
+                    "deed": "pim_drowned",
+                    "you": "His sister's boy drowned, and you were on the hill that night.",
+                    "company": "His sister's boy drowned, and your company was on the hill that night.",
+                    "you_ru": "Сын его сестры утонул в ту ночь, когда на холме был твой отряд.",
+                    "company_ru": "Сын его сестры утонул в ту ночь, когда на холме был твой отряд.",
+                    "told": true
+                }
+            ]
         },
         {
             "id": "lora",
@@ -3629,6 +3735,243 @@
             "look": "The eldest of the carters, in a brown corduroy cap he takes off when he doesn't know what else to do.",
             "look_ru": "Старший из возчиков, в коричневой вельветовой кепке; он снимает её, когда не знает, что ещё сделать.",
             "notes": "Leads the carters who go up the Wend from the Halfway at Midwend to Wendford market, from the prologue. Slow: he counts people, wheels and days aloud before he agrees to anything. Gives his own word and never the other drivers'. Never in a fight. Has no place here: he comes only with a pack whose scene stands him."
+        },
+        {
+            "id": "mott",
+            "name": "Mott, who collects doors",
+            "name_ru": "Мотт, который собирает двери",
+            "names": [
+                "Mott",
+                "Мотт",
+                "Мотта",
+                "Мотту",
+                "Моттом",
+                "Мотте"
+            ],
+            "monster": "goblin_boss",
+            "attitude": "indifferent",
+            "look": "A square little goblin in a brown suit jacket, shiny at the elbows.",
+            "look_ru": "Квадратный невысокий гоблин в коричневом пиджаке, лоснящемся на локтях.",
+            "remembers": [
+                {
+                    "deed": "took_the_tally",
+                    "you": "You took on the Nettle Tooth's stick.",
+                    "company": "Your company took on the Nettle Tooth's stick.",
+                    "you_ru": "Палка Крапивного Зуба перешла от него к тебе.",
+                    "company_ru": "Твой отряд взял на себя палку Крапивного Зуба."
+                },
+                {
+                    "deed": "kept_the_bar",
+                    "you": "You brought his iron up the hill.",
+                    "company": "Your company brought his iron up the hill.",
+                    "you_ru": "Его лом поднялся на холм вместе с тобой.",
+                    "company_ru": "Твой отряд принёс его лом на холм."
+                },
+                {
+                    "deed": "lost_the_bar",
+                    "you": "His iron came up the hill without you.",
+                    "company": "His iron came up the hill without your company.",
+                    "you_ru": "Его лом поднялся на холм без тебя.",
+                    "company_ru": "Его лом поднялся на холм без твоего отряда."
+                },
+                {
+                    "deed": "gate_to_the_mill",
+                    "you": "The winter water went through the mill, and your company was there that night.",
+                    "company": "The winter water went through the mill, and your company was there that night.",
+                    "you_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_to_the_hollow",
+                    "you": "The winter water stayed on the hollow, and your company was there that night.",
+                    "company": "The winter water stayed on the hollow, and your company was there that night.",
+                    "you_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_on_the_middle_tooth",
+                    "you": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "company": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "you_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "company_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде."
+                }
+            ],
+            "notes": "Collects for the Hollow King, from Secondhand Doors (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "pim",
+            "name": "Pim, whose door it is",
+            "name_ru": "Пим, чья это дверь",
+            "names": [
+                "Pim",
+                "Пим",
+                "Пима",
+                "Пиму",
+                "Пимом",
+                "Пиме"
+            ],
+            "monster": "goblin_minion",
+            "attitude": "indifferent",
+            "look": "A goblin boy of fifteen with green teeth, in grey tracksuit trousers; the white stripe down the leg has gone wavy.",
+            "look_ru": "Гоблин лет пятнадцати с зелёными зубами, в серых трениках; белый лампас на них пошёл волной.",
+            "remembers": [
+                {
+                    "deed": "got_pim_out",
+                    "you": "He was behind the doors in the old drain, and you were there when he came out.",
+                    "company": "He was behind the doors in the old drain, and your company was there when he came out.",
+                    "you_ru": "Из старого водостока он вышел живым, и было это при тебе.",
+                    "company_ru": "Из старого водостока он вышел живым, и было это при твоём отряде."
+                },
+                {
+                    "deed": "went_with_pim",
+                    "you": "You went down the hill when he asked you to.",
+                    "company": "Your company went down the hill when he asked.",
+                    "you_ru": "Он попросил, и ты идёшь с ним вниз по холму.",
+                    "company_ru": "Он попросил, и твой отряд пошёл с ним вниз по холму."
+                },
+                {
+                    "deed": "answered_the_king",
+                    "you": "He asked you to come and the King asked you too. You went to the King.",
+                    "company": "He asked your company to come and the King asked too. It went to the King.",
+                    "you_ru": "Звал он, звал и Король. Король тебя дождался, а он нет.",
+                    "company_ru": "Твой отряд звал и он, и Король. Отряд пошёл к Королю."
+                },
+                {
+                    "deed": "gate_to_the_mill",
+                    "you": "The winter water went through the mill, and your company was there that night.",
+                    "company": "The winter water went through the mill, and your company was there that night.",
+                    "you_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_to_the_hollow",
+                    "you": "The winter water stayed on the hollow, and your company was there that night.",
+                    "company": "The winter water stayed on the hollow, and your company was there that night.",
+                    "you_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_on_the_middle_tooth",
+                    "you": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "company": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "you_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "company_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде."
+                }
+            ],
+            "notes": "Gritch's nephew. From Secondhand Doors (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "ebba",
+            "name": "Ebba, Pim's mother",
+            "name_ru": "Эбба, мать Пима",
+            "names": [
+                "Ebba",
+                "Эбба",
+                "Эббы",
+                "Эббе",
+                "Эббу",
+                "Эббой"
+            ],
+            "monster": "goblin_minion",
+            "attitude": "indifferent",
+            "look": "A small tired goblin woman in a faded peach towelling dressing gown; the belt is longer than she is.",
+            "look_ru": "Маленькая усталая гоблинша в выцветшем персиковом махровом халате; пояс у него длиннее её самой.",
+            "remembers": [
+                {
+                    "deed": "got_pim_out",
+                    "you": "Her son came out of the old drain alive, and you were there.",
+                    "company": "Her son came out of the old drain alive, and your company was there.",
+                    "you_ru": "Её сын вышел из старого водостока живым, и было это при тебе.",
+                    "company_ru": "Её сын вышел из старого водостока живым, и было это при твоём отряде.",
+                    "told": true
+                },
+                {
+                    "deed": "pim_drowned",
+                    "you": "Her son drowned in the old drain, and you were on the hill that night.",
+                    "company": "Her son drowned in the old drain, and your company was on the hill that night.",
+                    "you_ru": "Её сын утонул в старом водостоке, и было это в ту ночь, когда она видела на холме тебя.",
+                    "company_ru": "Её сын утонул в старом водостоке в ту ночь, когда на холме был твой отряд.",
+                    "told": true
+                },
+                {
+                    "deed": "sat_by_the_stove",
+                    "you": "You had a rest by the stove while her last hour went.",
+                    "company": "Your company had a rest by the stove while her last hour went.",
+                    "you_ru": "Пока уходил её час, у печки для тебя нашлось место.",
+                    "company_ru": "Твой отряд отдыхал у печки, пока уходил её час.",
+                    "told": true
+                },
+                {
+                    "deed": "gate_to_the_mill",
+                    "you": "The winter water went through the mill, and your company was there that night.",
+                    "company": "The winter water went through the mill, and your company was there that night.",
+                    "you_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода ушла через мельницу, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_to_the_hollow",
+                    "you": "The winter water stayed on the hollow, and your company was there that night.",
+                    "company": "The winter water stayed on the hollow, and your company was there that night.",
+                    "you_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь.",
+                    "company_ru": "Зимняя вода осталась в лощине, и твой отряд был там в ту ночь."
+                },
+                {
+                    "deed": "gate_on_the_middle_tooth",
+                    "you": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "company": "The water goes both ways this winter, and your company was there when it was settled.",
+                    "you_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде.",
+                    "company_ru": "Этой зимой вода идёт в обе стороны, и решали это при твоём отряде."
+                }
+            ],
+            "notes": "Gritch's sister. What she does at night is nobody's to say but hers, Mott's and Gritch's. From Secondhand Doors (same id there). Has no place here: comes only with that pack's scenes."
+        },
+        {
+            "id": "della",
+            "name": "Della, who deals in timber",
+            "name_ru": "Делла, которая торгует старым деревом",
+            "names": [
+                "Della",
+                "Делла",
+                "Деллы",
+                "Делле",
+                "Деллу",
+                "Деллой"
+            ],
+            "monster": "scout",
+            "attitude": "friendly",
+            "look": "A woman in a floppy brown fake-fur hat, worn bald where she lifts it.",
+            "look_ru": "Женщина в обвислой коричневой шапке из искусственного меха, вытертой там, где она её приподнимает.",
+            "remembers": [
+                {
+                    "deed": "saved_the_doors",
+                    "you": "You held on to a whole street of doors in her net.",
+                    "company": "Your company held on to a whole street of doors in her net.",
+                    "you_ru": "Двери целой улицы остались в её сети, и держали её вместе с тобой.",
+                    "company_ru": "Твой отряд удержал в её сети двери целой улицы."
+                },
+                {
+                    "deed": "let_the_doors_run",
+                    "you": "A whole street of doors went past her, and you let them go.",
+                    "company": "A whole street of doors went past her, and your company let them go.",
+                    "you_ru": "Мимо неё уплыла целая улица дверей, и решение было за тобой.",
+                    "company_ru": "Мимо неё уплыла целая улица дверей: твой отряд их отпустил."
+                },
+                {
+                    "deed": "left_the_drain",
+                    "you": "You left her at the drain with the doors stuck and somebody knocking.",
+                    "company": "Your company left her at the drain with the doors stuck and somebody knocking.",
+                    "you_ru": "Одна у водостока, двери застряли, кто-то стучит: так она с тобой рассталась.",
+                    "company_ru": "Твой отряд оставил её у водостока одну, когда двери застряли и кто-то стучал."
+                },
+                {
+                    "deed": "pim_drowned",
+                    "you": "A boy drowned behind the doors in her net.",
+                    "company": "A boy drowned behind the doors in her net.",
+                    "you_ru": "За дверями в её сети утонул мальчик.",
+                    "company_ru": "За дверями в её сети утонул мальчик."
+                }
+            ],
+            "notes": "From down the river. From Secondhand Doors (same id there). Has no place here: comes only with that pack's scenes."
         }
     ]
 }
