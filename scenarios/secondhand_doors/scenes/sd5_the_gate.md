@@ -27,7 +27,7 @@ endings:
 
 Forty people sit about on their bedding in the frost. Nobody wants to be the one to lift her off.
 
-If Wenna is dead or never came home, it's Osric sitting there, in his good coat, and the line is: "Osric the reeve is sitting on that, in his good coat, a lantern in his lap."
+If Wenna is dead or never came home, it's Osric sitting there, in his good coat, and the line is: "Osric the reeve is sitting on that, in his good coat, a lantern in his lap." If he's dead too, the stone is empty, and the last line is: "Forty people sit about on their bedding in the frost, looking at you."
 
 **What the characters can notice**
 
@@ -38,7 +38,7 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
 
 **Who is here**
 
-- Wenna (`wenna_thorne`) on the gate stone (`gate_stone`). If she's dead or never came home, it's Osric (`osric_hale`) sitting there, in his good coat.
+- Wenna (`wenna_thorne`) on the gate stone (`gate_stone`). If she's dead or never came home, it's Osric (`osric_hale`) sitting there, in his good coat. If `killed_osric_hale` as well, nobody is: see `adventure.md`, If somebody dies.
 - Mott (`mott`) beside her with his jacket off. If `lost_the_bar`, and nobody has got it back since, the iron is in the teeth already, with his hand on it, and she's the only reason it hasn't moved. Otherwise it's with whoever brought it up.
 - Ebba (`ebba`) in the hole (`kings_hole`), behind the blanket. Nobody can see her.
 - Della (`della`) comes up the ramp behind the company. Pim (`pim`) too, if he lives: if he was in the drain, he's grey and wet through and wrapped in whatever they put round him, and one of the big carriers has him on their back. He talks in short pieces. Nobody lets him stand in the frost for long.

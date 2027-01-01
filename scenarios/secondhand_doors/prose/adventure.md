@@ -62,7 +62,8 @@ Name no other sums. Coin moves with `give`, between two people side by side. Nob
 - Ebba: Mott puts his jacket over her. Then he says the law: whoever pulled the King out sits next. Pim has to be told whose voice it was. In the closing lines nobody comes home and knocks. He sits inside with the door open.
 - Mott: the oldest of his hands (one of the four, a `goblin_warrior`) has his lines from then on, and his place at the gate. Nobody knows which door is whose any more.
 - Della: her net stays across the drain, and the receipt is in her hat.
-- Wenna: whoever is left from Wendford takes her lantern and her place.
+- Wenna: Osric takes her lantern and her place, if he's alive.
+- Osric, if `killed_osric_hale`: he's nowhere in this quest. With Wenna dead or never brought home as well, nobody comes up from Wendford at all, and the company are the only ones here from the valley. Mott says himself where west goes. On the hill the stone stands empty, and nobody holds the gate but the company: what Wenna or Osric would say there, somebody from the hollow asks them instead. "You're from down there. What do they live on?"
 
 ## If the party falls
 
