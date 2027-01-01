@@ -2,7 +2,7 @@
 
 **Read aloud.** Behind you, faint at first and then steady, the mill wheel is turning again, and by the time you reach the green half of Wendford has come out to hear it. Wenna runs the last stretch, and Bertil stumps out to meet her on his crutch. The reeve comes down off his porch to meet you. If wages were agreed, he weighs the purse in his palm.
 
-If you remembered that Bertil's leg was healed, say "and Bertil runs too" in place of "and Bertil stumps out to meet her on his crutch".
+If Bertil has no broken leg in the engine's state, it was healed: say "and Bertil runs too" in place of "and Bertil stumps out to meet her on his crutch".
 
 **What the characters can notice**
 
@@ -18,7 +18,7 @@ If you remembered that Bertil's leg was healed, say "and Bertil runs too" in pla
 **Running it**
 
 - Let each character have a moment: a villager's thanks, a question about the fight, Wenna's own thanks.
-- If Bertil's leg was healed, he has Wenna in his arms first and then wants whoever did it. If they are here, his thanks go to them before the rest of the company; if they did not come back, he asks after them. The green knows who it was only if it was done on the green, or someone has told it. Wenna left him on a crutch: she sees him without it before anyone tells her. If it was not, it can still be healed here, by the same rule as on the green: real healing spent on him through the engine knits the bone, whatever the engine's line says he regains. Healing him is no payment and changes no sum.
+- If Bertil's leg was healed, he has Wenna in his arms first and then wants whoever did it. If they are here, his thanks go to them before the rest of the company; if they did not come back, he asks after them. The green knows who it was only if it was done on the green, or someone has told it. Wenna left him on a crutch: she sees him without it before anyone tells her. If it was not, it can still be healed here, by the same rule as on the green: real healing spent on him through the engine knits the bone, and the engine's line says the leg is whole again. Healing him is no payment and changes no sum.
 - Once, when the party is near her, Wenna looks back up the lane at the turning wheel: "Two days, and it's a mile. How long did the village take to notice it was quiet?" She dropped the sluice gate herself, so the wheel would stop; she says that only if asked.
 - If the party bought Wenna from Gritch and never fought him, Bertil stands and listens to the wheel a while. If Wenna raised the gate, Bertil says, "You got the wheel going." Wenna, "I did." Otherwise he asks who did it. Leave the answer to someone who knows. Bertil, after a while: "What are we going to grind?"
 - If the party bought Wenna from Gritch and never fought him, Wenna says it to Bertil as she reaches him, loud enough for the green: "They bought me. Gritch took the grain." That is the cause the green hears.

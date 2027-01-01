@@ -1531,8 +1531,8 @@
             ],
             "monster": "commoner",
             "attitude": "friendly",
-            "look": "A heavy, soft-spoken man on a crutch, in a washed-out checked flannel shirt, with flour worked into his skin.",
-            "look_ru": "Грузный, тихий человек на костыле, в застиранной фланелевой рубахе в клетку; мука въелась ему в кожу.",
+            "look": "A heavy, soft-spoken man in a washed-out checked flannel shirt, with flour worked into his skin.",
+            "look_ru": "Грузный, тихий человек в застиранной фланелевой рубахе в клетку; мука въелась ему в кожу.",
             "portrait": "bertil_pell.jpg",
             "notes": "The miller of Pell's mill, Wenna's uncle, from The Silent Mill (same id there). Has no place here: he comes only with a pack whose scene stands him (the Mill's green), so a Wend card never spawns him."
         },

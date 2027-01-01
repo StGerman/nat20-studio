@@ -96,7 +96,8 @@
                     "z_ft": 0.0
                 }
             },
-            "npc": "bertil_pell"
+            "npc": "bertil_pell",
+            "hurt": { "hp": 3, "injury": "broken_leg" }
         },
         {
             "handle": "wenna_thorne",
