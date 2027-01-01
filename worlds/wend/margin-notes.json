@@ -344,10 +344,10 @@
       "when": "snitt_yielded",
       "over": "mill",
       "en": [
-        "One goblin gave up."
+        "A goblin gave up here."
       ],
       "ru": [
-        "Один гоблин сдался."
+        "Здесь сдался гоблин."
       ],
       "img": "d_mill_wolf",
       "near": "pells_mill",

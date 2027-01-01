@@ -1,6 +1,6 @@
 {
  "_comment": "The party map's layout (MAP-40), written by npm run map:pieces: each sheet's name for the switch (per language), size and bases, and per language every piece's id, kind and box (x, y, w, h in sheet px). A piece's file is pieces/<lang>/<theme>/<id>.webp. place: the place whose discovery shows a sign, road or name; note: the margin note a line, strike, caption, drawing or leader belongs to (a strike belongs to the note it crosses, and hand is the striker's); label: its words, for VoiceOver. words: a hash of the notes' and names' words laid out.",
- "words": "825478576625e482c03ce9064f9ff0a2f112231fae5aff5c86bbef1611bf7b12",
+ "words": "f30dc0775a05da699110e1c1625dbd0eba7de410d00972bbef117ef53af748d7",
  "sheets": {
   "area": {
    "name": {
@@ -601,14 +601,14 @@
       "id": "area.caption.d_mill_wolf_yielded.0",
       "kind": "caption",
       "box": [
-       575,
-       1134,
-       327,
-       83
+       552,
+       1133,
+       373,
+       84
       ],
       "hand": "company",
       "note": "d_mill_wolf_yielded",
-      "label": "One goblin gave up."
+      "label": "A goblin gave up here."
      },
      {
       "id": "area.drawing.d_stocks_hat",
@@ -1259,14 +1259,14 @@
       "id": "area.caption.d_mill_wolf_yielded.0",
       "kind": "caption",
       "box": [
-       576,
-       1134,
-       332,
-       83
+       568,
+       1133,
+       349,
+       84
       ],
       "hand": "company",
       "note": "d_mill_wolf_yielded",
-      "label": "Один гоблин сдался."
+      "label": "Здесь сдался гоблин."
      },
      {
       "id": "area.drawing.d_stocks_hat",

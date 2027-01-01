@@ -6,6 +6,6 @@
 
 **Wants.** Grain for the Hollow King's tribute, so his band can go home. He is more afraid of the Hollow King than of the party, and it shows if anyone names him: he stops smiling, says "Don't say that name down here," and never says it himself.
 
-**In the fight.** He fights to the end and never yields. What he does each turn is the engine's; narrate it in his voice.
+**In the fight.** He fights to the end and never yields. What he does each turn is the engine's; narrate it in his voice. Beaten is not yielded: knocked out and brought round, he is a prisoner who never asked for anything. Asked about the Hollow King on the green: "Nothing. I'm not trying to get his attention."
 
-**Scenes.** 5.
+**Scenes.** 5, and 6 if the party brings him.
