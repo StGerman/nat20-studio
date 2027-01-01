@@ -1,6 +1,6 @@
 {
     "id": "s5_mill_cellar",
-    "description": "The Silent Mill, Scene 5 (Fight 2, between Low and Moderate, 30 min): the Goblin Boss, three Goblin Warriors and two Wolves in the mill cellar, the miller's apprentice tied to the millstone, the party coming down the stairs. A warned boss has a fourth Goblin Warrior at the back door. Two Giant Rats come out of the grain chute on round 3 unless a party member is Bloodied or down. The fight ends when a side is down; nobody flees.",
+    "description": "The Silent Mill, Scene 5 (Fight 2, between Low and Moderate, 30 min): the Goblin Boss, three Goblin Warriors and two Wolves in the mill cellar, the miller's apprentice tied to the millstone (neutral, and no part of the fight), the party coming down the stairs. A warned boss has a fourth Goblin Warrior at the back door. Two Giant Rats come out of the grain chute on round 3 unless a party member is Bloodied or down. The fight ends when a side is down; nobody flees.",
     "anchors": [
         {
             "id": "cellar_stairs",
@@ -99,6 +99,22 @@
                 }
             },
             "npc": "gritch"
+        },
+        {
+            "handle": "wenna_thorne",
+            "monster": "commoner",
+            "side": "neutral",
+            "control": "scripted",
+            "at": {
+                "kind": "point",
+                "point": {
+                    "x_ft": 5.0,
+                    "y_ft": 35.0,
+                    "z_ft": 0.0
+                }
+            },
+            "npc": "wenna_thorne",
+            "bound": { "by": "boss", "with": "rope" }
         },
         {
             "handle": "goblin_5",

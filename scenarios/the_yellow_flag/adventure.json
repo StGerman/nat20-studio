@@ -137,7 +137,8 @@
             "id": "sick_man",
             "monster": "commoner",
             "side": "neutral",
-            "name": "Sick man"
+            "name": "Sick man",
+            "hurt": { "hp": 2, "injury": "sick" }
         },
         {
             "id": "black_bear",

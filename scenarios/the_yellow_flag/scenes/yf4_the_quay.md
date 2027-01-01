@@ -39,7 +39,7 @@ The girl lifts her pan to her chin. "Can you get this much of me in?"
 
 **Who is here**
 
-- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship. His head hangs over the end of the bench, above a basin on the stones, and he wants it left where he can reach it. He isn't placed at the opening. When somebody means to lay hands on him or cast something for him, stand him there first (`sick_man`).
+- The boy (`harbourmasters_boy`) on the upper step (`upper_step`), the girl (`loras_girl`) across the spar from him. The mate (`ships_mate`) and the clerk (`quarantine_clerk`) have the pay between them (`quay_lamp`). The sick man is under the roof (`bench_roof`). He came off the new ship. His head hangs over the end of the bench, above a basin on the stones, and he wants it left where he can reach it. He isn't placed at the opening. When somebody means to lay hands on him or cast something for him, stand him there first (`sick_man`). He is ill in the engine too: a cure that ends poison or disease makes him well, and healing alone gives him strength and leaves him ill. Tell it as the engine shows it. Cured, he gets up and leaves the bench to the next one off the line.
 
 **Running it**
 

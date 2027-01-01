@@ -13,7 +13,7 @@
     "npcs": [
         { "id": "osric_hale", "person": "osric_hale", "names": ["the reeve", "староста", "старосты", "старосте", "старосту", "старостой"], "prose": "prose/npcs/osric_hale.md", "creatures": [{ "scene": "s1_village_green", "handle": "osric_hale" }, { "scene": "s6_wrap_up", "handle": "osric_hale" }] },
         { "id": "bertil_pell", "person": "bertil_pell", "names": ["the miller", "мельник", "мельника", "мельнику", "мельником", "мельнике"], "prose": "prose/npcs/bertil_pell.md", "creatures": [{ "scene": "s1_village_green", "handle": "bertil_pell" }, { "scene": "s6_wrap_up", "handle": "bertil_pell" }] },
-        { "id": "wenna_thorne", "person": "wenna_thorne", "prose": "prose/npcs/wenna_thorne.md", "creatures": [{ "scene": "s6_wrap_up", "handle": "wenna_thorne" }] },
+        { "id": "wenna_thorne", "person": "wenna_thorne", "prose": "prose/npcs/wenna_thorne.md", "creatures": [{ "scene": "s5_mill_cellar", "handle": "wenna_thorne" }, { "scene": "s6_wrap_up", "handle": "wenna_thorne" }] },
         {
             "id": "snitt",
             "person": "snitt",
@@ -125,7 +125,7 @@
             "rest": "short",
             "exits": [
                 { "to": "s5_mill_cellar", "when": "Before the cellar: the party goes down the stair to the cellar.", "carry": "party" },
-                { "to": "s6_wrap_up", "when": "After the cellar: the party goes out by the storeroom door and home with Wenna.", "carry": "party_and_captives" }
+                { "to": "s6_wrap_up", "when": "After the cellar: the party goes out by the storeroom door and home, with Wenna or without her if she died.", "carry": "party_and_captives" }
             ]
         },
         {
@@ -140,8 +140,8 @@
             "encounters": [{ "encounter": "cellar_fight", "when": "The party reaches the foot of the stairs, or anyone attacks." }],
             "rest": "short",
             "exits": [
-                { "to": "s6_wrap_up", "when": "The party leaves with Wenna: the fight is over with the party standing, or Gritch is gone with the coin. By the millrace door, only once Gritch is gone with the coin, when s3_mill_yard was already played, or when the sluice is up already and the party goes home the way it came, by the race.", "carry": "party_and_captives" },
-                { "to": "s3_mill_yard", "when": "By the millrace door, when s3_mill_yard has not been played: the fight is over with the party standing and the party goes out with Wenna into the yard, to raise the sluice or by choice.", "carry": "party_and_captives" }
+                { "to": "s6_wrap_up", "when": "The party leaves with Wenna, or without her if she died: the fight is over with the party standing, or Gritch is gone with the coin. By the millrace door, only once Gritch is gone with the coin, when s3_mill_yard was already played, or when the party goes home the way it came, by the race, with the sluice up already or with Wenna dead.", "carry": "party_and_captives" },
+                { "to": "s3_mill_yard", "when": "By the millrace door, when s3_mill_yard has not been played: the fight is over with the party standing and the party goes out into the yard, with Wenna or without her if she died, to raise the sluice or by choice.", "carry": "party_and_captives" }
             ]
         },
         {

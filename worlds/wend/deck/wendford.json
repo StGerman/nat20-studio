@@ -266,7 +266,8 @@
             "unless": [
                 "killed_snitt_after_he_yielded",
                 "left_snitt_to_wendford",
-                "settled_snitt_their_own_way"
+                "settled_snitt_their_own_way",
+                "killed_wenna_thorne"
             ],
             "once": true,
             "text": "Up the lane the mill wheel is turning again. On the green, Wenna, the miller's apprentice you brought up out of the mill cellar, is telling anyone who will stand still what she heard at the mill: one goblin in the yard threw down his knife and begged, and nobody finished him. Half the green does not believe her. Osric, the reeve who speaks for the village, does. He turns to you. \"So that one gave up in the yard, and you let him live. I keep this village's tally. Whoever let him live owes Wendford for whatever he does from here. I'll cut the notch myself. I need one name to put it against.\"",
@@ -328,7 +329,8 @@
                 "yard_to_the_end"
             ],
             "unless": [
-                "bought_wenna_from_gritch"
+                "bought_wenna_from_gritch",
+                "killed_wenna_thorne"
             ],
             "once": true,
             "text": "Up the lane the mill wheel is turning again. On the green, Wenna, the miller's apprentice you brought up out of the mill cellar, is telling anyone who will stand still what she saw on the way out: every goblin in the yard flat on the cobbles. Half the green does not believe her. Osric, the reeve who speaks for the village, does. He does not sound angry; he sounds worried. He turns to you. \"They'll have kin in the hills, and kin come asking. When they come, somebody in Wendford has to tell them how it ended. What do I tell them?\"",
