@@ -3505,7 +3505,86 @@
             "attitude": "indifferent",
             "look": "A woman in a faded orange headscarf with pale polka dots, the knot tucked in where nothing can catch it.",
             "look_ru": "Женщина в выгоревшей оранжевой косынке в бледный горошек; узел подоткнут, чтобы нигде не зацепился.",
-            "notes": "Jessa's mother, from the prologue. Lives at Wendford but has no place here, so a world where the prologue was never played never spawns her. Buys rye and mends her own sacks. Wants a say in what happens on her own cart: she can value a kindness and still resent a decision made over her head. Never in a fight. She comes only with a pack whose scene stands her."
+            "remembers": [
+                {
+                    "deed": "midwend_returned_both",
+                    "you": "You and your company put her rye and the thief, alive, into her hands in the Halfway yard.",
+                    "company": "Your company put her rye and the thief, alive, into her hands in the Halfway yard.",
+                    "you_ru": "Вы с отрядом отдали ей во дворе «На полпути» и рожь, и живого вора.",
+                    "company_ru": "Во дворе «На полпути» твой отряд отдал ей в руки и рожь, и живого вора."
+                },
+                {
+                    "deed": "midwend_rye_returned",
+                    "you": "You and your company brought her sack of rye back in the Halfway yard.",
+                    "company": "Your company brought her sack of rye back in the Halfway yard.",
+                    "you_ru": "Вы с отрядом вернули ей мешок ржи во дворе «На полпути».",
+                    "company_ru": "Твой отряд вернул ей мешок ржи во дворе «На полпути»."
+                },
+                {
+                    "deed": "midwend_spared_thief",
+                    "you": "You and your company got her rye back in the Halfway yard and let the thief go.",
+                    "company": "Your company got her rye back in the Halfway yard and let the thief go.",
+                    "you_ru": "Вы с отрядом вернули ей рожь во дворе «На полпути» и отпустили вора.",
+                    "company_ru": "Во дворе «На полпути» твой отряд вернул ей рожь и отпустил вора."
+                },
+                {
+                    "deed": "midwend_bought_rye",
+                    "you": "You and your company paid her for the rye in the Halfway yard and gave it to the thief.",
+                    "company": "Your company paid her for the rye in the Halfway yard and gave it to the thief.",
+                    "you_ru": "Вы с отрядом заплатили ей за рожь во дворе «На полпути» и отдали рожь вору.",
+                    "company_ru": "Во дворе «На полпути» твой отряд заплатил ей за рожь и отдал рожь вору."
+                },
+                {
+                    "deed": "midwend_rye_owed",
+                    "you": "The thief left the Halfway yard with her rye. You and your company promised to pay her for it.",
+                    "company": "The thief left the Halfway yard with her rye, on your company's promise to pay her for it.",
+                    "you_ru": "Вор ушёл со двора «На полпути» с её рожью. Вы с отрядом обещали заплатить ей за эту рожь.",
+                    "company_ru": "Вор ушёл со двора «На полпути» с её рожью. Твой отряд обещал заплатить ей за эту рожь."
+                },
+                {
+                    "deed": "midwend_show_over",
+                    "you": "She saw you in the Halfway yard on the night of the show.",
+                    "company": "She saw your company in the Halfway yard on the night of the show.",
+                    "you_ru": "В вечер представления она видела тебя во дворе «На полпути».",
+                    "company_ru": "В вечер представления она видела твой отряд во дворе «На полпути»."
+                },
+                {
+                    "deed": "midwend_yard_lost",
+                    "you": "She saw you fall in the fight in the Halfway yard, beside her cart.",
+                    "company": "She saw your company fall in the fight in the Halfway yard, beside her cart.",
+                    "you_ru": "Она видела, как тебя свалили в драке во дворе «На полпути», возле её телеги.",
+                    "company_ru": "Она видела, как твой отряд свалили в драке во дворе «На полпути», возле её телеги."
+                },
+                {
+                    "deed": "escort_paper_marked",
+                    "you": "You and your company went with the carters as far as Wendford green; she heard the carters' paper read out at the wagon.",
+                    "company": "Your company went with the carters as far as Wendford green; she heard the carters' paper read out at the wagon.",
+                    "you_ru": "Вы с отрядом пошли с подводами до площади в Вендфорде: бумагу возчиков читали у фургона при ней.",
+                    "company_ru": "Твой отряд пошёл с подводами до площади в Вендфорде: бумагу возчиков читали у фургона при ней."
+                },
+                {
+                    "deed": "signed_the_tail_paper",
+                    "you": "Your name or mark is under the company's paper.",
+                    "company": "A new name or mark is under your company's paper.",
+                    "you_ru": "Под бумагой отряда стоит твоё имя или знак.",
+                    "company_ru": "Под бумагой твоего отряда стоит новое имя или знак."
+                },
+                {
+                    "deed": "promised_edna_home",
+                    "you": "You and your company said you would see her and Jessa from the green to their own door.",
+                    "company": "Your company said it would see her and Jessa from the green to their own door.",
+                    "you_ru": "Вы с отрядом обещали проводить её и Джессу от площади до самой их двери.",
+                    "company_ru": "Твой отряд обещал проводить её и Джессу от площади до самой их двери."
+                },
+                {
+                    "deed": "settled_ednas_rye",
+                    "you": "You and your company paid her what was owed for the rye before Wendford green.",
+                    "company": "Your company paid her what was owed for the rye before Wendford green.",
+                    "you_ru": "Вы с отрядом отдали ей долг за рожь ещё по дороге в Вендфорд.",
+                    "company_ru": "Твой отряд отдал ей долг за рожь ещё по дороге в Вендфорд."
+                }
+            ],
+            "notes": "Jessa's mother, from the prologue. Lives at Wendford but has no place here, so a world where the prologue was never played never spawns her. Buys rye and mends her own sacks. Wants a say in what happens on her own cart: she can value a kindness and still resent a decision made over her head. Never in a fight. She comes only with a pack whose scene stands her; on Wendford green after the prologue she is a voice at the well, and takes no coin there."
         },
         {
             "id": "jessa",
@@ -3524,6 +3603,25 @@
             "look": "A girl of eleven in a nylon windbreaker that was once sky blue.",
             "look_ru": "Девочка лет одиннадцати в нейлоновой ветровке, когда-то небесно-голубой.",
             "notes": "Edna's daughter, eleven, from the prologue. Lives at Wendford but has no place here, as her mother. Sells the seats from which you can see how a trick works, and names exactly what the customer gets. Saves her own money; what for is hers to say. Never in a fight: in danger she clears a way for her customers. Never give her the last word on what the adults should do. She comes only with a pack whose scene stands her."
+        },
+        {
+            "id": "eldest_carter",
+            "name": "the eldest carter",
+            "name_ru": "старший возчик",
+            "names": [
+                "the eldest carter",
+                "eldest carter",
+                "старший возчик",
+                "старшего возчика",
+                "старшему возчику",
+                "старшим возчиком",
+                "старшем возчике"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "The eldest of the carters, in a brown corduroy cap he takes off when he doesn't know what else to do.",
+            "look_ru": "Старший из возчиков, в коричневой вельветовой кепке; он снимает её, когда не знает, что ещё сделать.",
+            "notes": "Leads the carters who go up the Wend from the Halfway at Midwend to Wendford market, from the prologue. Slow: he counts people, wheels and days aloud before he agrees to anything. Gives his own word and never the other drivers'. Never in a fight. Has no place here: he comes only with a pack whose scene stands him."
         }
     ]
 }

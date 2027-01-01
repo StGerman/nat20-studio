@@ -45,6 +45,10 @@ When every one of the company is down in the yard, by day or at dusk, the hour e
 
 If the company falls anywhere else, or the hero dies in a yard the company holds, the hour ends there and nothing follows it. Close on no ending.
 
+## If one of the people dies
+
+The scenes are written with everyone alive, and the engine's record wins over them. Whoever it shows dead is dead in every scene after. Leave them out of the read-aloud too. Nobody says their lines, does their part or pays their coin. With the owner dead no share is paid, in the yard or at the wagon. With Hannah dead nobody sells the Lodger or hears a claim to him: close on `words_said_over_the_lodger` if words were said, otherwise on `lodger_crowned_again`, since he still has the crown on. With Jessa dead Edna takes no offer to see her home, and at the last turn she goes home, not to the well. If the eldest carter dies before the carters' paper is marked, a driver speaks for the carters as himself. Before anyone marks, he says that the eldest carried the pay and there is none now. The paper then says "ask" for "hire" and stops at "the loads"; the human's line stays open, and nothing is owed on the green. If he dies after it is marked, the paper stands: the carters owe the fee and nobody pays it on the green. Say so once, plainly. Any other beat that needs one of the dead is left out, and the others still take the road. Close on the ending that is still true. Edna saw nothing she was not alive to see.
+
 ## If the hero will not go
 
 A hero can decline a paper and still walk the road. A hero who will not go up the road at all has answered. Ask once whether they leave it there, then end the adventure as refused. Close on no ending.
