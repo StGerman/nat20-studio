@@ -5,6 +5,11 @@
     "id": "the_silent_mill",
     "title": "The Silent Mill",
     "title_ru": "Тихая мельница",
+    "offer": {
+        "order": 1,
+        "line": "The mill stopped two days ago, nobody has gone up to see why, and now the village is looking at you.",
+        "line_ru": "Мельница остановилась два дня назад, никто не пошёл узнать почему, и теперь вся деревня смотрит на тебя."
+    },
     "licence": "CC-BY-NC-4.0",
     "credit": "nat20-table contributors",
     "prose": ["prose/adventure.md"],
