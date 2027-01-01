@@ -18,7 +18,7 @@
                 "Gwyn",
                 "Гвин"
             ],
-            "monster": "commoner",
+            "monster": "nat20_demo::monster.sheep_counter",
             "place": "highsteads",
             "anchor": "by_the_wagon",
             "attitude": "friendly",
@@ -34,9 +34,9 @@
                 ]
             },
             "look": "A weather-worn shepherd in a quilted work jacket, who has a name for every one of her sheep.",
-            "look_ru": "Обветренная пастушка в ватнике; у каждой её овцы есть имя.",
-            "heard": "They say she knows every flock on the ridges, and every rumour with it.",
-            "heard_ru": "Говорят, она знает на склонах каждую отару, а заодно и каждый слух.",
+            "look_ru": "Обветренная женщина в ватнике пасёт овец и каждую зовёт по имени.",
+            "heard": "They say she counts her sheep out loud, and that it is best heard standing up.",
+            "heard_ru": "Говорят, овец она считает вслух, и присаживаться при этом не стоит.",
             "portrait": "shepherd_gwyn.jpg",
             "remembers": [
                 {
@@ -132,9 +132,33 @@
                     "you_ru": "Она слышала: женщина просит у фургона соли, а ты идёшь дальше.",
                     "company_ru": "Она слышала: женщина просила у фургона соли, а твой отряд пошёл дальше.",
                     "told": true
+                },
+                {
+                    "deed": "sent_the_dog_home",
+                    "you": "You sent her dog home from the river road. It got there hungry.",
+                    "company": "Your company sent her dog home from the river road. It got there hungry.",
+                    "you_ru": "По твоему слову её собака ушла домой с речной дороги. Дошла она голодная.",
+                    "company_ru": "Твой отряд отправил её собаку домой с речной дороги. Дошла она голодная.",
+                    "told": true
+                },
+                {
+                    "deed": "saw_the_barrow_lights",
+                    "you": "Arn told her you walked in among the lights in the barrows. Her own fires, up on the ridge, he says she dreamt.",
+                    "company": "Arn told her that one of your company walked in among the lights in the barrows. Her own fires, up on the ridge, he says she dreamt.",
+                    "you_ru": "Арн рассказал ей, как тебя занесло к курганам, прямо в огни. А костры на гребне, сказал он, ей приснились.",
+                    "company_ru": "Арн рассказал ей, как кого-то из твоего отряда занесло к курганам, прямо в огни. А костры на гребне, сказал он, ей приснились.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_arn",
+                    "you": "You killed Arn. Nobody is left to tell her she dreamt the fires.",
+                    "company": "Arn died, and your company was there. Nobody is left to tell her she dreamt the fires.",
+                    "you_ru": "Арн погиб от твоей руки. Больше некому говорить ей, что костры ей приснились.",
+                    "company_ru": "Арн погиб, и твой отряд был рядом. Больше некому говорить ей, что костры ей приснились.",
+                    "told": true
                 }
             ],
-            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her. Keeps a Potion of Animal Friendship for the ram."
+            "notes": "Keeps the Highsteads' flocks and every rumour off the ridges. Has seen goblin fires on the far ridge three nights running and wants someone to believe her. Nobody has seen them with her: she counts the sheep out loud, and whoever sits up beside her has been asleep before she was done, every time so far. They wake within a minute, cross, and look at her instead of at the ridge. An elf would stay awake. The counting is Sleep, and somebody stubborn may sit through it. She does it on purpose for a sick lamb, for anyone who asks, and at whoever comes to the fold to shout; a shake or a blow wakes them, and she says sorry. On the Blades only if they ask, or raise a hand to her or the flock. Her rule: she never stops in the middle of a count. The farmers gain by it: they sleep through the total, write down one of their own, and take the difference out of Lio's pay. Keeps a Potion of Animal Friendship for the ram."
         },
         {
             "id": "osric_hale",
@@ -2116,6 +2140,14 @@
                     "company": "Lio died, and your company was there. The sheep have not come down since.",
                     "you_ru": "Лио погиб от твоей руки. Овцы с тех пор не спускались.",
                     "company_ru": "Лио погиб, и твой отряд был рядом. Овцы с тех пор не спускались."
+                },
+                {
+                    "deed": "killed_shepherd_gwyn",
+                    "you": "You killed Gwyn. That night Arn went up and counted the fires on the ridge himself.",
+                    "company": "Gwyn died, and your company was there. That night Arn went up and counted the fires on the ridge himself.",
+                    "you_ru": "Гвин погибла от твоей руки. В ту ночь Арн сам поднялся на гребень и сосчитал костры.",
+                    "company_ru": "Гвин погибла, и твой отряд был рядом. В ту ночь Арн сам поднялся на гребень и сосчитал костры.",
+                    "told": true
                 }
             ],
             "notes": "Wants the steward's goblin bounty, two autumns unpaid. He has seen the same low fires Gwyn has, and told her she dreamt them, because a fire he reports is a fire he has to go and count. Reads tracks for anybody who asks. Wears Bracers of Archery; his arrows are in an Efficient Quiver."
@@ -2570,7 +2602,7 @@
                     "company_ru": "Савва погиб, и твой отряд был рядом. Горану ещё говорить жене, что её брата больше нет."
                 }
             ],
-            "notes": "Of the Free Host, up from beyond the Dyke to buy iron for ploughs. The seller wants a signed paper. His people swear to a thing and sign nothing, so for eight days he has had the coin and no iron. Has already sworn, twice, louder the second time. Wears Boots of the Winterlands and Gloves of Missile Snaring."
+            "notes": "Of the Free Host, up from beyond the Dyke to buy iron for ploughs. The seller wants a signed paper. His people swear to a thing and sign nothing, so for eight days he has had the coin and no iron. Has already sworn, twice, louder the second time. Wears Boots of the Winterlands and Gloves of Missile Snaring. Has seen people come in off the flats with no coat. The Host gives them one and does not ask who hid them."
         },
         {
             "id": "savva",
@@ -2790,9 +2822,17 @@
                     "company": "Dita died, and your company was there. Nobody has told him who he works for now.",
                     "you_ru": "Дита погибла от твоей руки. Никто так и не сказал ему, на кого он теперь работает.",
                     "company_ru": "Дита погибла, и твой отряд был рядом. Никто так и не сказал ему, на кого он теперь работает."
+                },
+                {
+                    "deed": "killed_magda",
+                    "you": "You killed Magda. He took his coat back, and he does not wear it.",
+                    "company": "Magda died, and your company was there. He took his coat back, and he does not wear it.",
+                    "you_ru": "Магда погибла от твоей руки. Своё пальто он забрал, но не носит.",
+                    "company_ru": "Магда погибла, и твой отряд был рядом. Своё пальто он забрал, но не носит.",
+                    "told": true
                 }
             ],
-            "notes": "The thinnest of Dita's men and the only one who can lift the anchor: Gauntlets of Ogre Power. Wants to buy them out. Rufus holds the paper on them, and the price is what he has earned so far, always. Was one of the two drovers at the river fires, and is not proud of it. Dita hung a Necklace of Adaptation on him the week after she first opened her dust with him standing next to her; he has been charged for it by the month ever since."
+            "notes": "The thinnest of Dita's men and the only one who can lift the anchor: Gauntlets of Ogre Power. Wants to buy them out. Rufus holds the paper on them, and the price is what he has earned so far, always. Was one of the two drovers at the river fires, and is not proud of it. Dita hung a Necklace of Adaptation on him the week after she first opened her dust with him standing next to her; he has been charged for it by the month ever since. His coat hangs on Magda's rail. She charmed him, he handed it in like a friend, and an hour later he knew. He would sooner be cold than ask for it."
         },
         {
             "id": "lumm",
@@ -2963,6 +3003,67 @@
                 }
             ],
             "notes": "A battle-mage of the border war. The Council forbids him fire for pay, so he does fireworks for children, for nothing, and lodges on credit. Tobin carried his books. He knows Tobin is about, and has not gone to ask after him. Has his old Wand of the War Mage +1 in the sleeve and a Gem of Brightness for the grand finish."
+        },
+        {
+            "id": "magda",
+            "name": "Magda, who minds the coats",
+            "name_ru": "Магда, которая принимает пальто",
+            "names": [
+                "Magda",
+                "Магда",
+                "Магды",
+                "Магде",
+                "Магду",
+                "Магдой"
+            ],
+            "monster": "nat20_demo::monster.coat_minder",
+            "place": "wendmouth",
+            "anchor": "fair_gate",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "cp": 18
+                }
+            },
+            "look": "A stout woman beside a long rail of coats, in a mustard polyester dress that never creases.",
+            "look_ru": "Полная женщина у длинной вешалки с пальто, в немнущемся горчичном платье из синтетики.",
+            "heard": "They say you can leave a coat with her, or a bundle, or, if you ask quietly, yourself.",
+            "heard_ru": "Говорят, ей можно сдать на хранение пальто, узел, а если попросить тихо, то и себя.",
+            "remembers": [
+                {
+                    "deed": "gave_rufus_back_his_coin",
+                    "you": "Magda heard you gave Rufus his coin back. She is keeping a hook free for your coat, in case his people come asking.",
+                    "company": "Magda heard your company gave Rufus his coin back. She is keeping a row of hooks free, in case his people come asking.",
+                    "you_ru": "Магда слышала, что Руфус получил от тебя свою монету обратно. Она держит для твоего пальто свободный крючок: вдруг его люди придут спрашивать.",
+                    "company_ru": "Магда слышала, что твой отряд вернул Руфусу его монету. Она держит для вас свободный ряд крючков: вдруг его люди придут спрашивать.",
+                    "told": true
+                },
+                {
+                    "deed": "shamed_rufus_on_his_stall",
+                    "you": "Magda heard what you asked Rufus in front of his customers. So did somebody sitting behind her coats.",
+                    "company": "Magda heard what your company asked Rufus in front of his customers. So did somebody sitting behind her coats.",
+                    "you_ru": "До Магды дошло, что Руфусу пришлось выслушать от тебя при покупателях. Дошло и до того, кто сидит у неё за вешалкой.",
+                    "company_ru": "До Магды дошло, что Руфусу пришлось выслушать от твоего отряда при покупателях. Дошло и до того, кто сидит у неё за вешалкой.",
+                    "told": true
+                },
+                {
+                    "deed": "left_bel_at_the_gate",
+                    "you": "You led your wagon away before Bel reached it. Magda saw how long Bel stood at the gate after that.",
+                    "company": "Your company led the wagon away before Bel reached it. Magda saw how long Bel stood at the gate after that.",
+                    "you_ru": "Твой фургон уехал раньше, чем Бел до него дошла. Магда видела, сколько она потом простояла у ворот.",
+                    "company_ru": "Фургон твоего отряда уехал раньше, чем Бел до него дошла. Магда видела, сколько она потом простояла у ворот.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_emil",
+                    "you": "You killed Emil. His coat is still on her rail.",
+                    "company": "Emil died, and your company was there. His coat is still on her rail.",
+                    "you_ru": "Эмиль погиб от твоей руки. Его пальто так и висит у неё на вешалке.",
+                    "company_ru": "Эмиль погиб, и твой отряд был рядом. Его пальто так и висит у неё на вешалке.",
+                    "told": true
+                }
+            ],
+            "notes": "Minds coats and bundles at the town gate, and hides people from Dita's collectors. Collectors know a man by his coat, so he leaves it with her and goes out over the flats without it. Wants one of them to send back for a coat. Nobody ever has. Debtors gain by her; whoever stood surety for them pays, and she says so if asked. Her rule: what hangs on a tag goes to whoever brings the tag. Silent Image is one more rail of coats with somebody sitting behind it; she asks people not to touch, because a hand goes through. Invisibility is for the walk out of the gate: an hour at most, and it ends when they attack, hurt anybody or cast. She can hold the rail or the walker, never both, so there is a moment with neither. Charm Person is for the collector: for an hour he is friendly to her and will not harm her, and afterwards he knows who did it. She tries it on a Blade only if the Blades come to collect. She will hide a Blade who asks, for the coat off their back. Emil's coat is on the rail: he handed it in while charmed."
         },
         {
             "id": "gaspar",
