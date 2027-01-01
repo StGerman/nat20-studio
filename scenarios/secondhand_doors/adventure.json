@@ -1,6 +1,6 @@
 {
     "$schema": "../adventure.schema.json",
-    "_comment": "Secondhand Doors' skeleton (MAP-105 in nat20-table): five text scenes that follow The Silent Mill, in the mill yard and the hills above it. Everybody is neutral until a fight names them. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'.",
+    "_comment": "Secondhand Doors' skeleton (MAP-115 in nat20-table): five text scenes that follow The Silent Mill, in the mill yard and the hills above it. Everybody is neutral until a fight names them. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'.",
     "format_version": 2,
     "id": "secondhand_doors",
     "title": "Secondhand Doors",
