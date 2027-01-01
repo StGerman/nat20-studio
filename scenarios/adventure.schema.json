@@ -281,28 +281,6 @@
             "minLength": 1,
             "maxLength": 40
           },
-          "hurt": {
-            "description": "How hurt or ill such a creature is when it is placed, as a scene creature's `hurt`: the Hit Points it has left and what is wrong with it. Never on the party's side.",
-            "type": "object",
-            "properties": {
-              "hp": {
-                "type": "integer",
-                "minimum": 1
-              },
-              "injury": {
-                "type": "string",
-                "enum": [
-                  "broken_leg",
-                  "sick"
-                ]
-              }
-            },
-            "required": [
-              "hp",
-              "injury"
-            ],
-            "additionalProperties": false
-          },
           "carries": {
             "description": "Coin and items each such creature carries, taken by loot once it falls or surrenders. Authored here, never by the DM; DM-only until looted.",
             "type": "object",
