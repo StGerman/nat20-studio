@@ -2,7 +2,7 @@
 
 The new hero's first hour, before *The Silent Mill*: the outer quay, the quay gate at Saltmouth, the Halfway inn at Midwend with the Lodger's birthday, the wagon, and the road to Wendford told. Written by Astra (two passes, 2026-12-24 and 12-25), read by Zoya and Vera, with Stas's answers folded in. The rules it follows are nat20-table `docs/design/creation-and-prologue-design.md` §6 and decision 0149.
 
-These files are a working reference: the game does not load `references/`. They are written in the text-scene format (`scenarios/README.md`, "A scene that is text") so that they can move into a pack as they are.
+The playable pack made from them is `scenarios/the_lodgers_birthday/` (MAP-58): it holds the scenes in the pack format, seated by role, with the sums, the people's pages and the companions' route notes, and it is the text the game loads. These files stay as Astra's source text, with the lines only later stories read (Hannah's return, Jessa's next time, Edna at the well). They are a working reference: the game does not load `references/`. They are written in the text-scene format (`scenarios/README.md`, "A scene that is text") so that they can move into a pack as they are.
 
 ## Files
 
@@ -34,6 +34,8 @@ Every ending pays its XP when the scene closes; a scene closed without a deed (s
 That is 300 XP from the story, level 2, before the fight's own XP. A lost yard ends the prologue early, at 100 or 200 XP: what that hero gets on the way to Wendford is not designed yet (owed to Lev).
 
 ## What a playable pack still needs
+
+Written before the pack. Done in `scenarios/the_lodgers_birthday/`: the pack itself, its people's stat blocks, the owner of the show, the route notes. Still owed: the readers of the deeds (MAP-93 and *The Way Back*), the people's `remembers` lines, Hannah's compass cell, an indoor place for the bar and the kitchen.
 
 - **Places with plans.** Done: `cork_outer_quay`, `wendmouth_quay_gate` and `halfway_yard` are in `worlds/wend/places/` with their three plans (MAP-56); `river_road` exists. The pack's scenes still owe their `anchors_used`: the dragon's three anchors (`dragon_head`, `dragon_middle`, `dragon_tail`) are listed only in a scene where the Narrator has stood the dragon up, never in the yard's first scene, because a first reader who meets "the dragon's head" on the map before the text has shown her a dragon cannot tell a cloth one from a live one (Vera, 2026-12-27). The bar and the kitchen are indoors and have no place yet: a talk there shows at `inn_door`, and the Narrator says it is indoors.
 - **People.** Done in `worlds/wend/npcs.json`, each with a look, name forms and notes, none with a `place`: Hannah, Edna, Jessa, the watchman (`quay_watchman`), the boatman; the boy (`harbourmasters_boy`) was there. Their wants, voices and what each does with a deed stay in `npcs/` here until the pack's prose holds them. Still owed with the pack: their `remembers` lines (a line that names a deed no pack writes fails the deed check), Hannah's compass cell, and the owner of the show, whose entry waits for the accepted design of the growing party. The Lodger is not a person of the world: he is a body on a bed, never a creature, and his page stays here until the pack's prose holds it.

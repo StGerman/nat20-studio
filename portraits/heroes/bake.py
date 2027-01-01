@@ -20,7 +20,7 @@ STATURE = 322                      # the tallest thing raised over a head still 
 SIDE = 6                           # white left and right of the ink
 INK = {"light": (0x47, 0x50, 0x5F), "dark": (0xB4, 0xBA, 0xC6)}   # nat20-app Theme.xcassets `ink-2`
 DARK_FILLS = ("kobold-he-", "kobold-she-")
-OWN = {"bren": "human-he-fighter"} # a character whose card names no pronouns: the figure their portrait shows
+OWN = {"bren": "human-he-fighter"} # a character with a figure by their own name (Bren's card named no pronouns then): the one their portrait shows
 
 
 def fills(alpha):

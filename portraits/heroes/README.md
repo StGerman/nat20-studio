@@ -12,7 +12,7 @@ at the quay gate.
   goes into the room above.
 - The light figure also stands in the middle of the table's round code on the Mac (nat20-app), whole, because a
   bust does not show the trade. `bren.webp` in both folders is a copy of `human-he-fighter`, the one the portrait
-  shows: Bren's card names no pronouns, so there is a figure by that name (`OWN` in `bake.py`).
+  shows: Bren's card named no pronouns when the figures were baked, so there is a figure by that name (`OWN` in `bake.py`).
 - The table picks the file from what the book holds and names both to the seat; the seat fetches
   them by the art route (`heroes/<theme>/<file>`).
 - People: `human`, `halfling`, `dwarf`, `gnome`, `elf`, `orc`, `goliath`, `dragonborn`, `tiefling`,
