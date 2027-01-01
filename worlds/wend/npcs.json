@@ -244,6 +244,63 @@
                     "company_ru": "Твой отряд оставил в живых гоблина во дворе мельницы."
                 },
                 {
+                    "deed": "bought_wenna_from_gritch",
+                    "you": "Your company paid Gritch for Wenna.",
+                    "company": "Your company paid Gritch for Wenna.",
+                    "you_ru": "Твой отряд заплатил Гритчу за Венну.",
+                    "company_ru": "Твой отряд заплатил Гритчу за Венну.",
+                    "told": true
+                },
+                {
+                    "deed": "took_wendfords_pay",
+                    "you": "Your company took pay from him for bringing Wenna home.",
+                    "company": "Your company took pay from him for bringing Wenna home.",
+                    "you_ru": "Твой отряд взял с него плату за то, что вернул Венну.",
+                    "company_ru": "Твой отряд взял с него плату за то, что вернул Венну."
+                },
+                {
+                    "deed": "gave_coin_to_bertil",
+                    "you": "Your company gave Bertil the miller money on the green.",
+                    "company": "Your company gave Bertil the miller money on the green.",
+                    "you_ru": "На площади твой отряд дал мельнику Бертилу денег.",
+                    "company_ru": "На площади твой отряд дал мельнику Бертилу денег."
+                },
+                {
+                    "deed": "left_the_pay_with_osric",
+                    "you": "Your company took nothing from him for bringing Wenna home.",
+                    "company": "Your company took nothing from him for bringing Wenna home.",
+                    "you_ru": "За то, что вернул Венну, твой отряд не взял с него ничего.",
+                    "company_ru": "За то, что вернул Венну, твой отряд не взял с него ничего."
+                },
+                {
+                    "deed": "let_snitt_go",
+                    "you": "Your company let the goblin go after he gave up.",
+                    "company": "Your company let the goblin go after he gave up.",
+                    "you_ru": "Твой отряд отпустил гоблина, который сдался.",
+                    "company_ru": "Твой отряд отпустил гоблина, который сдался."
+                },
+                {
+                    "deed": "left_snitt_to_wendford",
+                    "you": "Your company left it to Wendford to decide about the goblin who gave up.",
+                    "company": "Your company left it to Wendford to decide about the goblin who gave up.",
+                    "you_ru": "Что делать со сдавшимся гоблином, твой отряд оставил решать Вендфорду.",
+                    "company_ru": "Что делать со сдавшимся гоблином, твой отряд оставил решать Вендфорду."
+                },
+                {
+                    "deed": "killed_snitt_after_he_yielded",
+                    "you": "Your company killed the goblin after he gave up.",
+                    "company": "Your company killed the goblin after he gave up.",
+                    "you_ru": "Твой отряд убил гоблина после того, как тот сдался.",
+                    "company_ru": "Твой отряд убил гоблина после того, как тот сдался."
+                },
+                {
+                    "deed": "settled_snitt_their_own_way",
+                    "you": "Your company kept the goblin who gave up, and did not hand him over to Wendford.",
+                    "company": "Your company kept the goblin who gave up, and did not hand him over to Wendford.",
+                    "you_ru": "Сдавшегося гоблина твой отряд оставил при себе и Вендфорду не отдал.",
+                    "company_ru": "Сдавшегося гоблина твой отряд оставил при себе и Вендфорду не отдал."
+                },
+                {
                     "deed": "named_self_for_the_goblin",
                     "you": "He put the goblin's notch against your name.",
                     "company": "He put the goblin's notch against one of your company.",
@@ -1407,6 +1464,22 @@
                     "company": "Your company brought her up out of the mill cellar.",
                     "you_ru": "Из мельничного подвала её вывела твоя рука.",
                     "company_ru": "Твой отряд вывел её из мельничного подвала."
+                },
+                {
+                    "deed": "fought_gritch_for_wenna",
+                    "you": "Your company fought Gritch in the cellar.",
+                    "company": "Your company fought Gritch in the cellar.",
+                    "you_ru": "Твой отряд дрался с Гритчем в подвале.",
+                    "company_ru": "Твой отряд дрался с Гритчем в подвале.",
+                    "told": true
+                },
+                {
+                    "deed": "bought_wenna_from_gritch",
+                    "you": "Your company paid Gritch for her.",
+                    "company": "Your company paid Gritch for her.",
+                    "you_ru": "Твой отряд заплатил за неё Гритчу.",
+                    "company_ru": "Твой отряд заплатил за неё Гритчу.",
+                    "told": true
                 },
                 {
                     "deed": "gave_osric_no_name",

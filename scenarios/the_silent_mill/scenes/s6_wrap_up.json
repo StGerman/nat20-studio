@@ -122,5 +122,42 @@
     ],
     "on_load": [
         "wenna_saved"
+    ],
+    "endings": [
+        {
+            "id": "killed_snitt_after_he_yielded",
+            "xp": 50,
+            "remember": "killed_snitt_after_he_yielded"
+        },
+        {
+            "id": "left_snitt_to_wendford",
+            "xp": 50,
+            "remember": "left_snitt_to_wendford"
+        },
+        {
+            "id": "let_snitt_go",
+            "xp": 50,
+            "remember": "let_snitt_go"
+        },
+        {
+            "id": "settled_snitt_their_own_way",
+            "xp": 50,
+            "remember": "settled_snitt_their_own_way"
+        },
+        {
+            "id": "gave_coin_to_bertil",
+            "xp": 50,
+            "remember": "gave_coin_to_bertil"
+        },
+        {
+            "id": "took_wendfords_pay",
+            "xp": 50,
+            "remember": "took_wendfords_pay"
+        },
+        {
+            "id": "left_the_pay_with_osric",
+            "xp": 50,
+            "remember": "left_the_pay_with_osric"
+        }
     ]
 }

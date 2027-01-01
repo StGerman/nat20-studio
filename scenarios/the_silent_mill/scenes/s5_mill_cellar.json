@@ -194,7 +194,22 @@
                 "wolf_5",
                 "rat_1",
                 "rat_2"
+            ],
+            "on_end": [
+                {
+                    "when": {
+                        "kind": "won"
+                    },
+                    "remember": "fought_gritch_for_wenna"
+                }
             ]
+        }
+    ],
+    "endings": [
+        {
+            "id": "bought_wenna_from_gritch",
+            "xp": 50,
+            "remember": "bought_wenna_from_gritch"
         }
     ],
     "spawns": [

@@ -33,3 +33,21 @@
 - Only after an actual transfer of forty from the chest, the purse comes back to the porch empty. Nell, the reeve's niece, has been chalking the coins on her slate as he counts them out; she wipes the slate with her sleeve and holds it up to him, empty. Osric: "Go home, Nell." Nothing more is said about it, by her or by him; never say a sum, and never tie it to anything she does later.
 - The hook: Wenna repeats what she heard at the mill: "His goblins said a name, the Hollow King. Gritch hit the one who did." Pause for a witness. If the name connects to something a character said earlier, let a listener act on the connection. A sceptic can ask where the speaker heard it even while doubting their story. Keep the question with that speaker. If nobody made the connection, move on. Then an old shepherd says the barrows in the Hollin Hills have been lit at night all autumn. Leave it there.
 - The scene ends, and the quest with it, when pay is settled or declined and any question raised about the goblin has an answer. The closing line says what the party carries out: the pay in one hand, shared or left with Osric; the prisoner's fate as it stands (left at the mill, tied or not, set free, or here on the green), who tied him and who carries his blade when the story shows it, and, with `promised_snitt_his_freedom`, the word he was given and who gave it, as remembered; the Hollow King's name; if the party bought Wenna from Gritch and never fought him, Wendford's grain in the hills and Gritch alive with it. It stops at nightfall, before any morning the party has planned: that morning belongs to the next quest. There is no exit.
+
+**The ways out**
+
+Call `end_scene` at the close, after the last coin has moved and before the closing line: first one from the goblin's list if one holds, then one from the purse's. Two calls at most.
+
+The goblin, only if he gave up in the yard (`snitt_yielded`) and the green has seen or been told what became of him:
+
+- `killed_snitt_after_he_yielded`: he is dead by the company's hand or at its word, after his surrender was taken.
+- `left_snitt_to_wendford`: by the company's last word he is Wendford's to deal with: handed over here, or left tied at the mill for the village to fetch.
+- `let_snitt_go`: by the company's last word or act he is free: let go at the mill or here, or left there with no knot on him and not handed to Wendford since.
+- `settled_snitt_their_own_way`: the company has decided about him, and none of the three says it truly: he leaves with them, or waits for a plan of theirs in the morning.
+- If the green knows nothing of him, the question got no answer, or he slipped the knot or died by another's hand, call none.
+
+The purse, one if it holds; none if coin left Osric any way but his own `give`:
+
+- `gave_coin_to_bertil`: a `give` put coin from one of the company into Bertil's hand in this scene, whatever happened to the purse.
+- `took_wendfords_pay`: Osric's `give` of the pay went through, the company kept it, and no coin went to Bertil in this scene.
+- `left_the_pay_with_osric`: the company has none of the pay, refused in Scene 1 or here, or given back, and no coin went to Bertil in this scene.
