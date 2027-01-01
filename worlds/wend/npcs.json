@@ -2446,9 +2446,70 @@
                     "you_ru": "Ты спрашиваешь старосту про гоблина, который сдался. Ответа ждёт и она.",
                     "company_ru": "Твой отряд спросил старосту про гоблина, который сдался. Ответа ждёт и она.",
                     "told": true
+                },
+                {
+                    "deed": "killed_lukas",
+                    "you": "You killed Lukas. Pia sweeps the shrine now, and she sweeps it like a barracks.",
+                    "company": "Lukas died, and your company was there. Pia sweeps the shrine now, and she sweeps it like a barracks.",
+                    "you_ru": "Лукас погиб от твоей руки. Святилище теперь метёт Пия, и метёт, как казарму.",
+                    "company_ru": "Лукас погиб, и твой отряд был рядом. Святилище теперь метёт Пия, и метёт, как казарму.",
+                    "told": true
                 }
             ],
             "notes": "Embra's soup, by the well, for whoever comes. Was a soldier and still ladles like one. She can water the pot for ever, out of a Decanter of Endless Water, and has never found a way to thicken it. Keeps one Bead of Nourishment for whoever cannot wait. Heals what she can. If somebody hits a guest of hers, the ladle comes down with the light behind it."
+        },
+        {
+            "id": "lukas",
+            "name": "Lukas, who sweeps the shrine",
+            "name_ru": "Лукас, который метёт святилище",
+            "names": [
+                "Lukas",
+                "Лукас",
+                "Лукаса",
+                "Лукасу",
+                "Лукасом",
+                "Лукасе"
+            ],
+            "monster": "priest_acolyte",
+            "place": "wendford",
+            "anchor": "the_well",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "cp": 9
+                }
+            },
+            "look": "A gangling lad in grey with a broom, his corduroy flares wet to the knee.",
+            "look_ru": "Нескладный парень в сером, с метлой; вельветовые клёши мокрые до колен.",
+            "heard": "They say that while he stands next to you nobody in Wendford can hit you. For a minute, no more.",
+            "heard_ru": "Говорят, пока он стоит рядом, в Вендфорде тебя никто не ударит. Минуту, не больше.",
+            "remembers": [
+                {
+                    "deed": "killed_col",
+                    "you": "You killed Col. Lukas walked out to the bridge with a spade.",
+                    "company": "Col died, and your company was there. Lukas walked out to the bridge with a spade.",
+                    "you_ru": "Кол погиб от твоей руки. Лукас взял лопату и ушёл к мосту.",
+                    "company_ru": "Кол погиб, и твой отряд был рядом. Лукас взял лопату и ушёл к мосту.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_dunn",
+                    "you": "You killed Dunn. Lukas dug the grave by the bridge, and it had to be a big one.",
+                    "company": "Dunn died, and your company was there. Lukas dug the grave by the bridge, and it had to be a big one.",
+                    "you_ru": "Данн погиб от твоей руки. Могилу у моста копал Лукас, и вышла она большая.",
+                    "company_ru": "Данн погиб, и твой отряд был рядом. Могилу у моста копал Лукас, и вышла она большая.",
+                    "told": true
+                },
+                {
+                    "deed": "left_col_in_the_stocks",
+                    "you": "You left Col in the stocks. Lukas had already used his minute that day.",
+                    "company": "Your company left Col in the stocks. Lukas had already used his minute that day.",
+                    "you_ru": "Кол так и остался в колодках, помощи от тебя не было. Свою минуту Лукас в тот день уже потратил.",
+                    "company_ru": "Кол так и остался в колодках, твой отряд ему не помог. Свою минуту Лукас в тот день уже потратил.",
+                    "told": true
+                }
+            ],
+            "notes": "Seventeen, keeper of Embra's shrine at Wendford; fetches his water at the well. Has one minute of mercy a day, and forty households with opinions about it. Wants somebody else to choose, for once. The first who asks gains; whoever comes second pays. His rule: the first who asks gets it, and he does not look who is behind them. Sanctuary is for the stocks: he stands beside them and for a minute most of the turnips land elsewhere. It ends at once if the one he shields hits back. A Bless or a Healing Word spends the same one a day. Pia feeds him and would like him to stand up straighter."
         },
         {
             "id": "zeyna",
@@ -2642,9 +2703,17 @@
                     "company": "Goran died, and your company was there. Savva said his name out loud, once.",
                     "you_ru": "Горан погиб от твоей руки. Савва один раз произнёс его имя вслух.",
                     "company_ru": "Горан погиб, и твой отряд был рядом. Савва один раз произнёс его имя вслух."
+                },
+                {
+                    "deed": "killed_mona",
+                    "you": "You killed Mona. Savva still brings the axe in the morning, and stands there.",
+                    "company": "Mona died, and your company was there. Savva still brings the axe in the morning, and stands there.",
+                    "you_ru": "Мона погибла от твоей руки. Савва по утрам всё так же приносит топор и стоит с ним.",
+                    "company_ru": "Мона погибла, и твой отряд был рядом. Савва по утрам всё так же приносит топор и стоит с ним.",
+                    "told": true
                 }
             ],
-            "notes": "Goran's wife's brother. A berserker, sworn to her not to raise his voice in the lord's country. Only she can release him, and she is beyond the Dyke, so he whispers: to horses, to Goran, in an argument. If he is ever made to shout, he is sorry before it is over. Keeps a Stone of Good Luck in his cheek, against talking."
+            "notes": "Goran's wife's brother. A berserker, sworn to her not to raise his voice in the lord's country. Only she can release him, and she is beyond the Dyke, so he whispers: to horses, to Goran, in an argument. If he is ever made to shout, he is sorry before it is over. Keeps a Stone of Good Luck in his cheek, against talking. The carters at the halt pay him to fell Mona's willow. He goes with the axe every morning and carries her water till night, and cannot say why he was not angry."
         },
         {
             "id": "paula",
@@ -2692,6 +2761,54 @@
                 }
             ],
             "notes": "Signed the notary's paper without reading it. From first snow she holds his candle, every night, for as long as he writes. One clause lets her pass this on to anyone who hears the paper read to the end. She says so first, being honest, and nobody stays that long. The paper gave her what it promised: a bolt that never misses by much, a curse, and fire for whoever hurts her. Wears an Amulet of Proof against Detection and Location; he finds her anyway. The Pearl of Power was the advance."
+        },
+        {
+            "id": "mona",
+            "name": "Mona, under the willow",
+            "name_ru": "Мона, которая живёт под ивой",
+            "names": [
+                "Mona",
+                "Мона",
+                "Моны",
+                "Моне",
+                "Мону",
+                "Моной"
+            ],
+            "monster": "dryad",
+            "place": "midwend",
+            "anchor": "behind",
+            "attitude": "indifferent",
+            "look": "A thin woman the colour of bark, her hair wound on plastic curlers with the last yellow leaves caught in it.",
+            "look_ru": "Худая женщина цвета коры; волосы накручены на пластмассовые бигуди, в них последние жёлтые листья.",
+            "heard": "They say a man came to cut down the willow and stayed to carry water.",
+            "heard_ru": "Говорят, человек пришёл рубить иву, а остался носить воду.",
+            "remembers": [
+                {
+                    "deed": "let_the_yellow_wagon_pass",
+                    "you": "You pulled onto the verge for a wagon with yellow wheels. Your rut is still there, under one of the willows.",
+                    "company": "Your company pulled onto the verge for a wagon with yellow wheels. Your rut is still there, under one of the willows.",
+                    "you_ru": "Фургону с жёлтыми колёсами досталась вся дорога, а тебе обочина. Под одной из ив до сих пор видна твоя колея.",
+                    "company_ru": "Фургону с жёлтыми колёсами досталась вся дорога, а твоему отряду обочина. Под одной из ив до сих пор видна твоя колея.",
+                    "told": true
+                },
+                {
+                    "deed": "searched_the_roadfolk_cart",
+                    "you": "A willow saw you turn out the roadfolk's cart for a sack. It saw who took the sack, too. Nobody asked it.",
+                    "company": "A willow saw your company turn out the roadfolk's cart for a sack. It saw who took the sack, too. Nobody asked it.",
+                    "you_ru": "Ива видела, как из-за мешка перетряхнули всю повозку дорожного люда. Это была твоя затея. Кто взял мешок, ива тоже видела. Её никто не спросил.",
+                    "company_ru": "Ива видела, как твой отряд из-за мешка перетряхнул всю повозку дорожного люда. Кто взял мешок, ива тоже видела. Её никто не спросил.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_savva",
+                    "you": "You killed Savva. Nobody has come with the axe since.",
+                    "company": "Savva died, and your company was there. Nobody has come with the axe since.",
+                    "you_ru": "Савва погиб от твоей руки. С топором с тех пор никто не приходил.",
+                    "company_ru": "Савва погиб, и твой отряд был рядом. С топором с тех пор никто не приходил.",
+                    "told": true
+                }
+            ],
+            "notes": "Lives under the old willow at the halt. Its roots hold the river bank and break the road. Wants the road moved three yards. The bank gains by her; the carters' axles pay, and so does Savva: the carters pay him to fell the tree, every morning he comes with the axe, and she charms him for the day and he carries her water. In the morning she gives him his temper back and says sorry. Her rule: only whoever lifts an axe, one a day; never a Blade. Tow horses stop by her and will not pull (Animal Friendship), and carters ask her for tomorrow's weather (Druidcraft). What a willow on this road sees, she hears: if a Blade asks who took the sack, two drovers did. People call her the woman under the willow; nobody at the halt has a grander word for her."
         },
         {
             "id": "dita",
@@ -2869,6 +2986,59 @@
             "notes": "A Dretch that digs out the harbour for slops, and wants them on time. The mud it digs today is the mud it dug yesterday, and it has started to recognise some of it. The boatmen's guild gains: it bills the town for ten men, and while the big ships cannot come in, it lives off the lighters. Has a Potion of Water Breathing it was told not to drink and a Rope of Climbing it is fond of. Lumm counts as a person."
         },
         {
+            "id": "ursula",
+            "name": "Ursula, who keeps the temple",
+            "name_ru": "Урсула из храма",
+            "names": [
+                "Ursula",
+                "Урсула",
+                "Урсулы",
+                "Урсуле",
+                "Урсулу",
+                "Урсулой"
+            ],
+            "monster": "priest",
+            "place": "wendmouth",
+            "anchor": "the_quay",
+            "attitude": "friendly",
+            "carries": {
+                "coins": {
+                    "cp": 60
+                }
+            },
+            "look": "A big woman in temple grey, one foam shoulder pad slipped down her sleeve, a towel over her arm.",
+            "look_ru": "Крупная женщина в храмовом сером; одно поролоновое плечико съехало в рукав, через руку полотенце.",
+            "heard": "They say no one has ever died of fever in the lord's prison.",
+            "heard_ru": "Говорят, в господской тюрьме от горячки ещё никто не умирал.",
+            "remembers": [
+                {
+                    "deed": "stood_with_agna",
+                    "you": "You stood in the shallows with a pilgrim. Ursula had brought one towel.",
+                    "company": "One of your company stood in the shallows with a pilgrim. Ursula had brought one towel.",
+                    "you_ru": "Вы с паломницей стояли на мелководье вдвоём. Полотенце Урсула принесла одно.",
+                    "company_ru": "Кто-то из твоего отряда стоял на мелководье с паломницей. Полотенце Урсула принесла одно.",
+                    "told": true
+                },
+                {
+                    "deed": "gave_agna_coin",
+                    "you": "You gave a pilgrim coin for the road home. The first beggar she met has it now, and he told Ursula.",
+                    "company": "Your company gave a pilgrim coin for the road home. The first beggar she met has it now, and he told Ursula.",
+                    "you_ru": "Паломнице достались от тебя деньги на дорогу домой. Она отдала их первому же нищему, он и рассказал Урсуле.",
+                    "company_ru": "Твой отряд дал паломнице денег на дорогу домой. Она отдала их первому же нищему, он и рассказал Урсуле.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_harbourmasters_boy",
+                    "you": "You killed the harbourmaster's boy. They brought him up to Saltmouth by boat, and Ursula washed him.",
+                    "company": "The harbourmaster's boy died, and your company was there. They brought him up to Saltmouth by boat, and Ursula washed him.",
+                    "you_ru": "Мальчик от капитана порта погиб от твоей руки. В Солтмут его привезли на лодке, и обмывала его Урсула.",
+                    "company_ru": "Мальчик от капитана порта погиб, и твой отряд был рядом. В Солтмут его привезли на лодке, и обмывала его Урсула.",
+                    "told": true
+                }
+            ],
+            "notes": "Embra's priest at Saltmouth. Meets the pilgrims at the water with a towel. The lord's prison, the Larder, will not hang a sick man, so it sends a cart for her, and the cart is always on time. Wants to be late once. The Larder gains by her; the man she makes well pays. Her rule: she heals whoever is put in front of her and never asks what for. Lesser Restoration is for the fever, Healing Word crosses a yard without her breaking step, Bless is for the bearers, all three out of the same few a day. Sister Agna has written to her of the walk."
+        },
+        {
             "id": "ines",
             "name": "Lady Ines",
             "name_ru": "госпожа Инес",
@@ -2914,9 +3084,17 @@
                     "company": "Vitt died, and your company was there. She still asks her sleeve for advice.",
                     "you_ru": "Витт погиб от твоей руки. Она до сих пор спрашивает совета у рукава.",
                     "company_ru": "Витт погиб, и твой отряд был рядом. Она до сих пор спрашивает совета у рукава."
+                },
+                {
+                    "deed": "killed_simon",
+                    "you": "You killed Simon. Ines wants to know if she may have her parlour back.",
+                    "company": "Simon died, and your company was there. Ines wants to know if she may have her parlour back.",
+                    "you_ru": "Симон погиб от твоей руки. Инес спрашивает, можно ли ей теперь вернуться в свою гостиную.",
+                    "company_ru": "Симон погиб, и твой отряд был рядом. Инес спрашивает, можно ли ей теперь вернуться в свою гостиную.",
+                    "told": true
                 }
             ],
-            "notes": "Selling the last of the family spoons. Wants the crest paid for; buyers pay for the silver. Introduces the thing in her sleeve as the family pug and does what it advises. Wears a Brooch of Shielding and a Cloak of Protection, and would sell neither: they are what is left of not being hurt."
+            "notes": "Selling the last of the family spoons. Wants the crest paid for; buyers pay for the silver. Introduces the thing in her sleeve as the family pug and does what it advises. Wears a Brooch of Shielding and a Cloak of Protection, and would sell neither: they are what is left of not being hurt. Had rooms in the town until Simon sat down in her parlour."
         },
         {
             "id": "vitt",
@@ -3064,6 +3242,59 @@
                 }
             ],
             "notes": "Minds coats and bundles at the town gate, and hides people from Dita's collectors. Collectors know a man by his coat, so he leaves it with her and goes out over the flats without it. Wants one of them to send back for a coat. Nobody ever has. Debtors gain by her; whoever stood surety for them pays, and she says so if asked. Her rule: what hangs on a tag goes to whoever brings the tag. Silent Image is one more rail of coats with somebody sitting behind it; she asks people not to touch, because a hand goes through. Invisibility is for the walk out of the gate: an hour at most, and it ends when they attack, hurt anybody or cast. She can hold the rail or the walker, never both, so there is a moment with neither. Charm Person is for the collector: for an hour he is friendly to her and will not harm her, and afterwards he knows who did it. She tries it on a Blade only if the Blades come to collect. She will hide a Blade who asks, for the coat off their back. Emil's coat is on the rail: he handed it in while charmed."
+        },
+        {
+            "id": "simon",
+            "name": "Simon, who empties rooms",
+            "name_ru": "Симон, который освобождает комнаты",
+            "names": [
+                "Simon",
+                "Симон",
+                "Симона",
+                "Симону",
+                "Симоном",
+                "Симоне"
+            ],
+            "monster": "nat20_demo::monster.room_emptier",
+            "place": "wendmouth",
+            "anchor": "fair_gate",
+            "attitude": "indifferent",
+            "carries": {
+                "coins": {
+                    "cp": 140
+                }
+            },
+            "look": "A neat man with a quiet voice, in felt slippers tied on over his boots.",
+            "look_ru": "Аккуратный человек с тихим голосом; поверх сапог войлочные тапки на завязках.",
+            "heard": "They say nobody is thrown out of a room in Saltmouth. He comes and sits down, and they leave.",
+            "heard_ru": "Говорят, из комнат в Солтмуте никого не выгоняют. Он приходит, садится, и люди уходят сами.",
+            "remembers": [
+                {
+                    "deed": "waited_at_the_fair_gate",
+                    "you": "You queued at the gate for a pitch. Simon could have emptied you a pitch. Nobody asked him.",
+                    "company": "Your company queued at the gate for a pitch. Simon could have emptied you a pitch. Nobody asked him.",
+                    "you_ru": "За место на ярмарке тебе пришлось стоять в очереди у ворот. Симон мог бы освободить его сразу. Его никто не просил.",
+                    "company_ru": "За место на ярмарке твой отряд стоял в очереди у ворот. Симон мог бы освободить его сразу. Его никто не просил.",
+                    "told": true
+                },
+                {
+                    "deed": "warden_threw_out_the_bruisers",
+                    "you": "You went to the warden, and two of Dita's men were put out of the fair. Simon heard it all the way from the gate. He finds that noisy.",
+                    "company": "Your company went to the warden, and two of Dita's men were put out of the fair. Simon heard it all the way from the gate. He finds that noisy.",
+                    "you_ru": "По твоему слову смотритель выставил с ярмарки двоих людей Диты. Симону было слышно от самых ворот. Он считает, что вышло шумно.",
+                    "company_ru": "По слову твоего отряда смотритель выставил с ярмарки двоих людей Диты. Симону было слышно от самых ворот. Он считает, что вышло шумно.",
+                    "told": true
+                },
+                {
+                    "deed": "killed_ursula",
+                    "you": "You killed Ursula. Simon has been asked to see to her rooms.",
+                    "company": "Ursula died, and your company was there. Simon has been asked to see to her rooms.",
+                    "you_ru": "Урсула погибла от твоей руки. Освободить её комнаты позвали Симона.",
+                    "company_ru": "Урсула погибла, и твой отряд был рядом. Освободить её комнаты позвали Симона.",
+                    "told": true
+                }
+            ],
+            "notes": "Landlords send him. A room left on your own feet counts as given up, with what is in it. Wants a room: no landlord in Saltmouth will let him one. The landlord gains by him, the lodger pays. He says nobody is beaten out with clubs any more, and he is right. Mostly he sits down and they go. The whisper (Dissonant Whispers) is for big men who stay: it hurts, and it can kill. His rule: he whispers to nobody old, sick or young. An old lodger once got up and did not reach the stairs. Sat in Lady Ines's parlour once, and she left. Some of those he empties out go to Magda."
         },
         {
             "id": "gaspar",
