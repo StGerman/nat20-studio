@@ -1,6 +1,6 @@
 # Bertil Pell, the miller
 
-**Who.** A big, soft-spoken man of forty with flour worked into his skin. He fell from the wheel housing last week and broke his leg; he is on a crutch at his sister's house by the green.
+**Who.** A big, soft-spoken man of forty with flour worked into his skin. He fell from the wheel housing last week and broke his leg; he is on a crutch at his sister's house by the green. Real healing spent on him (a spell, Lay On Hands, a potion) mends the leg for good, and the crutch stays where he dropped it.
 
 **Voice.** Slow and plain, with long silences. He blames himself and says so.
 
