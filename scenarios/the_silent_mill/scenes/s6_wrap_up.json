@@ -162,6 +162,9 @@
             "id": "left_the_pay_with_osric",
             "xp": 50,
             "remember": "left_the_pay_with_osric"
-        }
+        },
+        { "id": "promised_gritch_his_freedom", "xp": 50, "remember": "promised_gritch_his_freedom" },
+        { "id": "left_gritch_bound", "xp": 50, "remember": "left_gritch_bound" },
+        { "id": "let_gritch_go", "xp": 50, "remember": "let_gritch_go" }
     ]
 }

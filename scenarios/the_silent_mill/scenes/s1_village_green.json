@@ -181,5 +181,8 @@
                 }
             ]
         }
+    ],
+    "endings": [
+        { "id": "turned_the_mill_down", "xp": 50, "remember": "turned_the_mill_down" }
     ]
 }

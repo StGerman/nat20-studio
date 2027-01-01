@@ -1,0 +1,220 @@
+{
+    "$schema": "../adventure.schema.json",
+    "_comment": "Secondhand Doors' skeleton (MAP-105 in nat20-table): five text scenes that follow The Silent Mill, in the mill yard and the hills above it. Everybody is neutral until a fight names them. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'.",
+    "format_version": 2,
+    "id": "secondhand_doors",
+    "title": "Secondhand Doors",
+    "title_ru": "Подержанные двери",
+    "licence": "CC-BY-NC-4.0",
+    "credit": "nat20-table contributors",
+    "prose": [
+        "prose/adventure.md"
+    ],
+    "lore": [
+        "../../lore/the_wend_valley.md"
+    ],
+    "site": {
+        "map": "wend",
+        "place": "peat_hollow"
+    },
+    "npcs": [
+        {
+            "id": "mott",
+            "person": "mott",
+            "prose": "prose/npcs/mott.md",
+            "stat_block": "mott"
+        },
+        {
+            "id": "pim",
+            "person": "pim",
+            "prose": "prose/npcs/pim.md",
+            "stat_block": "pim"
+        },
+        {
+            "id": "ebba",
+            "person": "ebba",
+            "prose": "prose/npcs/ebba.md",
+            "stat_block": "ebba"
+        },
+        {
+            "id": "della",
+            "person": "della",
+            "prose": "prose/npcs/della.md",
+            "stat_block": "della"
+        },
+        {
+            "id": "wenna_thorne",
+            "person": "wenna_thorne",
+            "prose": "prose/npcs/wenna_thorne.md",
+            "stat_block": "wenna_thorne"
+        },
+        {
+            "id": "osric_hale",
+            "person": "osric_hale",
+            "prose": "prose/npcs/osric_hale.md",
+            "stat_block": "osric_hale"
+        },
+        {
+            "id": "gritch",
+            "person": "gritch",
+            "prose": "prose/npcs/gritch.md",
+            "stat_block": "gritch"
+        },
+        {
+            "id": "snitt",
+            "person": "snitt",
+            "prose": "prose/npcs/snitt.md",
+            "stat_block": "snitt"
+        }
+    ],
+    "glossary_ru": {
+        "the Nettle Tooth": "Крапивный Зуб",
+        "race door": "дверь водовода",
+        "mill race": "мельничный водовод",
+        "hinge": "петля",
+        "the stick": "палка с зарубками",
+        "the bar": "лом с зубьями",
+        "crowbar": "лом",
+        "the cut": "срез",
+        "peat": "торф",
+        "sledge": "сани",
+        "groove": "жёлоб",
+        "the frame": "рама",
+        "the drain": "водосток",
+        "knocker": "дверной молоток",
+        "the watch": "ночная вахта",
+        "the gate": "затвор",
+        "gate stone": "камень-затвор",
+        "notch": "паз",
+        "chalk stroke": "меловая черта",
+        "the dry hour": "сухой час",
+        "dry step": "сухая ступенька"
+    },
+    "glyphs": {
+        "_comment": "Turn-order glyphs for the human's panel (AGT-67).",
+        "bren": "🪖",
+        "torva": "🪓",
+        "kit": "🖋️",
+        "ilsa": "🔮",
+        "Mott": "🚪",
+        "Pim": "🔔",
+        "Ebba": "👑",
+        "Della": "🪵",
+        "Gritch": "👹",
+        "Snitt": "👝",
+        "Goblin": "👺",
+        "Wolf": "🐺",
+        "Grick": "🪱"
+    },
+    "stat_blocks": [
+        {
+            "id": "mott",
+            "monster": "goblin_boss",
+            "side": "neutral",
+            "name": "Mott",
+            "carries": {
+                "coins": {
+                    "gp": 6
+                },
+                "items": [
+                    {
+                        "item": "crowbar",
+                        "quantity": 1
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pim",
+            "monster": "goblin_minion",
+            "side": "neutral",
+            "name": "Pim",
+            "carries": {
+                "coins": {
+                    "gp": 2
+                }
+            }
+        },
+        {
+            "id": "ebba",
+            "monster": "goblin_minion",
+            "side": "neutral",
+            "name": "Ebba"
+        },
+        {
+            "id": "della",
+            "monster": "scout",
+            "side": "neutral",
+            "name": "Della",
+            "carries": {
+                "coins": {
+                    "gp": 12
+                }
+            }
+        },
+        {
+            "id": "wenna_thorne",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Wenna"
+        },
+        {
+            "id": "osric_hale",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Osric",
+            "carries": {
+                "coins": {
+                    "gp": 2
+                }
+            }
+        },
+        {
+            "id": "gritch",
+            "monster": "goblin_boss",
+            "side": "neutral",
+            "name": "Gritch"
+        },
+        {
+            "id": "snitt",
+            "monster": "goblin_warrior",
+            "side": "neutral",
+            "name": "Snitt"
+        },
+        {
+            "id": "goblin_warrior",
+            "monster": "goblin_warrior",
+            "side": "neutral",
+            "name": "Goblin"
+        },
+        {
+            "id": "wolf",
+            "monster": "wolf",
+            "side": "neutral",
+            "name": "Wolf"
+        },
+        {
+            "id": "grick",
+            "monster": "grick",
+            "side": "neutral",
+            "name": "Grick"
+        }
+    ],
+    "scenes": [
+        {
+            "id": "sd1_the_blue_door"
+        },
+        {
+            "id": "sd2_the_peat_stair"
+        },
+        {
+            "id": "sd3_the_hollow"
+        },
+        {
+            "id": "sd4_the_dry_hour"
+        },
+        {
+            "id": "sd5_the_gate"
+        }
+    ]
+}

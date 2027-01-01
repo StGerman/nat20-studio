@@ -1,0 +1,159 @@
+{
+    "_comment": "A place of Secondhand Doors. The three plans are drawn by a script of ours from these anchors, no picture model; a model of the place replaces them (nat20-table MAP-105).",
+    "id": "peat_stair",
+    "in": "peat_hollow",
+    "name": "The peat stair",
+    "name_ru": "Торфяная лестница",
+    "ground": "open",
+    "look": "Old stone slabs laid as steps up a steep wet hillside, a black stream down one side and a polished stone groove down the other; halfway up there's a landing, and above it a raw black bank.",
+    "look_ru": "Старые каменные плиты, уложенные ступенями вверх по крутому мокрому склону; с одной стороны чёрный ручей, с другой гладкий каменный жёлоб. На полпути площадка, над ней чёрный срез торфа.",
+    "anchors": [
+        {
+            "id": "stair_foot",
+            "name": "the foot of the stair",
+            "name_ru": "подножие лестницы",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 0.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "mill_yard"
+        },
+        {
+            "id": "west_burn",
+            "name": "the black stream",
+            "name_ru": "чёрный ручей",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -14.0,
+                "y_ft": 30.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "sledge_groove",
+            "name": "the polished groove",
+            "name_ru": "гладкий жёлоб",
+            "kind": "prop",
+            "position_ft": {
+                "x_ft": 11.0,
+                "y_ft": 35.0,
+                "z_ft": 0.0
+            },
+            "footprint_ft": [
+                [
+                    9.0,
+                    -2.0
+                ],
+                [
+                    13.0,
+                    -2.0
+                ],
+                [
+                    13.0,
+                    72.0
+                ],
+                [
+                    9.0,
+                    72.0
+                ]
+            ],
+            "solid": false,
+            "cover": "half",
+            "height_ft": 2.0
+        },
+        {
+            "id": "loose_step",
+            "name": "the loose step",
+            "name_ru": "шаткая ступень",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 25.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "carved_slab",
+            "name": "the carved slab on the landing",
+            "name_ru": "резная плита на площадке",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 48.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "hauling_track",
+            "name": "the hauling track",
+            "name_ru": "волок",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": 26.0,
+                "y_ft": 48.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "the_cut",
+            "name": "the cut in the peat",
+            "name_ru": "торфяной срез",
+            "kind": "landmark",
+            "position_ft": {
+                "x_ft": -18.0,
+                "y_ft": 64.0,
+                "z_ft": 0.0
+            }
+        },
+        {
+            "id": "stair_head",
+            "name": "the head of the stair",
+            "name_ru": "верх лестницы",
+            "kind": "edge",
+            "position_ft": {
+                "x_ft": 0.0,
+                "y_ft": 82.0,
+                "z_ft": 0.0
+            },
+            "leads_to": "goblin_hollow"
+        }
+    ],
+    "pictures": [],
+    "plans": [
+        {
+            "file": "peat-stair-day-light.jpg",
+            "time": "day",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -69.0,
+                "east_ft": 69.0,
+                "south_ft": -11.5,
+                "north_ft": 92.0
+            }
+        },
+        {
+            "file": "peat-stair-day-dark.jpg",
+            "time": "day",
+            "theme": "dark",
+            "frame_ft": {
+                "west_ft": -69.0,
+                "east_ft": 69.0,
+                "south_ft": -11.5,
+                "north_ft": 92.0
+            }
+        },
+        {
+            "file": "peat-stair-night-light.jpg",
+            "time": "night",
+            "theme": "light",
+            "frame_ft": {
+                "west_ft": -69.0,
+                "east_ft": 69.0,
+                "south_ft": -11.5,
+                "north_ft": 92.0
+            }
+        }
+    ]
+}
