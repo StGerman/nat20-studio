@@ -128,7 +128,12 @@
             "id": "pim",
             "monster": "goblin_minion",
             "side": "neutral",
-            "name": "Pim"
+            "name": "Pim",
+            "carries": {
+                "coins": {
+                    "gp": 2
+                }
+            }
         },
         {
             "id": "ebba",

@@ -3951,10 +3951,10 @@
                 },
                 {
                     "deed": "let_the_doors_run",
-                    "you": "A whole street of doors went past her, and you let them go.",
-                    "company": "A whole street of doors went past her, and your company let them go.",
-                    "you_ru": "Мимо неё уплыла целая улица дверей, и решение было за тобой.",
-                    "company_ru": "Мимо неё уплыла целая улица дверей: твой отряд их отпустил."
+                    "you": "A whole street of doors went past her and down the hill, and you were there.",
+                    "company": "A whole street of doors went past her and down the hill, and your company was there.",
+                    "you_ru": "Мимо неё под гору уплыла целая улица дверей, и было это при тебе.",
+                    "company_ru": "Мимо неё под гору уплыла целая улица дверей, и было это при твоём отряде."
                 },
                 {
                     "deed": "left_the_drain",

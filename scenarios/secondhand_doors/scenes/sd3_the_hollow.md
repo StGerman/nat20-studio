@@ -49,6 +49,7 @@ In the biggest, a woman stands in water to her shins with a wet door in her arms
 **Running it**
 
 - The question is who they go up the hill for. Two people ask them for the next hour, and they can't do both.
+- If Pim is dead, the house with the chalk marks stands open and the soup on the top bed is cold. The cook sees who they've carried in, and takes the pot off. Nobody asks for four to carry a door, so the choice is the King's call or the stove. When the rock asks if the boy has eaten, nobody in the hollow answers it.
 - **The dry step.** The woman wants to put her door down somewhere dry, long enough to get the knocker off. It's going up to the dam, and the knocker was her grandmother's. Her husband wants to get it up there before his arms give out. The man on the step has just dried his bedding. Somebody is going to be wet, and all three ask the company. Whatever it says, let it be done. If it says nothing, she puts the door down on the man. If somebody thinks of laying the door on the step with the man on top of it, the two of them look at each other for some time.
 - **The soup** is for everybody. It comes before any question.
 - **The King speaks.** Once they've eaten or asked something, the rock coughs. "Four up to the frame. Two with the wet door. Knocker off first. Water's at the third chalk mark at the blue house: that's an hour." Everybody over six feet tall gets up. The voice is thick and cross and has a cold. Nobody looks at the rock.

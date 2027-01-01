@@ -38,7 +38,7 @@ If the iron isn't with Pim, read this instead: The way up into the hills is a st
 
 **Who is here**
 
-- Pim (`pim`) on the loose step (`loose_step`), if he came by himself. His heel has caught between slab and bank. If he has come without it, he's ahead of them, out of sight, and shouts down from the stair head once: "They've got no doors either. That's why they're cross."
+- Pim (`pim`) on the loose step (`loose_step`), if he came by himself. His heel has caught between slab and bank. If Pim is dead, leave out everything here that's his. If Mott is, the oldest of his hands is with the cart. If he has come without it, he's ahead of them, out of sight, and shouts down from the stair head once: "They've got no doors either. That's why they're cross."
 - Who comes for the bar. Take the first that holds, and place them out of reach, with a turn to talk in:
   - `left_the_yard_unfought`, `bought_wenna_from_gritch` or `turned_the_mill_down`: the Nettle Tooth's own yard band, four `goblin_warrior` and their two wolves (`wolf`). They know the company's faces. If Gritch is at home and paid for, they've come to say that they weren't beaten by anybody.
   - The boy has thrown the iron down and Mott isn't with the company: Mott's four hands (`goblin_warrior`), up from the cart at a run.

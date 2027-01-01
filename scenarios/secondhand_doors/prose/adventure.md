@@ -53,13 +53,14 @@ Name no other sums. Coin moves with `give`, between two people side by side. Nob
 | What | Coin | Who |
 |---|---|---|
 | What the Nettle Tooth owe the King | 20 gp | owed to Mott (`mott`) |
+| Della's deposit on the iron bar | 2 gp | paid already; in Pim's pocket (`pim`) |
 | Della's price for a sound oak door | 3 gp, or 5 gp delivered | Della (`della`), 12 gp on her |
 
 ## If somebody dies
 
 - Pim: say it once, in plain words, and stay with the people there. Ebba has to be told, and she's behind the stone with the night's work still to do. Nobody has told her yet: ask the company who will. If it happened before the drain, the frame lifts by itself there and nobody knocks. Wherever a scene says `pim_drowned`, read it as Pim dead, however it happened.
 - Ebba: Mott puts his jacket over her. Then he says the law: whoever pulled the King out sits next. Pim has to be told whose voice it was. In the closing lines nobody comes home and knocks. He sits inside with the door open.
-- Mott: the oldest of his hands has his lines from then on, and his place at the gate. Nobody knows which door is whose any more.
+- Mott: the oldest of his hands (one of the four, a `goblin_warrior`) has his lines from then on, and his place at the gate. Nobody knows which door is whose any more.
 - Della: her net stays across the drain, and the receipt is in her hat.
 - Wenna: whoever is left from Wendford takes her lantern and her place.
 
