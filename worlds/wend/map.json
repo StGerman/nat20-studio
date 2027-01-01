@@ -37,7 +37,8 @@
             "kind": "village",
             "market": true,
             "discovered": true,
-            "inn_cp": 40
+            "inn_cp": 40,
+            "pack_slot": "the_lodgers_birthday"
         },
         {
             "_comment": "A mile upriver at the end of a hedged lane. The Silent Mill.",

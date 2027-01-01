@@ -1,0 +1,215 @@
+{
+    "$schema": "../adventure.schema.json",
+    "_comment": "The Lodger's Birthday (nat20-table MAP-58): the new hero's first hour, seven text scenes from the outer quay of Cork Island to Wendford green, seated by role. The hero comes alone, meets one of the company at Saltmouth's quay gate and two at the Halfway, and the one who left this autumn owns the show (`show_owner`, role left). The Silent Mill follows at the same table.",
+    "format_version": 2,
+    "id": "the_lodgers_birthday",
+    "title": "The Lodger's Birthday",
+    "title_ru": "День рождения Постояльца",
+    "licence": "CC-BY-NC-4.0",
+    "credit": "nat20-table contributors",
+    "prose": [
+        "prose/adventure.md",
+        "prose/the_lodger.md"
+    ],
+    "lore": [
+        "../../lore/the_wend_valley.md"
+    ],
+    "site": {
+        "map": "wend",
+        "place": "midwend"
+    },
+    "then": "the_silent_mill",
+    "npcs": [
+        {
+            "id": "harbourmasters_boy",
+            "person": "harbourmasters_boy",
+            "prose": "prose/npcs/harbourmasters_boy.md",
+            "stat_block": "harbourmasters_boy"
+        },
+        {
+            "id": "boatman",
+            "person": "boatman",
+            "prose": "prose/npcs/boatman.md",
+            "stat_block": "boatman"
+        },
+        {
+            "id": "quay_watchman",
+            "person": "quay_watchman",
+            "prose": "prose/npcs/quay_watchman.md",
+            "stat_block": "quay_watchman"
+        },
+        {
+            "id": "hannah",
+            "person": "hannah",
+            "prose": "prose/npcs/hannah.md",
+            "stat_block": "hannah"
+        },
+        {
+            "id": "edna",
+            "person": "edna",
+            "prose": "prose/npcs/edna.md",
+            "stat_block": "edna"
+        },
+        {
+            "id": "jessa",
+            "person": "jessa",
+            "prose": "prose/npcs/jessa.md",
+            "stat_block": "jessa"
+        },
+        {
+            "id": "eldest_carter",
+            "person": "eldest_carter",
+            "prose": "prose/npcs/eldest_carter.md",
+            "stat_block": "eldest_carter"
+        },
+        {
+            "_comment": "The companion who left the company this autumn: the table gives this entry that character's name, look and pronoun, and keeps them out of every fight.",
+            "id": "show_owner",
+            "role": "left",
+            "prose": "prose/npcs/show_owner.md",
+            "stat_block": "knight_of_the_show"
+        }
+    ],
+    "glossary_ru": {
+        "the Halfway": "«На полпути»",
+        "the Lodger": "Постоялец",
+        "the tail": "хвост",
+        "the outer quay": "внешняя пристань",
+        "the quay gate": "ворота у пристани",
+        "the show wagon": "фургон со звёздами",
+        "the Undersigned": "Нижеподписавшиеся",
+        "Goblin with the sack": "Гоблин с мешком",
+        "Goblin with the knife": "Гоблин с ножом",
+        "Goblin with the bow": "Гоблин с луком"
+    },
+    "glyphs": {
+        "_comment": "Turn-order glyphs for the human's panel (AGT-67).",
+        "bren": "🪖",
+        "torva": "🪓",
+        "kit": "🖋️",
+        "ilsa": "🔮",
+        "Goblin with the sack": "🌾",
+        "Goblin with the knife": "🔪",
+        "Goblin with the bow": "🏹"
+    },
+    "stat_blocks": [
+        {
+            "id": "goblin_thief",
+            "monster": "goblin_minion",
+            "side": "neutral",
+            "name": "Goblin with the sack"
+        },
+        {
+            "id": "goblin_cutter",
+            "monster": "goblin_minion",
+            "side": "neutral",
+            "name": "Goblin with the knife"
+        },
+        {
+            "id": "goblin_archer",
+            "monster": "goblin_warrior",
+            "side": "neutral",
+            "name": "Goblin with the bow"
+        },
+        {
+            "id": "harbourmasters_boy",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Boy"
+        },
+        {
+            "id": "boatman",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Boatman"
+        },
+        {
+            "id": "quay_watchman",
+            "monster": "guard",
+            "side": "neutral",
+            "name": "Watchman",
+            "carries": {
+                "coins": {
+                    "gp": 2
+                }
+            }
+        },
+        {
+            "id": "hannah",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Hannah",
+            "carries": {
+                "coins": {
+                    "gp": 10
+                }
+            }
+        },
+        {
+            "id": "edna",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Edna",
+            "carries": {
+                "coins": {
+                    "gp": 2
+                }
+            }
+        },
+        {
+            "id": "jessa",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Jessa",
+            "carries": {
+                "coins": {
+                    "gp": 21
+                }
+            }
+        },
+        {
+            "id": "eldest_carter",
+            "monster": "commoner",
+            "side": "neutral",
+            "name": "Carter",
+            "carries": {
+                "coins": {
+                    "gp": 12
+                }
+            }
+        },
+        {
+            "id": "knight_of_the_show",
+            "monster": "guard",
+            "side": "neutral",
+            "carries": {
+                "coins": {
+                    "gp": 25
+                }
+            }
+        }
+    ],
+    "scenes": [
+        {
+            "id": "p1_outer_quay"
+        },
+        {
+            "id": "p2_quay_gate"
+        },
+        {
+            "id": "p3_halfway_yard"
+        },
+        {
+            "id": "p4_lodgers_birthday"
+        },
+        {
+            "id": "p5_crown_and_lantern"
+        },
+        {
+            "id": "p6_at_the_wagon"
+        },
+        {
+            "id": "p7_wendford_road"
+        }
+    ]
+}

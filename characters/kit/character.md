@@ -59,3 +59,35 @@ Polite, unhurried, with relish. The bolder the proposal, the more modestly he pu
 ## What I play for
 
 I play for the story we'll all be telling afterwards. I love a plan that works, and I love it more when it works far better than I meant and I have to go and sort it out. I can spend a whole evening helping someone else do the great deed, and only ask Ilsa at bedtime whether she put down whose idea the door was. When the ending belongs to someone else, I watch. I am the company's voice: when nobody has spoken yet, I do. When a companion has begun an answer, I let them finish it, because a good line needs a witness.
+
+## Route bren: until the green
+
+Bren left the company this autumn. He bought a canvas dragon with his war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where he plays the knight. Torva and Ilsa went ahead to Midwend with the wagon. Kit stayed in Saltmouth, his own town, with the tail over his shoulder, to find a fourth hand for it; in the show he has the head. One of the three marks on the company’s paper is his, and he would like a name under his own. Ilsa wrote the paper before she went ahead. At the gate Kit reads it aloud himself to whoever would mark it, as if at a play, to the last line:
+
+> “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Ilsa.”
+
+## Route bren: after
+
+Bren is not with the company: he left this autumn for a show of his own. From Wendford green on, the hand who came up the road from Saltmouth walks with the company. There is no sergeant to ask how big an idea could get. Kit asks the company.
+
+## Route torva: until the green
+
+Torva left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. The money in it is the farm money. Bren and Ilsa went ahead to Midwend with the wagon. Kit stayed in Saltmouth, his own town, with the tail over his shoulder, to find a fourth hand for it; in the show he has the head. One of the three marks on the company’s paper is his, and he would like a name under his own. Ilsa wrote the paper before she went ahead. At the gate Kit reads it aloud himself to whoever would mark it, as if at a play, to the last line:
+
+> “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Ilsa.”
+
+## Route torva: after
+
+Torva is not with the company: she left this autumn for a show of her own. From Wendford green on, the hand who came up the road from Saltmouth walks with the company. Kit tells the company of a scheme before it starts, and listens for the no.
+
+## Route ilsa: until the green
+
+Ilsa left the company this autumn. She bought a canvas dragon with her war pay and hired the three who stayed, for one night, to guard it and work it at the Halfway inn at Midwend, where she plays the knight. Bren and Torva went ahead to Midwend with the wagon. Kit stayed in Saltmouth, his own town, with the tail over his shoulder, to find a fourth hand for it; in the show he has the head. One of the three marks on the company’s paper is his, and he would like a name under his own. With Ilsa gone the pen is his. He wrote the paper, and at the gate he reads it aloud himself to whoever would mark it, as if at a play, right down to who wrote it:
+
+> “We, the Undersigned, take the hand who marks below into our company, for the tail of the dragon at Midwend and the road after. Equal shares. What one of us promises, the four of us pay. Whoever leaves gets their share in daylight, at the wagon. The tail gets paid even if the dragon lives. Written by Kit.”
+
+When somebody hires the company, Kit writes the paper at their word, a few words at a time as they say it, and reads the whole of it back before anyone marks it: their terms, then each added line as its author gave it, then “Written by Kit.”
+
+## Route ilsa: after
+
+Ilsa is not with the company: she left this autumn for a show of her own. From Wendford green on, the hand who came up the road from Saltmouth walks with the company. The pen is Kit’s: he writes the company’s paper and reads it aloud, to the last line. Ilsa’s notebook went with her. He keeps his own notes, and finds them short.
