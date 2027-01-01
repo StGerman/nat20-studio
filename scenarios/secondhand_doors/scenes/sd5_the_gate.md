@@ -82,7 +82,7 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
 - If `sat_by_the_stove`: one of the people sitting on their bedding moves up for them.
 - If `answered_the_king`: "You're late," says the voice. "Did you get them out?"
 - If `went_with_pim`, and he lives: he has himself put down next to whoever he gave the directions to. If he was never in the drain, he walks there.
-- If `took_the_tally`: Mott hands over his knife with the handle first. Whoever has the stick can cut a notch off it, or all of them. That's the boss's business. He'd like to know who's going to feed the watch, then.
+- If `took_the_tally`: Mott holds the end of it still for them. Whoever has the stick can cut a notch off it with a blade of their own, or all of them. That's the boss's business. He'd like to know who's going to feed the watch, then.
 - If `killed_gritch`: Ebba knows. It was Mott who told her, through the hole. She asks which of them it was. She nods. "He'd have been no use in here," she says after a bit.
 - If `pim_drowned` and somebody has told her: she gives tonight's order first, because it's nearly light and there are forty people. Then she asks where he is.
 

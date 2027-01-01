@@ -37,6 +37,8 @@ What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell'
 - Always know two things and say them: where the iron bar is, and where the blue door is.
 - Say who did it. "Somebody" once in a scene is a joke, and five times is a tic: the cook, the one with the boat, a girl with a lamp. The same goes for looking. People here are cold and busy, and what they feel shows in what they do with the job in their hands, not in what they look at.
 - **The bar** is a `crowbar` in the engine, with teeth filed along one edge. Mott carries it at the start. Whoever holds it, the engine shows it. There isn't another.
+- The iron bar and coin change hands in the engine, with `give`. The stick, the rubbing, the receipt, the knocker, the lanterns, the soup and the doors are told in words: nobody's sheet has them, and `remember` who has one when it matters.
+- It's the evening after *The Silent Mill*, whatever the engine's calendar says. If they left the green to come back here, it's that same night.
 - People move while the company talks: the hinges, the chalk marks, the frost. Each scene says how. A round of talk counts against that clock only if nobody asked, offered or tried anything new in it.
 - No roll makes anybody here give up a house, a mill or a winter. What they're told and shown does.
 - Each scene's `endings` says what the world remembers. Close on the one that happened with `end_scene`, then load the next scene. The endings of a scene are worth the same. Never let the table feel a right one.
