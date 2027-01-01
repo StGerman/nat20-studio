@@ -1,5 +1,5 @@
 {
-    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch, the people of The Yellow Flag) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`. A remembers line marked told belongs to somebody who was not on the card: they learn of the deed by the next time they and the party meet (API-107).",
+    "_comment": "The Wend valley's people (API-48, MAP-7, MAP-24): everyone a Wend card or pack names, with every form of their name the table may use, how they look, what the valley says of them, and what they remember of the Blades, and the peoples a person may belong to (API-63). A person with a `place` lives there and is there, as the party left them, when it comes back, at the `by_the_wagon` anchor, which every pack's scene for their place must have; the others come only with a card that lists them in its `cast`. Our own text, CC BY-NC 4.0, credit 'nat20-table contributors'. Stat blocks from SRD 5.2.1. A person a pack stands in its own scenes and no card casts (Bertil, Snitt, Gritch, the people of The Yellow Flag, the people of the prologue) has neither `place` nor `cast`: the pack links them by `person`. Each record's `portrait` is a file in `portraits/`. A remembers line marked told belongs to somebody who was not on the card: they learn of the deed by the next time they and the party meet (API-107).",
     "peoples": [
         {
             "id": "roadfolk",
@@ -3201,6 +3201,98 @@
             "heard": "They say everything on her shelf belonged to somebody who was glad to be rid of it.",
             "heard_ru": "Говорят, всё на её полке раньше принадлежало кому-то, кто рад был от этого избавиться.",
             "notes": "Wants one buyer who keeps his copy. They lose them, and come back shouting. Her rule: no coin from anyone who has to count it first. She swaps one for one, for the thing in your pack you would find hardest to explain, with a receipt in two copies.\nWhat she has, and where it came from: a Philter of Love, ordered by a husband and by his wife, each for themselves; neither came to collect. A Bag of Holding from a removal man who worked without a horse, until the carters had a word with him. A Helm of Telepathy, a judge's; he left the bench after a month. A Wand of Secrets, a rent collector's; it found three doors in his own house. A Potion of Fire Resistance, brewed for a fire-eater who had lost his nerve; his boy went on without it. A Medallion of Thoughts, a matchmaker's; trade fell off once she was always right. Boots of Elvenkind, a night nurse's, thirty years without waking a patient; she was buried in her other pair. A Wand of Magic Missiles, from a hunter who never missed; nobody would go out with him twice."
+        },
+        {
+            "id": "boatman",
+            "name": "the boatman from the outer quay",
+            "name_ru": "лодочник с внешней пристани",
+            "names": [
+                "the boatman from the outer quay",
+                "лодочник с внешней пристани",
+                "лодочника с внешней пристани",
+                "лодочнику с внешней пристани",
+                "лодочником с внешней пристани",
+                "лодочнике с внешней пристани"
+            ],
+            "monster": "commoner",
+            "attitude": "friendly",
+            "look": "A boatman in cracked white rubber boots.",
+            "look_ru": "Лодочник в потрескавшихся белых резиновых сапогах.",
+            "notes": "Carries wool and passengers by lighter from the outer quay on Cork Island up the firth to the quay gate at Saltmouth, from the prologue. Likes being the first to find a passenger work, and likes shouting: he can get word to the quay a good way out. Shouts what he was asked to, once; a confidence stays in the boat. Has no place here: he comes only with a pack whose scene stands him."
+        },
+        {
+            "id": "quay_watchman",
+            "name": "the watchman at the quay gate",
+            "name_ru": "стражник у ворот пристани",
+            "names": [
+                "the watchman at the quay gate",
+                "стражник у ворот пристани",
+                "стражника у ворот пристани",
+                "стражнику у ворот пристани",
+                "стражником у ворот пристани",
+                "стражнике у ворот пристани"
+            ],
+            "monster": "guard",
+            "attitude": "indifferent",
+            "look": "A watchman with a pike, in mail over a mustard roll-neck.",
+            "look_ru": "Стражник с пикой, в кольчуге поверх горчичной водолазки.",
+            "notes": "Keeps the quay gate at Saltmouth, from the prologue. Wants the line moving. Holds the harbourmaster's boy's two drawings up beside a face off the boats, asks which one goes with its owner, hands that one over and keeps the other. Asked what happens to it: \"Kept.\" He won't say by whom; never supply it. Has no place here: he comes only with a pack whose scene stands him."
+        },
+        {
+            "id": "hannah",
+            "name": "Hannah, who keeps the Halfway",
+            "name_ru": "Ханна, хозяйка трактира «На полпути»",
+            "names": [
+                "Hannah",
+                "Ханна",
+                "Ханны",
+                "Ханне",
+                "Ханну",
+                "Ханной"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "A woman past forty with dark hair pinned up, in a black leather jacket with a slanting zip, slightly creased and still looking splendid.",
+            "look_ru": "Женщина за сорок, тёмные волосы подколоты; на ней чёрная косуха, слегка помятая, но до сих пор прекрасно выглядящая.",
+            "heard": "They say there is a song about her sending the lord's men the wrong way.",
+            "heard_ru": "Говорят, про неё есть песня: она там отправила людей лорда не в ту сторону.",
+            "notes": "Runs the Halfway at Midwend alone, from the prologue. Will not say who sleeps under her roof, and says so; lies about a guest only when that guest asked her to. Wants a whole fair week in Saltmouth, front row at the first show. Speaks plainly: a sentence, a small job, a much shorter qualification. Has no place here: she comes only with a pack whose scene stands her."
+        },
+        {
+            "id": "edna",
+            "name": "Edna of Wendford",
+            "name_ru": "Эдна из Вендфорда",
+            "names": [
+                "Edna",
+                "Эдна",
+                "Эдны",
+                "Эдне",
+                "Эдну",
+                "Эдной"
+            ],
+            "monster": "commoner",
+            "attitude": "indifferent",
+            "look": "A woman in a faded orange headscarf with pale polka dots, the knot tucked in where nothing can catch it.",
+            "look_ru": "Женщина в выгоревшей оранжевой косынке в бледный горошек; узел подоткнут, чтобы нигде не зацепился.",
+            "notes": "Jessa's mother, from the prologue. Lives at Wendford but has no place here, so a world where the prologue was never played never spawns her. Buys rye and mends her own sacks. Wants a say in what happens on her own cart: she can value a kindness and still resent a decision made over her head. Never in a fight. She comes only with a pack whose scene stands her."
+        },
+        {
+            "id": "jessa",
+            "name": "Jessa, Edna's girl",
+            "name_ru": "Джесса, дочка Эдны",
+            "names": [
+                "Jessa",
+                "Джесса",
+                "Джессы",
+                "Джессе",
+                "Джессу",
+                "Джессой"
+            ],
+            "monster": "commoner",
+            "attitude": "friendly",
+            "look": "A girl of eleven in a nylon windbreaker that was once sky blue.",
+            "look_ru": "Девочка лет одиннадцати в нейлоновой ветровке, когда-то небесно-голубой.",
+            "notes": "Edna's daughter, eleven, from the prologue. Lives at Wendford but has no place here, as her mother. Sells the seats from which you can see how a trick works, and names exactly what the customer gets. Saves her own money; what for is hers to say. Never in a fight: in danger she clears a way for her customers. Never give her the last word on what the adults should do. She comes only with a pack whose scene stands her."
         }
     ]
 }
