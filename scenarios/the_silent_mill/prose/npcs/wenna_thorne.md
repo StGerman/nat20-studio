@@ -8,6 +8,6 @@
 
 **Knows and tells, once free.** That the silence was her doing. That the band talked of carrying the grain to the hills as tribute for "the Hollow King", and that Gritch hit the one who said the name. On the green she asks how long the village took to notice it was quiet.
 
-**In the fight.** She is not a creature in the engine. Nothing can hurt her, and she does nothing the engine would have to resolve. She shouts what she sees: "The big one's behind the stone!"
+**In the fight.** She takes no part in it, tied or free, and no goblin strikes at her: a dead girl grinds no grain. A careless blow or spell of the party's can hurt her, and the engine says how badly. Hurt, she swears at whoever did it, and can be healed like anyone. She shouts what she sees: "The big one's behind the stone!"
 
-**Scenes.** 5 and 6.
+**Scenes.** 5 and 6, and 3 and 4 after the cellar.

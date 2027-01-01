@@ -276,6 +276,13 @@
                     "told": true
                 },
                 {
+                    "deed": "killed_wenna_thorne",
+                    "you": "Wenna died, and you were there.",
+                    "company": "Wenna died, and your company was there.",
+                    "you_ru": "Венна погибла при тебе.",
+                    "company_ru": "Венна погибла при твоём отряде."
+                },
+                {
                     "deed": "took_wendfords_pay",
                     "you": "Your company took pay from him for bringing Wenna home.",
                     "company": "Your company took pay from him for bringing Wenna home.",

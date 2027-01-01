@@ -124,6 +124,9 @@
     "on_load": [
         "wenna_saved"
     ],
+    "on_load_unless": [
+        "killed_wenna_thorne"
+    ],
     "endings": [
         {
             "id": "killed_snitt_after_he_yielded",
