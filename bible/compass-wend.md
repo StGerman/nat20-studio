@@ -39,7 +39,7 @@ The grey middle is no safe zone: nobody vouches for sell-swords.
 
 | Person | Cell |
 | --- | --- |
-| the Hollow King (never seen) | Hollow Crown (row 1, C3) |
+| the Hollow King (a name until *Secondhand Doors*) | Hollow Crown (row 1, C3) |
 | Gritch | Band-Boss Rule (row 2, C2) |
 | Nell, a year later | Web Faith (row 2, C5) |
 | the steward | Steward's Law (row 2, C7) |

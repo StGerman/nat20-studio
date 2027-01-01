@@ -1,6 +1,6 @@
 # Secondhand Doors
 
-A night for four hired blades, about 90 minutes, straight after *The Silent Mill* (nat20-table MAP-105): a handcart of doors, a peat stair, supper in a hollow, and a stone with teeth on top of a hill.
+A night for four hired blades, about 90 minutes, straight after *The Silent Mill* (nat20-table MAP-115): a handcart of doors, a peat stair, supper in a hollow, and a stone with teeth on top of a hill.
 
 Everything in this folder is for the Narrator. If you mean to play it, stop here. Players see only what the Narrator tells and, for AI players, their own card.
 
