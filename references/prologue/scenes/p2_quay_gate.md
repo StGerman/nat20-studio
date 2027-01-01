@@ -28,7 +28,7 @@ Behind him something large and red is trying to get through the gate backwards.
 
 **Who is here**
 
-- A watchman in a plum roll-neck under his mail. Wants the line moving. Enjoys the likenesses. He puts the spare sheet inside his coat. Asked what happens to it, “Kept.” He won’t say by whom.
+- A watchman in a mustard roll-neck under his mail. Wants the line moving. Enjoys the likenesses. He puts the spare sheet inside his coat. Asked what happens to it, “Kept.” He won’t say by whom.
 - For a cleric, Bren waits under the tail. A sergeant in chain mail with a longsword and a shield, an old dent in the shield’s rim. He wants someone who can keep people alive when he can’t get back to them. He means to get between that person and trouble.
 - For a fighter, barbarian or wizard, Kit has the tail over his shoulder. A slim young man in polished chain mail, dark hair combed back, a big white lace collar. Saltmouth is his town. He stayed behind to find a fourth. One of the marks is his. He’d like a name under his own. He'd rather hear a paper read, as if at a play; with nobody else to read it, he reads it himself and looks over the place where the names go.
 - The watchman can read the offer aloud if needed. The job is drawn in the margin.
