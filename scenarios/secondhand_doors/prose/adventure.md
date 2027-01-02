@@ -36,10 +36,11 @@ What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell'
 - Nobody here is a villain, and nobody is stupid. A straight question gets a straight answer, except the one nobody asks: who the King is. Ebba, Gritch and Mott know. Gritch tells anybody who matters and asks him straight. Mott never does.
 - Always know two things and say them: where the iron bar is, and where the blue door is.
 - Say who did it. "Somebody" once in a scene is a joke, and five times is a tic: the cook, the one with the boat, a girl with a lamp. The same goes for looking. People here are cold and busy, and what they feel shows in what they do with the job in their hands, not in what they look at.
-- **The bar** is a `crowbar` in the engine, with teeth filed along one edge. Mott carries it at the start. Whoever holds it, the engine shows it. There isn't another.
+- **The bar** is a `crowbar` in the engine, with teeth filed along one edge. Mott carries it at the start. Whoever holds it, the engine shows it. There isn't another. Mott comes with one each time he's placed: if a Blade has it already, his is not there, so never tell it and never `give` it.
 - The iron bar and coin change hands in the engine, with `give`. The stick, the rubbing, the receipt, the knocker, the lanterns, the soup and the doors are told in words: nobody's sheet has them, and `remember` who has one when it matters.
 - It's the evening after *The Silent Mill*, whatever the engine's calendar says. If they left the green to come back here, it's that same night.
-- People move while the company talks: the hinges, the chalk marks, the frost. Each scene says how. A round of talk counts against that clock only if nobody asked, offered or tried anything new in it.
+- People move while the company talks: the hinges, the chalk marks, the frost. Each scene says how. A round of talk counts against that clock only if nobody asked, offered or tried anything new in it. The frost on the last hill is the exception: it moves whatever anybody says, as that scene tells it.
+- Whoever only stands near a fight isn't in it. Name in `start_fight` the company and those who mean to hit them, never Della, Pim, Wenna, Osric or Ebba, unless a Blade strikes at that one: whoever is named turns on the company and stays so.
 - No roll makes anybody here give up a house, a mill or a winter. What they're told and shown does.
 - Each scene's `endings` says what the world remembers. Close on the one that happened with `end_scene`, then load the next scene. The endings of a scene are worth the same. Never let the table feel a right one.
 - Somebody will find a way out that isn't written here. Let it work if it would. Close on an ending only if what it says is what happened.
