@@ -45,7 +45,7 @@ What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell'
 - Somebody will find a way out that isn't written here. Let it work if it would. Close on an ending only if what it says is what happened.
 - Somebody will want to bring the forty people down to the mill. Good. The last scene says what it costs.
 - Somebody will want to break the road or the gate. Then the water goes west for good, and no gate turns it back. Say so first.
-- If they turn back for the valley before the last scene, somebody says what that does. Ask once more. Then load `sd1_the_blue_door` again, place nobody, and tell only the end of `kept_the_iron_home` if they have the iron, or of `stayed_at_the_mill` if they haven't. If the boy is dead, nobody walks in front. Close on it.
+- If they turn back for the valley before the last scene, somebody says what that does. Ask once more. If they still go, don't load a scene. With the iron in their hands, people start coming down the lane to the mill in the grey light, about forty of them, with their bedding on their heads and the boy in front, if he lives: `remember` `gate_to_the_hollow`. Without it, the water comes up the cellar stair a step at a time, and every Blade gets one good thing done: `remember` `gate_to_the_mill`. Then end the adventure, as refused.
 - Other lights burn on the far barrows. "Those aren't ours," says anybody asked, and that's all anybody knows.
 
 ## Money
