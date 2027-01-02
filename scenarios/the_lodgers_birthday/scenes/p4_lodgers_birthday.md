@@ -2,6 +2,7 @@
 place: halfway_yard
 title: The birthday
 title_ru: День рождения
+matters: "The goblins want a sack of rye, Edna wants it back, and children take the danger for a play. The player has a moment for a trick, a warning or mercy before anyone bleeds."
 light: dim
 here: [hannah, edna, jessa, show_owner]
 later: [eldest_carter]

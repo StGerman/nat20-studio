@@ -2,6 +2,7 @@
 place: wendmouth_quay_gate
 title: The back end of a dragon
 title_ru: Задняя часть дракона
+matters: "The company needs a fourth for the tail of a canvas dragon, and one of them is stuck in the gate with it. The player hears the offer to the last line and can sign, bargain or hold back."
 here: [quay_watchman]
 company: [saltmouth]
 enter: quay_steps

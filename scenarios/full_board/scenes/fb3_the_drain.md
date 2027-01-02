@@ -2,6 +2,7 @@
 place: larder_ward
 title: Breakfast in bed
 title_ru: Завтрак в постель
+matters: "Una wants back in to her own bed after a night's washing, and her neighbour wants one unbroken sleep. The hole they fight over is the only way out that avoids the knight, and both ask the player."
 beat: fight
 target_minutes: 20
 here: [una, nan]
