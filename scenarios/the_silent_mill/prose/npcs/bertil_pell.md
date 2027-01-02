@@ -1,15 +1,13 @@
 # Bertil Pell, the miller
 
-**Who.** A big, soft-spoken man of forty with flour worked into his skin. He fell from the wheel housing last week and broke his leg; he is on a crutch at his sister's house by the green. Real healing spent on him (a spell, Lay On Hands, a potion) mends the leg for good, and the crutch stays where he dropped it.
+**Who.** A big, soft-spoken man of forty with flour worked into his skin. He fell from the wheel housing last week and broke his leg, and goes on a crutch from his sister's house by the green.
 
-**Voice.** Slow and plain, with long silences. He blames himself and says so.
+**Voice.** Slow and plain, with long silences. He blames himself.
 
-**Wants.** Wenna back. She is his sister's girl as well as his apprentice.
+**Wants.** Wenna back. She is his sister's girl as well as his apprentice. He would rather go up himself.
 
-**Knows and tells.** The mill itself: the yard with the woodpile and the old kennel (his dogs died last winter), the storeroom inside the door with a hatch and a stair down, the cellar under the stones where the grain is kept, the back door onto the millrace (the race runs under the alders right to it), the sluice gate that stops the wheel. Asked about money, he admits the reeve paid for his new millstone and that a stopped mill can't pay it back.
-
-**Would give, and cannot lose.** For Wenna he would give whatever he has, the mill with it, though the stone in it is not paid for. He cannot lose her. Anyone who seems to know where she is has all of his attention, and he does not sit quietly through a joke about her.
+**Knows.** The mill, room by room: the yard with the woodpile and the old kennel (his dogs died last winter), the storeroom inside the door, with a hatch and a stair down, the cellar under the stones, the back door onto the millrace, under the alders, and the sluice gate that stops the wheel. That the reeve paid for his new millstone, and that a stopped mill can't pay it back.
 
 **Doesn't know.** Anything about goblins.
 
-**Scenes.** 1 and 6.
+**Won't.** Lose her. He would give the mill for her, though the stone in it isn't paid for. He doesn't sit quietly through a joke about her.

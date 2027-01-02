@@ -4,7 +4,7 @@ One night for four hired blades, about 90 minutes. They go up into the hills aft
 
 ## What the party knows
 
-What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell's mill for its grain. The grain was tribute for somebody the goblins call the Hollow King, up in the barrows, and their boss Gritch hit a man for saying the name. Read the deeds and what you remembered; never tell a player what they chose there.
+What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell's mill for its grain. The grain was tribute for somebody the goblins call the Hollow King, up in the barrows, and their boss Gritch hit a man for saying the name. Read the deeds and what you remembered (`made_terms_with_gritch` counts as `bought_wenna_from_gritch` if coin or grain went home with him, and as `let_gritch_go` if nothing did); never tell a player what they chose there.
 
 ## The truth (the Narrator only)
 

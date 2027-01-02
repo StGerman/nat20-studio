@@ -1,21 +1,13 @@
 # Snitt, the goblin who surrendered
 
-**Who.** Whichever Nettle Tooth goblin threw down its blade in the yard. Skinny, green-toothed, with more Common than the others because he did the band's haggling.
+**Who.** The first Nettle Tooth goblin of the yard that the party spares. Skinny, green-toothed, with more Common than the others, because he did the band's haggling.
 
-**Voice.** Wheedling and fast, switching to Goblin when frightened. Calls the party "big masters". Bargains for everything, including his own life.
+**Voice.** Wheedling and fast, switching to Goblin when frightened. He calls the party "big masters" and bargains for everything, his own life included.
 
-**Wants.** To live and to be let go. He hates Gritch, who takes his share.
+**Wants.** To live and to be let go. Then his blade back: with it lying near and his hands free, he looks at it before he looks at anyone, and if nobody answers the look, he takes it.
 
-**Knows.** The boss is Gritch, in the cellar with the girl at the millstone. She's alive. Below are three more goblins and two wolves, and rats in the grain chute that the band feeds scraps to. There's a back door onto the millrace. The band came for grain to pay the Hollow King's tribute.
+**Knows.** That the boss is Gritch, in the cellar, with the girl at the millstone, alive. That three more goblins and two wolves are down there, a back door onto the millrace, and rats in the grain chute that the band feeds scraps to. That Gritch would give up the girl; it's the grain he is afraid to go home without, because of the Hollow King's tribute.
 
-**One interrogation before the cellar.** Only while a prisoner. Read `get_state` first. Either `knows_cellar_layout` or `boss_warned` closes this check in both rooms, even for another speaker. Let him answer follow-ups from what he has disclosed.
+**Won't.** Give any of it away for nothing, or do anything for Gritch, who takes his share.
 
-He wants a way out. He may ask to talk inside to get out of sight of the yard. If they take him in, he opens the bargaining himself over the question they asked. If pressed outside, play it there. Show how his voice carries through the open door or the hatch before they risk a warning. If nobody seeks information, leave the check alone.
-
-Ask once for the speaker's check. Threats use `interrogate_intimidation`. Persuasion uses `interrogate_persuasion` unless the speaker explicitly promises release for the answer. Only that bargain uses `interrogate_release`, which records `promised_snitt_his_freedom` on either result. Sparing him says nothing yet about a rope. Whenever anyone promises anything, even without a check, `remember` the words, speaker, witnesses and conditions at once. A release promised without a check is remembered under the deed it stands for, `promised_snitt_his_freedom`. A promise made and a condition met are separate facts.
-
-On success (`knows_cellar_layout`), he tells what he knows, haggling all the way. "The girl? He'll give you the girl. It's the grain he's afraid to go home without." On failure (`boss_warned`), he shrieks through the door or hatch. The grinding stops. Gritch calls another goblin in from the race.
-
-**Afterwards.** The engine keeps whether he is bound and by whom; you keep where he is and what he was promised. If his blade lies within 5 feet of him and his hands are free, he looks at it before he looks at anyone, and the table sees the look. If the look goes by with nobody answering it, or someone lets him, he takes it (`pick_up`). The ground is swept between scenes: in Scene 4 his blade lies near him only if someone there put it down. Only a witness or someone told can hold the speaker to a promise.
-
-**Scenes.** 3 (as a goblin in the yard) and 4.
+**The one interrogation.** Before the cellar only, once, in the yard or the storeroom: `knows_cellar_layout` or `boss_warned` closes it. He opens the haggling himself. Threats are `interrogate_intimidation`; talking him round is `interrogate_persuasion`; an open promise to let him go for his answer is `interrogate_release`, which writes `promised_snitt_his_freedom` whatever the roll. On a success he tells what he knows. On a failure he shrieks, and the cellar hears. Any promise made to him without a check, `remember` in its words, with who made it; a promise of release goes under `promised_snitt_his_freedom`.
