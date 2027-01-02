@@ -4,7 +4,7 @@
 
 Say it as things stand. Healed, Bertil has no crutch and runs too. Hurt, Wenna walks. With the sluice still down there is no wheel, and the green is out listening for it. With no wages agreed there is no purse yet.
 
-If Wenna died, read this instead: Half of Wendford has come out onto the green. Then they see you carrying her, and the talk stops, from the front of the crowd to the back. Bertil crosses the grass to you and lays his hand on her sleeve. The reeve stays on his porch.
+If Wenna died (`killed_wenna_thorne`), read this instead: Half of Wendford has come out onto the green. Then they see you carrying her, and the talk stops, from the front of the crowd to the back. Bertil crosses the grass to you and lays his hand on her sleeve. The reeve stays on his porch.
 
 If she is still at the mill, alive or dead, read this instead: Half of Wendford has come out onto the green, and they count you as you come down the lane. Then they count again. Bertil doesn't look at any of you. He looks past you, up the lane, and goes on looking. The reeve has the purse in his hand, and he puts it away.
 
@@ -25,7 +25,7 @@ If she is still at the mill, alive or dead, read this instead: Half of Wendford 
 
 - **What the green asks.** It wants to know how she was got back, who did what, and what is to be done with anyone taken. Each question goes to whoever it belongs to and waits for an answer, and the player's comes first. What a goblin saw, the green doesn't know until somebody says it.
 - **How she was got back.** Fought for: the green is loud. Bought (`bought_wenna_from_gritch`) or bargained for (`made_terms_with_gritch`): Wenna says so, and Bertil looks at the turning wheel and wonders what they will grind, if the grain went too. It changes no sum.
-- **Who got away.** When the yard's band was fought or slipped off, and nobody made terms for it, Osric asks whether any of them got away. He worries about word reaching the hills. Told the truth, he looks up the lane, and a goblin that ran (`yard_goblin_got_away`) is something Wendford will listen for. `remember` what he was told and by whom.
+- **Who got away.** When the yard was fought to the end (`yard_to_the_end`), a goblin ran from it or its band slipped off, Osric asks whether any of them got away. He worries about word reaching the hills. Told the truth, he looks up the lane, and a goblin that ran (`yard_goblin_got_away`) is something Wendford will listen for. `remember` what he was told and by whom.
 - **The prisoner.** Somebody asks what is to be done with the goblin, if he is here or the green has heard of him. The question goes to whoever gave him their word (`promised_snitt_his_freedom`), else to whoever's knot is on him, as the engine shows, else to whoever carries his blade, else to all of them. What the company answers last is what happens. The same for anyone taken in the cellar, Gritch by name; if somebody gave Gritch their word, ask whether it stands. `remember` the answer.
 - **The pay.** Before the purse moves, let the green hear what it is next to: Bertil's millstone isn't paid for, and two days of a dead mill is two days he can't pay the man who lent it. Osric doesn't look round. Then:
   - The sum is what was agreed: forty on `pay_forty`, else thirty on `pay_thirty`, else twenty. With no terms agreed he offers twenty now, as thanks; wages refused stay refused. Osric `give`s it to whoever won the bargain, and if nobody did or they are dead, to the human's character (then to the first of the party who lives). Sharing is the party's own.
