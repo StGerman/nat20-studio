@@ -2,7 +2,7 @@
 place: larder_gate
 title: Ten names
 title_ru: Десять имён
-matters: "Sir Vane calls ten names once each, and two men could answer to Amos. The player has six names to settle who goes to the wall, and silence sends another prisoner from beside the beds."
+matters: "Sir Vane calls ten names once each, and two men could answer to Amos. The player has six names to settle who goes to the wall, and saying nothing is a choice too."
 beat: social
 target_minutes: 25
 here: [captain, knight, nan, greta, amos, orm]
