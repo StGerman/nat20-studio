@@ -10,7 +10,7 @@ Add that Wenna is with them, if she is. With the sluice down, the gate hangs ove
 
 **What the characters can notice**
 
-- The woodpile is higher than a man and its top is trampled flat. The stone trough is full, and a body can crouch behind it.
+- The woodpile is stacked chest-high and its top is trampled flat. The stone trough is full, and a body can crouch behind it.
 - The sluice gate is down, let down neatly, its chain hooked, nothing broken: somebody who knew the mill stopped the wheel. When somebody raises it, the wheel starts, and the village will hear. `remember` who.
 - The teeth are stained green: the Nettle Tooth, from the hills.
 
