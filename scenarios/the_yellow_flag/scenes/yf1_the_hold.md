@@ -2,6 +2,7 @@
 place: beast_ship_hold
 title: The empty cage
 title_ru: Пустая клетка
+matters: "Lora is the ship's keeper and its tiger, and the clerk cannot make her count as both without a name beside hers. The player can vouch for her, keep quiet or refuse, with her daughter watching from the hatch."
 beat: social
 target_minutes: 25
 here: [lora, loras_girl, quarantine_clerk]

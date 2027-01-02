@@ -2,6 +2,7 @@
 place: larder_gate
 title: The clean shirt
 title_ru: Чистая рубаха
+matters: "Greta wants her husband Orm out by breakfast, and Amos, whose prison month Orm is serving, is in no hurry to relieve him. The player decides whose errand to carry inside the wall, or whether to sleep outside."
 beat: social
 target_minutes: 25
 here: [amos, greta, captain, knight]

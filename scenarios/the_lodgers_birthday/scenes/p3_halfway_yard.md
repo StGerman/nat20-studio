@@ -2,6 +2,7 @@
 place: halfway_yard
 title: The Halfway
 title_ru: «На полпути»
+matters: "Hannah will lie for a guest who asks, a goblin is after Edna's rye, and a knight needs a way out of a dragon. The player can follow any of them and rehearse a trick of their own."
 here: [hannah, edna, jessa, show_owner]
 company: [saltmouth, halfway]
 enter: yard_gate
