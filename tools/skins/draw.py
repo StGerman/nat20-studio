@@ -375,6 +375,110 @@ def bed_side(cart_wheel, n=(420, 180)):
     return out
 
 
+def under(top, share, side=(70, 94, 116)):
+    """A slab's picture (the app's `thick_ft`): `top` in its upper `share`, and below it the slab's front."""
+    high = round(top.shape[0] * (1 / share - 1))
+    front = np.full((high, *top.shape[1:]), side, np.float32)
+    front *= 1 - .45 * np.linspace(0, 1, high, dtype=np.float32)[:, None, None]
+    cv2.line(front, (0, 2), (front.shape[1], 2), (34, 44, 56), 2, cv2.LINE_AA)
+    return np.vstack([top.astype(np.float32), front])
+
+
+def bars(n=12, size=(480, 360)):
+    """The side of a cage: iron bars between two rails, and air."""
+    wide, high = size
+    out = np.zeros((high, wide, 4), np.float32)
+    for i in range(n):
+        x = round((i + .5) * wide / n)
+        cv2.line(out, (x, 0), (x, high), (34, 40, 48, 255), 11, cv2.LINE_AA)
+        cv2.line(out, (x - 2, 0), (x - 2, high), (92, 102, 112, 255), 3, cv2.LINE_AA)
+    for y in (9, high // 2, high - 9):
+        cv2.line(out, (0, y), (wide, y), (34, 40, 48, 255), 18, cv2.LINE_AA)
+        cv2.line(out, (0, y - 3), (wide, y - 3), (84, 94, 104, 255), 5, cv2.LINE_AA)
+    return out
+
+
+def sheet(size=(260, 300), seed=5):
+    """A sheet on a line: white linen with soft folds and a wavy hem."""
+    wide, high = size
+    rng, x = np.random.default_rng(seed), np.arange(wide, dtype=np.float32)
+    fold = sum(np.sin(x / wide * 2 * np.pi * k + rng.random() * 6) / k for k in (2, 3, 5))
+    down = np.linspace(0, 1, high, dtype=np.float32)[:, None]
+    tone = 1 - .07 * (fold[None] * (.3 + .7 * down) + .6)
+    out = np.dstack([tone * c for c in (222, 230, 234)] + [np.full((high, wide), 255, np.float32)]).astype(np.float32)
+    hem = high - 12 + 7 * np.sin(x / wide * 2 * np.pi * 2.5)
+    out[np.arange(high)[:, None] > hem[None], 3] = 0
+    edge = np.stack([x, hem], 1).round().astype(np.int32)
+    cv2.polylines(out, [edge], False, (78, 90, 100, 255), 3, cv2.LINE_AA)
+    for at in (2, wide - 3):
+        cv2.line(out, (at, 0), (at, int(hem[at])), (78, 90, 100, 255), 3, cv2.LINE_AA)
+    return out
+
+
+def drain_mouth(size=(300, 220)):
+    """The mouth of a drain at the foot of a wall: dark, under an arch of stones."""
+    wide, high = size
+    out, mid = np.zeros((high, wide, 4), np.float32), (wide // 2, high)
+    for i in range(9):
+        a, b = 180 + i * 20 + 1, 180 + (i + 1) * 20 - 1
+        ring = np.vstack([cv2.ellipse2Poly(mid, (146, 206), 0, a, b, 4), cv2.ellipse2Poly(mid, (100, 152), 0, a, b, 4)[::-1]])
+        cv2.fillPoly(out, [ring], (*(float(c) * (1 + .06 * math.sin(i * 2.4)) for c in (140, 156, 166)), 255), cv2.LINE_AA)
+        cv2.polylines(out, [ring], True, (44, 54, 64, 255), 4, cv2.LINE_AA)
+    cv2.ellipse(out, mid, (100, 152), 0, 180, 360, (16, 20, 24, 255), -1, cv2.LINE_AA)
+    return out
+
+
+def grating(size=(300, 200)):
+    """An iron grating in its frame, the dark behind it."""
+    wide, high = size
+    out = np.full((high, wide, 3), (26, 30, 34), np.float32)
+    for x in range(18, wide, 33):
+        cv2.line(out, (x, 0), (x, high), (96, 104, 112), 9, cv2.LINE_AA)
+    for y in (6, high // 2, high - 6):
+        cv2.line(out, (0, y), (wide, y), (112, 120, 128), 12, cv2.LINE_AA)
+    return out
+
+
+def boards_in_frames(planks, n, size, between):
+    """Seen from above: `n` board tops side by side, each in its own outline."""
+    wide, high = size
+    out = np.full((high, wide, 3), between, np.float32)
+    wood = cv2.resize(planks[..., :3].astype(np.float32), (high, high))
+    for i in range(n):
+        a, b = round(wide * (i / n + .015)), round(wide * ((i + 1) / n - .015))
+        out[6:high - 6, a:b] = np.roll(wood, 37 * i, 1)[6:high - 6, :b - a] * (1 + .04 * (i - 1))
+        cv2.rectangle(out, (a, 6), (b, high - 7), (40, 52, 66), 6, cv2.LINE_AA)
+    return out
+
+
+def plaster(n, seed):
+    """Old limewash, patchy, with a few cracks."""
+    cloud = noise(n, n, 90, seed)[..., None]
+    out = np.array((188, 204, 212), np.float32) * (.86 + .2 * cloud)
+    rng = np.random.default_rng(seed)
+    for _ in range(5):
+        at = rng.random(2) * n
+        for _ in range(9):
+            to = at + rng.normal((4, 14), 8)
+            cv2.line(out, tuple(int(v) for v in at), tuple(int(v) for v in to), (120, 136, 146), 2, cv2.LINE_AA)
+            at = to
+    return out
+
+
+def trestles(n=3, size=(600, 240)):
+    """The front of a row of stalls: the boards' edge, and under it legs and air."""
+    wide, high = size
+    out = np.zeros((high, wide, 4), np.float32)
+    for i in range(n):
+        a, b = round(wide * (i / n + .02)), round(wide * ((i + 1) / n - .02))
+        for x, lean in ((a + 22, -10), (b - 22, 10)):
+            cv2.line(out, (x, 20), (x + lean, high), (44, 56, 70, 255), 17, cv2.LINE_AA)
+            cv2.line(out, (x, 20), (x + lean, high), (92, 120, 146, 255), 10, cv2.LINE_AA)
+        cv2.rectangle(out, (a, 0), (b, 34), (88, 116, 142, 255), -1)
+        cv2.rectangle(out, (a, 0), (b, 34), (40, 52, 66, 255), 4, cv2.LINE_AA)
+    return out
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     args.add_argument("world", type=Path)
@@ -422,6 +526,22 @@ def main():
         "half-wheel": lambda: half_wheel(got["cart-wheel"]),
         "cart-floor": lambda: np.rot90(got["planks"])[..., :3].astype(np.float32) * .62,
         "bed-side": lambda: bed_side(got["cart-wheel"]),
+        "cot": lambda: under(piece(places, "larder_ward", -12.3, 33.3, -5.15, 36.4), .37),
+        "cot-turned": lambda: under(piece(places, "larder_ward", -12.3, 33.3, -5.15, 36.4)[:, ::-1], .37),
+        "bars": bars,
+        "sheet": sheet,
+        "drain-mouth": drain_mouth,
+        "grating": grating,
+        "trestles": trestles,
+        "stall-top": lambda: boards_in_frames(got["planks"], 3, (600, 240), (150, 172, 186)),
+        "small-boat": lambda: piece(places, "wendmouth_quay", 47.5, 16.9, 51.9, 28.3),
+        "sailcloth": lambda: piece(places, "quarantine_yard_ground", 12, 3.2, 20.7, 9.2),
+        "bin-lids": lambda: boards_in_frames(got["planks"], 3, (600, 240), (60, 84, 104)),
+        "covered-load": lambda: under(piece(places, "quarantine_yard_ground", 13, 4.3, 19.8, 8.4), .39, (150, 172, 186)),
+        "rope": lambda: np.full((8, 8, 3), (104, 142, 168), np.float32),
+        "plaster": lambda: plaster(400, 3),
+        "slate": lambda: np.pad(np.full((160, 100, 3), (74, 68, 62), np.float32), ((10, 10), (10, 10), (0, 0)), constant_values=110),
+        "crate": lambda: under(piece(places, "beast_ship_hold", 10.9, -.6, 13.9, 2.1), .5),
         "sea": lambda: sea(960, 18),
     }
     for name in args.only or draw:

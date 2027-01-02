@@ -22,6 +22,8 @@ order:
   flour   `outline_ft`, `share` of it white
   floor   `outline_ft`, `stones`: beaten earth in a room, straight to its walls
   pit     `at_ft`, `radius_ft`: a dark hole, or `water` standing in it
+  mud     `outline_ft`, the sea's floor at low water, with pools
+  straw   `outline_ft`, `share`: straw trodden into a floor
   leaves  `line_ft`, `width_ft`, fallen leaves, thickest along the line
   cut     `outline_ft`, that piece of the place's painted `plan`, laid where it is
 Points are [east, north] in feet, as in the place record.
@@ -281,6 +283,29 @@ class Sheet:
         keep = np.clip((cloud - np.quantile(cloud, 1 - area["stones"])) * 9, 0, 1)
         self.stones(area, np.where(mask > .5, 5.0, -5.0), keep, salt)
 
+    def mud(self, area, n):
+        """Wet mud at low water, with water standing in its hollows."""
+        mask, cloud = self.outline(area), self.noise(9, 100 * n + 5)
+        self.lay(self.wash((120, 134, 140), 100 * n + 1), mask)
+        pool = np.clip((cloud - np.quantile(cloud[mask > .5], .72)) * 40, 0, 1)
+        self.lay(self.wash((126, 136, 132), 100 * n + 2), pool * mask)
+        edge = cv2.morphologyEx((pool > .5).astype(np.float32), cv2.MORPH_GRADIENT, np.ones((3, 3)))
+        self.lay(np.ones_like(self.img) * np.array(INK, np.float32), cv2.GaussianBlur(edge, (0, 0), 1) * mask * .8)
+
+    def straw(self, area, n):
+        """Loose straws over what is there, more of them the larger the `share`."""
+        rng, pts = np.random.default_rng(self.seed * 1000 + n), np.array(area["outline_ft"], np.float64)
+        (west, south), (east, north) = pts.min(0), pts.max(0)
+        over = np.zeros((self.h, self.w, 4), np.float32)
+        for _ in range(int((east - west) * (north - south) * 26 * area["share"])):
+            x, y = self.px(np.array([west + (east - west) * rng.random(), south + (north - south) * rng.random()]))
+            a, size = rng.random() * math.pi, self.k * (.3 + .5 * rng.random())
+            ends = np.round(np.array([[x - math.cos(a) * size, y - math.sin(a) * size], [x + math.cos(a) * size, y + math.sin(a) * size]]) * 8)
+            tone = 1 + rng.normal(0, .09)
+            for colour, wide in ((INK, .11), ((134, 184, 208), .06)):
+                cv2.polylines(over, [ends.astype(np.int32)], False, (*(c * tone for c in colour), 255), max(1, round(self.k * wide)), cv2.LINE_AA, 3)
+        self.lay(over[..., :3], np.clip(over[..., 3] / 255, 0, 1) * self.outline(area))
+
     def leaves(self, area, n):
         """Fallen leaves, so that a tree is seen from straight above too."""
         rng, line = np.random.default_rng(self.seed * 1000 + n), LineString(area["line_ft"])
@@ -473,7 +498,7 @@ def main():
                 sheet.along(area, strip)
             case "chain":
                 sheet.chain(area)
-            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" as kind:
+            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" | "straw" | "mud" as kind:
                 getattr(sheet, kind)(area, n + 1)
             case "cut":
                 sheet.cut(area, places, record)

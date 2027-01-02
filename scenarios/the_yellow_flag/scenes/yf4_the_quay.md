@@ -5,6 +5,7 @@ title_ru: С носа
 matters: "There is one lamp and one tired drawing hand for the girl who wants her face drawn and a whole line of newcomers. The player chooses who gets the light, or finds a way to spare the hand."
 beat: social
 target_minutes: 15
+hour: night
 here: [harbourmasters_boy, quarantine_clerk, loras_girl, ships_mate]
 later: [lora]
 light: dim
