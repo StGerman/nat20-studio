@@ -157,7 +157,7 @@
             {"shape": "line", "points_ft": [[11.3, 6.93], [41.7, 10.07]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
             {"shape": "line", "points_ft": [[40.32, 9.84], [60.68, 14.56]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
             {"shape": "line", "points_ft": [[59.31, 14.27], [78.5, 17.8]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
-            {"shape": "line", "points_ft": [[79, 17.5], [79, 31.7]], "height_ft": 7, "thick_ft": 3, "skin": "bramble"},
+            {"shape": "line", "points_ft": [[79, 17.5], [79, 28]], "height_ft": 7, "thick_ft": 3, "skin": "bramble"},
             {"shape": "line", "points_ft": [[7.6, -6.9], [36.7, -8.03]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
             {"shape": "line", "points_ft": [[35.32, -8.16], [55.68, -3.24]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
             {"shape": "line", "points_ft": [[54.32, -3.55], [78.68, 1.95]], "height_ft": 7, "thick_ft": 3.2, "skin": "bramble"},
