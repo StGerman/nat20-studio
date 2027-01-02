@@ -4,8 +4,8 @@
     "name": "The mill's storeroom",
     "name_ru": "Кладовая мельницы",
     "ground": "indoors",
-    "look": "A long, dim storeroom white with flour: sacks slit open, grain trodden into the boards, barrels by a cold hearth, a hatch open in the floor over a ladder, and at the far end a stair going down into the dark.",
-    "look_ru": "Длинная полутёмная кладовая, белая от муки: мешки вспороты, зерно втоптано в доски, у холодного очага бочки, в полу открыт люк над приставной лестницей, а в дальнем конце ступени уходят вниз, в темноту.",
+    "look": "A long, dim storeroom white with flour: sacks slit open, grain trodden into the boards, barrels by a cold hearth, a shut hatch in the floor, and at the far end a stair going down into the dark.",
+    "look_ru": "Длинная полутёмная кладовая, белая от муки: мешки вспороты, зерно втоптано в доски, у холодного очага бочки, в полу закрытый люк, а в дальнем конце ступени уходят вниз, в темноту.",
     "anchors": [
         {
             "id": "storeroom_door",
@@ -165,8 +165,8 @@
             "time": "any",
             "when": "captive_roped",
             "people": [],
-            "shows": "Your prisoner sits by the open hatch, one wrist roped to a post, grinning; one eye is bigger than the other, and a scuffed belt bag hangs across his chest.",
-            "shows_ru": "Ваш пленник сидит у открытого люка, одно запястье привязано к столбу, и скалится; один глаз у него больше другого, через грудь висит потёртая бананка.",
+            "shows": "Your prisoner sits by the hatch, one wrist roped to a post, grinning; one eye is bigger than the other, and a scuffed belt bag hangs across his chest.",
+            "shows_ru": "Ваш пленник сидит у люка, одно запястье привязано к столбу, и скалится; один глаз у него больше другого, через грудь висит потёртая бананка.",
             "focus": {
                 "x": 0.47,
                 "y": 0.47

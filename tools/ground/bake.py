@@ -347,14 +347,15 @@ class Sheet:
         self.lay(np.ones_like(self.img) * np.array(FLOUR, np.float32), thick * speck * self.outline(area, .8))
 
     def cut(self, area, places, record):
-        """A piece of the place's own painted plan, at its own spot."""
+        """A piece of the place's own painted plan, at its own spot or `from_ft` [east, north] away from it."""
         plan = next(p for p in record["plans"] if p["file"] == area["plan"])
         art, f = cv2.imread(str(places / "plans" / plan["file"])).astype(np.float32), plan["frame_ft"]
         yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
         east = self.frame["west_ft"] + (xx + .5) / self.k
         north = self.frame["north_ft"] - (yy + .5) / self.k
-        u = (east - f["west_ft"]) / (f["east_ft"] - f["west_ft"]) * art.shape[1] - .5
-        v = (f["north_ft"] - north) / (f["north_ft"] - f["south_ft"]) * art.shape[0] - .5
+        aside = area.get("from_ft", [0, 0])
+        u = (east + aside[0] - f["west_ft"]) / (f["east_ft"] - f["west_ft"]) * art.shape[1] - .5
+        v = (f["north_ft"] - north - aside[1]) / (f["north_ft"] - f["south_ft"]) * art.shape[0] - .5
         got = cv2.remap(art, u.astype(np.float32), v.astype(np.float32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
         self.lay(got * area.get("tone", 1), self.outline(area, area.get("soft_ft", .05)))
 

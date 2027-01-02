@@ -4,6 +4,7 @@
   "base": "dark",
   "areas": [
     {"kind": "floor", "outline_ft": [[-35, -2.7], [35, -2.7], [35, 42], [-35, 42]], "stones": 0.3},
-    {"kind": "cut", "plan": "mill-cellar-day-light.jpg", "outline_ft": [[-2, -14.3], [7, -14.3], [7, -2.6], [-2, -2.6]], "soft_ft": 0.08}
+    {"kind": "cut", "plan": "mill-cellar-day-light.jpg", "from_ft": [4, 0], "outline_ft": [[-2.5, -14.25], [2.5, -14.25], [2.5, -2.6], [-2.5, -2.6]], "soft_ft": 0.08},
+    {"kind": "cut", "plan": "mill-cellar-day-light.jpg", "from_ft": [4, 5.97], "outline_ft": [[-2.5, -18.2], [2.5, -18.2], [2.5, -14.2], [-2.5, -14.2]], "soft_ft": 0.08}
   ]
 }
