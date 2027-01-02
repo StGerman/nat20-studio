@@ -2,6 +2,7 @@
 place: halfway_yard
 title: Room above the marks
 title_ru: Место над подписями
+matters: "The carters want guards to Wendford, and one line of their paper is left for the newcomer's own words, which somebody will argue with. A newcomer who held back at the gate can still join the company here."
 here: [hannah, edna, show_owner, eldest_carter]
 company: [saltmouth, halfway]
 enter: wagon_tailboard

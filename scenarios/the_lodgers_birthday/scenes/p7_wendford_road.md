@@ -2,6 +2,7 @@
 place: river_road
 title: The empty bridge
 title_ru: Пустой мост
+matters: "Edna and Jessa expect to walk home from the green alone, and Edna remembers how her rye was settled. The player can pay a debt, offer them company, or see their line on the carters' paper put to use."
 here: [edna, jessa, eldest_carter]
 company: [saltmouth, halfway]
 enter: by_the_wagon

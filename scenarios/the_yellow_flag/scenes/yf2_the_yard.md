@@ -2,6 +2,7 @@
 place: quarantine_yard_ground
 title: The land gate
 title_ru: Ворота на сушу
+matters: "The beasts are hungry and the mate will not spend the hands' pay on them, while the clerk wants witnesses for everything. The player can bargain, buy, sell, open a gate or refuse, and somebody else lives with it."
 beat: exploration
 target_minutes: 25
 here: [loras_girl, quarantine_clerk, ships_mate]

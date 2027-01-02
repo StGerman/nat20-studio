@@ -2,6 +2,7 @@
 place: funeral_road
 title: The dry hour
 title_ru: Сухой час
+matters: "Della wants her boards and the hoard she is sure is under the hill, while the hollow's doors come down the drain on her. The player chooses what to reach for first, with people in harm's way."
 beat: fight
 target_minutes: 20
 enter: bearers_ramp
@@ -72,6 +73,7 @@ Two planks slide out, neat as you please. Then a green door, sideways. Then a re
 - The bar lies across the path when it's over, if it was here. Show somebody picking it up, and say who: it's wanted in the next scene.
 - **What comes after him.** The pool doesn't stop because the doors have. It comes through between them, black and knee deep, over everybody's boots, past the hole and down the path to the ford. Everybody is wet, and there's ice in it.
 - Pim comes out on his front, and he isn't breathing. Stay there. Nobody has to roll, and nobody tells them what to do: ask who gets to him, and what they do with their hands. He brings up a great deal of brown water, and then he shakes, and it's some time before there's a word out of him. If nobody goes, Della does. The knocker is in his fist. It's come off. He looks at it, and at the door it came from. First he wants to know what time it is. If anybody asks what he was doing: "It's ours." If anybody asks what he thought would happen: "They go in one at a time."
+- When he has asked what time it is, the work here is done. If he was never in the drain, it's done when the doors have gone by. If he's dead, it's done when they've said who carries him, and not before they want to go. Somebody will want to run down and warn the houses: a lamp is swinging at the ford already, and a voice shouts up that everybody's out and on the hill. Then the shouting for the iron starts at the top.
 - If the knocking stopped before anything opened: when the doors come away, he's there. Say it once. "Pim is dead. He drowned." Della takes her hat off. Stay there as long as anybody wants to, and ask who carries him.
 - Della's out by a hill as well as an hour. If somebody asks what she's digging for, she tells them, it's too late for secrets: five bands, and nobody has ever seen him spend it. Her shovel has found rock. She shows the rubbing that told her. "Treasure coming out, see? Four men, and it's heavy." It's off the other end of the same stone as on the stair: bearers with toothed poles, and the waves on their right. It's broken off on the left, through a thumb.
 

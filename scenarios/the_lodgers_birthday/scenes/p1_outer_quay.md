@@ -2,6 +2,7 @@
 place: cork_outer_quay
 title: The outer quay
 title_ru: Внешняя пристань
+matters: "The boy wants his leather tube kept dry, and the boatman loves shouting a passenger's business across the water. The hero is alone here, and the player decides what Saltmouth hears of them first."
 here: [harbourmasters_boy, boatman]
 company: []
 enter: tower_way
