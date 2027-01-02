@@ -4,7 +4,7 @@ One night for four hired blades, about 90 minutes. They go up into the hills aft
 
 ## What the party knows
 
-What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell's mill for its grain. The grain was tribute for somebody the goblins call the Hollow King, up in the barrows, and their boss Gritch hit a man for saying the name. Read the deeds and what you remembered (`made_terms_with_gritch` counts as `bought_wenna_from_gritch` if coin or grain went home with him, and as `let_gritch_go` if nothing did); never tell a player what they chose there.
+What *The Silent Mill* left them with. A band called the Nettle Tooth took Pell's mill for its grain. The grain was tribute for somebody the goblins call the Hollow King, up in the barrows, and their boss Gritch hit a man for saying the name. Read the deeds and what you remembered (`made_terms_with_gritch` counts as `bought_wenna_from_gritch` if coin or grain went home with him, and as `let_gritch_go` if nothing did; `left_wenna_at_the_mill` counts as `turned_the_mill_down` if she lives and Gritch still has the mill (none of `fought_gritch_for_wenna`, `gritch_got_away`, `made_terms_with_gritch`, `bought_wenna_from_gritch` and `killed_gritch`), except that the company did go in); never tell a player what they chose there.
 
 ## The truth (the Narrator only)
 
@@ -66,7 +66,7 @@ Name no other sums. Coin moves with `give`, between two people side by side. Nob
 - Mott: the oldest of his hands (one of the four, a `goblin_warrior`) has his lines from then on, and his place at the gate. Nobody knows which door is whose any more.
 - Della: her net stays across the drain, and the receipt is in her hat.
 - Wenna: Osric takes her lantern and her place, if he's alive.
-- Osric, if `killed_osric_hale`: he's nowhere in this quest. With Wenna dead or never brought home as well, nobody comes up from Wendford at all, and the company are the only ones here from the valley. Mott says himself where west goes. On the hill the stone stands empty, and nobody holds the gate but the company: what Wenna or Osric would say there, somebody from the hollow asks them instead. "You're from down there. What do they live on?"
+- Osric, if `killed_osric_hale`: he's nowhere in this quest. With Wenna dead as well, nobody comes up from Wendford at all, and the company are the only ones here from the valley. Mott says himself where west goes. On the hill the stone stands empty, and nobody holds the gate but the company: what Wenna or Osric would say there, somebody from the hollow asks them instead. "You're from down there. What do they live on?"
 
 ## If the party falls
 
