@@ -5,13 +5,15 @@
 
 A stone wall, staves, sackcloth, a bin's lid and the like are drawn from noise and ink, in the brush
 of `tools/ground/bake.py`. A cottage's wall, a door, a cart's wheel and a hedge with blackberries on it
-are cut from or drawn over the painted skins that lie beside them. The same call always gives the same
+are cut from or drawn over the painted skins that lie beside them, and a boat, a bed, a load of hay or
+a slate roof from the painted plans of the places (MAP-102). `sea` is a swatch for the ground tool. The same call always gives the same
 pictures. What they are laid on is `skins.json`'s business.
 
 Needs what `tools/ground/bake.py` needs.
 """
 
 import argparse
+import json
 import math
 import sys
 from pathlib import Path
@@ -304,12 +306,82 @@ def wheel(mill_wheel):
     return cv2.resize(out[edge:n - edge, edge:n - edge], (256, 256), interpolation=cv2.INTER_AREA)
 
 
+def piece(places, place, west, south, east, north):
+    """That much of a place's painted plan, in the feet of its record."""
+    plan = json.loads((places / f"{place}.json").read_text())["plans"][0]
+    art, f = cv2.imread(str(places / "plans" / plan["file"])).astype(np.float32), plan["frame_ft"]
+    k = art.shape[1] / (f["east_ft"] - f["west_ft"])
+    x, y = (lambda e: round((e - f["west_ft"]) * k)), (lambda n: round((f["north_ft"] - n) * k))
+    return art[y(north):y(south), x(west):x(east)]
+
+
+def round_about(img, share=.1):
+    """The same picture, a little narrower, whose left side goes on from its right one."""
+    over = round(img.shape[1] * share)
+    a = np.linspace(0, 1, over, dtype=np.float32)[None, :, None]
+    out = img[:, :-over].copy()
+    out[:, :over] = img[:, :over] * a + img[:, -over:] * (1 - a)
+    return out
+
+
+def sea(n, seed):
+    """Deep water with a little wind on it; it goes on from itself on all four sides."""
+    rng = np.random.default_rng(seed)
+    wave = np.hypot(np.fft.fftfreq(n)[:, None] * n / 2.2, np.fft.fftfreq(n)[None] * n)
+    cloud = np.fft.ifft2(np.fft.fft2(rng.normal(size=(n, n))) * np.exp(-(wave / 5) ** 2)).real
+    img = np.array((122, 121, 109), np.float32) * (1 + .035 * (cloud / cloud.std()))[..., None]
+    for i in range(46):
+        x, y, long = rng.random() * n, rng.random() * n, n * (.06 + .16 * rng.random())
+        t = np.linspace(0, 1, 14)
+        bend = np.sin(t * math.pi * (1 + 2 * rng.random()) + rng.random() * 6) * n * .004
+        for dx in (-n, 0, n):
+            for dy in (-n, 0, n):
+                at = np.stack([x + dx + t * long, y + dy + bend], 1)
+                line(img, at, n / 420, (172, 172, 162) if i % 3 else (84, 86, 82), .55)
+    return img
+
+
+def window():
+    """Small panes behind a wooden frame."""
+    img = rim(wash(192, 160, WOOD, 21), 4)
+    for x in range(3):
+        for y in range(3):
+            pane = img[18 + y * 53:65 + y * 53, 16 + x * 44:56 + x * 44]
+            pane[:] = rim(wash(*pane.shape[:2], (96, 92, 78), 30 + x + 3 * y, .5), 2)
+    return img
+
+
+def half_wheel(cart_wheel):
+    """An inn's sign: the upper half of a wheel, painted red."""
+    out = cart_wheel[:136].astype(np.float32)
+    grey = out[..., :3].mean(2, keepdims=True) / 150
+    out[..., :3] = np.array((62, 72, 150), np.float32) * grey
+    return out
+
+
+def bed_side(cart_wheel, n=(420, 180)):
+    """Any side of a bed on four small wheels: a board, two posts, and air beneath."""
+    wide, high = n
+    out = np.zeros((high, wide, 4), np.float32)
+    out[:86, :, :3], out[:86, :, 3] = (96, 128, 158), 255
+    for x in (0, wide - 26):
+        out[:128, x:x + 26, :3], out[:128, x:x + 26, 3] = (82, 112, 140), 255
+    for y in (4, 44, 84):
+        cv2.line(out, (0, y), (wide, y), (34, 44, 56, 255), 3, cv2.LINE_AA)
+    wheel = cv2.resize(cart_wheel.astype(np.float32), (72, 72), interpolation=cv2.INTER_AREA)
+    for x in (4, wide - 76):
+        held = wheel[..., 3:] / 255
+        out[high - 72:, x:x + 72] = out[high - 72:, x:x + 72] * (1 - held) + wheel * held
+    return out
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     args.add_argument("world", type=Path)
     args.add_argument("--only", nargs="*", help="these alone")
     args = args.parse_args()
-    folder = args.world / "places" / "skins"
+    places = args.world / "places"
+    folder = places / "skins"
     got = {p.stem: cv2.imread(str(p), cv2.IMREAD_UNCHANGED) for p in folder.glob("*.webp")}
     wall = got["mill-wall"]
     draw = {
@@ -337,9 +409,23 @@ def main():
         "cottage-wall": lambda: wall[:, 818:1578],
         "cottage-side": lambda: wall[:, 200:840],
         "door": lambda: cv2.resize(wall[138:350, 1172:1302], None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC),
+        "slates": lambda: round_about(piece(places, "halfway_yard", -40, 41, -18, 46.3)),
+        "thatch": lambda: np.minimum(round_about(np.rot90(piece(places, "halfway_yard", 35.4, -3, 41.2, 19))), (128, 158, 176)),
+        "stars": lambda: piece(places, "halfway_yard", -9.6, -7.8, 17.2, -3.4),
+        "hay": lambda: piece(places, "halfway_yard", -35.8, 16.7, -28.7, 20.2),
+        "wool": lambda: piece(places, "halfway_yard", -35.8, 8.2, -28.7, 12),
+        "bed": lambda: piece(places, "halfway_yard", .8, 14, 4.7, 21.6),
+        "bale": lambda: piece(places, "wendmouth_quay_gate", 21.7, -4.4, 25.1, -1.4),
+        "long-boat": lambda: piece(places, "wendmouth_quay_gate", -16.5, -28, 13.5, -23.5),
+        "town-wall": lambda: rubble(512, 1024, 16, 17, .9) * np.array((1.03, 1, .96), np.float32),
+        "window": window,
+        "half-wheel": lambda: half_wheel(got["cart-wheel"]),
+        "cart-floor": lambda: np.rot90(got["planks"])[..., :3].astype(np.float32) * .62,
+        "bed-side": lambda: bed_side(got["cart-wheel"]),
+        "sea": lambda: sea(960, 18),
     }
     for name in args.only or draw:
-        out = folder / f"{name}.webp"
+        out = (Path(__file__).parent.parent / "ground" / "swatches" if name == "sea" else folder) / f"{name}.webp"
         cv2.imwrite(str(out), np.clip(draw[name](), 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 86])
         print(f"{out}: {out.stat().st_size // 1024} KB")
 

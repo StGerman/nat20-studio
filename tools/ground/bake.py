@@ -15,6 +15,7 @@ order:
   earth   `outline_ft`; `stones` from 0 (none) to 1 (paved); `worn_ft`, the paths feet have swept
   road    `line_ft`, `width_ft`
   water   `line_ft`, `width_ft`
+  sea     `outline_ft`, open water up to a straight edge
   chain   `line_ft`, an iron chain lying there, link by link
   ditch   `line_ft`, `width_ft`, a wet ditch
   boards  `outline_ft`, a floor of boards that run north, `board_ft` wide
@@ -39,6 +40,7 @@ from scipy.spatial import ConvexHull
 from shapely.geometry import LineString, Point, Polygon
 
 PX_PER_FT = 30
+SEA_FT = 32  # how wide one copy of the sea is, here and in the app
 SWATCHES = Path(__file__).parent / "swatches"
 EARTH = (158, 184, 201)  # colours are BGR, as OpenCV keeps them
 GRASS = (167, 186, 186)
@@ -240,6 +242,13 @@ class Sheet:
                         borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         self.lay(got[..., :3], got[..., 3] / 255 * (best <= width / 2))
 
+    def sea(self, area, n):
+        tile = cv2.imread(str(SWATCHES / "sea.webp")).astype(np.float32)
+        size = round(SEA_FT * self.k)
+        tile = cv2.resize(tile, (size, size), interpolation=cv2.INTER_AREA)
+        copies = (self.h // size + 1, self.w // size + 1, 1)
+        self.lay(np.tile(tile, copies)[:self.h, :self.w], self.outline(area))
+
     def chain(self, area):
         """Iron links along a line, one flat, the next on its edge."""
         line, step = LineString(area["line_ft"]), .42
@@ -347,14 +356,15 @@ class Sheet:
         self.lay(np.ones_like(self.img) * np.array(FLOUR, np.float32), thick * speck * self.outline(area, .8))
 
     def cut(self, area, places, record):
-        """A piece of the place's own painted plan, at its own spot."""
+        """A piece of the place's own painted plan, at its own spot or `from_ft` [east, north] away from it."""
         plan = next(p for p in record["plans"] if p["file"] == area["plan"])
         art, f = cv2.imread(str(places / "plans" / plan["file"])).astype(np.float32), plan["frame_ft"]
         yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
         east = self.frame["west_ft"] + (xx + .5) / self.k
         north = self.frame["north_ft"] - (yy + .5) / self.k
-        u = (east - f["west_ft"]) / (f["east_ft"] - f["west_ft"]) * art.shape[1] - .5
-        v = (f["north_ft"] - north) / (f["north_ft"] - f["south_ft"]) * art.shape[0] - .5
+        aside = area.get("from_ft", [0, 0])
+        u = (east + aside[0] - f["west_ft"]) / (f["east_ft"] - f["west_ft"]) * art.shape[1] - .5
+        v = (f["north_ft"] - north - aside[1]) / (f["north_ft"] - f["south_ft"]) * art.shape[0] - .5
         got = cv2.remap(art, u.astype(np.float32), v.astype(np.float32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
         self.lay(got * area.get("tone", 1), self.outline(area, area.get("soft_ft", .05)))
 
@@ -463,7 +473,7 @@ def main():
                 sheet.along(area, strip)
             case "chain":
                 sheet.chain(area)
-            case "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" as kind:
+            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" as kind:
                 getattr(sheet, kind)(area, n + 1)
             case "cut":
                 sheet.cut(area, places, record)

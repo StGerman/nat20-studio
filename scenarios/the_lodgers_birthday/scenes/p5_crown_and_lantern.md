@@ -4,6 +4,7 @@ title: A good look
 title_ru: Хорошенько посмотреть
 matters: "Hannah shows the Lodger, a dead man nobody has claimed, to every stranger in case one knows him. Jessa is saving to buy him before anyone else can, and the player may pay, claim, speak for him or pass."
 light: dim
+hour: night
 here: [hannah, jessa]
 later: [edna, eldest_carter]
 company: [saltmouth, halfway]
