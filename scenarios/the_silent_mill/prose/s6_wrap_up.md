@@ -25,7 +25,7 @@ If she is still at the mill, alive or dead, read this instead: Half of Wendford 
 
 - **What the green asks.** It wants to know how she was got back, who did what, and what is to be done with anyone taken. Each question goes to whoever it belongs to and waits for an answer, and the player's comes first. What a goblin saw, the green doesn't know until somebody says it.
 - **How she was got back.** Fought for: the green is loud. Bought (`bought_wenna_from_gritch`) or bargained for (`made_terms_with_gritch`): Wenna says so, and Bertil looks at the turning wheel and wonders what they will grind, if the grain went too. It changes no sum.
-- **Who got away.** When the yard was fought to the end (`yard_to_the_end`), a goblin ran from it or its band slipped off, Osric asks whether any of them got away. He worries about word reaching the hills. Told the truth, he looks up the lane, and a goblin that ran (`yard_goblin_got_away`) is something Wendford will listen for. `remember` what he was told and by whom.
+- **Who got away.** When the yard was fought to the end (`yard_to_the_end`), a goblin ran from it or its band slipped off, Osric asks whether any of them got away. He worries about word reaching the hills. Told the truth, he looks up the lane, and a goblin that ran (`yard_goblin_got_away`, or what you remembered of it) is something Wendford will listen for. `remember` what he was told and by whom.
 - **The prisoner.** Somebody asks what is to be done with the goblin, if he is here or the green has heard of him. The question goes to whoever gave him their word (`promised_snitt_his_freedom`), else to whoever's knot is on him, as the engine shows, else to whoever carries his blade, else to all of them. What the company answers last is what happens. The same for anyone taken in the cellar, Gritch by name; if somebody gave Gritch their word, ask whether it stands. `remember` the answer.
 - **The pay.** Before the purse moves, let the green hear what it is next to: Bertil's millstone isn't paid for, and two days of a dead mill is two days he can't pay the man who lent it. Osric doesn't look round. Then:
   - The sum is what was agreed: forty on `pay_forty`, else thirty on `pay_thirty`, else twenty. With no terms agreed he offers twenty now, as thanks; wages refused stay refused. Osric `give`s it to whoever won the bargain, and if nobody did or they are dead, to the human's character (then to the first of the party who lives). Sharing is the party's own.
@@ -63,6 +63,6 @@ The purse, one if it holds; none if coin left Osric any way but his own `give`:
 - `took_wendfords_pay`: Osric's `give` of the pay went through, the company kept it, and no coin went to Bertil in this scene.
 - `left_the_pay_with_osric`: the company has none of the pay, refused in Scene 1 or here, or given back, and no coin went to Bertil in this scene. Never when Wenna died or is still at the mill: no pay was due.
 
-Wenna, alone and last:
+Wenna, when nobody brought her home, in place of the purse's:
 
-- `left_wenna_at_the_mill`: she is alive in the cellar, as far as anyone here knows, and the company goes no further. Call none of the purse's.
+- `left_wenna_at_the_mill`: she is in the cellar still, alive or dead, and the company goes no further.
