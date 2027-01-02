@@ -479,6 +479,209 @@ def trestles(n=3, size=(600, 240)):
     return out
 
 
+def turf(n, seed):
+    """Turf on a roof: cut from our painted grass, laid with a brush and darkened; it repeats."""
+    rng, img = np.random.default_rng(seed), wash(n, n, (92, 124, 122), seed, .3)
+    img = (img + np.roll(img[::-1, ::-1], (n // 2, n // 2), (0, 1))) / 2
+    blades = np.zeros((n, n), np.float32)
+    for _ in range(n * 2):
+        x, y, lean = rng.random() * n, rng.random() * n, rng.normal(0, 3)
+        tone = (74, 104, 98) if rng.random() < .6 else (128, 158, 152)
+        for dx in (-n, 0, n):
+            for dy in (-n, 0, n):
+                if -20 < x + dx < n + 20 and -20 < y + dy < n + 20:
+                    line(img, [(x + dx, y + dy), (x + dx + lean, y + dy - 11)], 2, tone, .7)
+    return img
+
+
+def peat(h, w, seed):
+    """A bank of peat as the spades left it: black, in cuts a spade wide."""
+    rng, img = np.random.default_rng(seed), wash(h, w, (38, 48, 62), seed, .35)
+    for row in range(3):
+        top, low = h * row / 3, h * (row + 1) / 3
+        line(img, hand((0, low), (w, low), rng, 2), 3, (22, 28, 36))
+        for i in range(12):
+            x = w * (i + (row % 2) * .5) / 12
+            line(img, hand((x, top), (x + rng.normal(0, 2), low), rng, 1.5, 5), 3, (22, 28, 36))
+            line(img, hand((x + 4, top + 3), (x + 4, low - 3), rng, 1.5, 5), 2, (70, 84, 100), .6)
+    return img
+
+
+def slab(h, w, seed, tone=(148, 158, 162)):
+    """One old stone slab from above, worn, with a crack or two."""
+    rng, img = np.random.default_rng(seed), wash(h, w, tone, seed, .3)
+    for _ in range(3):
+        x, y = rng.random() * w, rng.random() * h
+        line(img, hand((x, y), (x + rng.normal(0, w * .2), y + rng.normal(0, h * .5)), rng, 3), 2, strength=.45)
+    return rim(img, 4)
+
+
+def carved_slab(seed=31):
+    """The slab on the landing: bearers in a row with toothed poles, waves, three notches, under wet leaves."""
+    h, w = 320, 640
+    rng, img = np.random.default_rng(seed), slab(h, w, seed)
+    for i in range(6):
+        x = 210 + i * 62
+        cv2.circle(img, (x, 118), 11, (96, 106, 112), 3, cv2.LINE_AA)
+        line(img, [(x, 130), (x - 3, 186)], 5, strength=.6)
+        for foot in (-14, 10):
+            line(img, [(x - 3, 186), (x + foot, 226)], 4, strength=.6)
+        line(img, [(x - 24, 150), (x + 38, 138)], 4, strength=.6)
+        for tooth in range(5):
+            line(img, [(x - 20 + tooth * 13, 149 - tooth * 2.5), (x - 20 + tooth * 13, 158 - tooth * 2.5)], 3, strength=.6)
+    for i in range(3):
+        cv2.rectangle(img, (150, 110 + i * 38), (168, 128 + i * 38), (62, 70, 76), -1, cv2.LINE_AA)
+    for i in range(4):
+        x = np.arange(28, 120, 6)
+        line(img, np.stack([x, 90 + i * 44 + 8 * np.sin(x / 9)], 1), 4, strength=.6)
+    broken = np.array([(w, 0), (w - 40, 0), (w - 62, 90), (w - 34, 160), (w - 58, 240), (w - 30, h), (w, h)], np.int32)
+    cv2.fillPoly(img, [broken], (70, 84, 84), cv2.LINE_AA)
+    line(img, broken[1:-1], 6)
+    for i in range(430):
+        # the leaves lie over the notches, the men and their poles; the waves, the broken edge and one pole's end are bare
+        x, y, a = 138 + rng.random() * 392, rng.random() * h, rng.random() * 180
+        if x > 470 and 110 < y < 190 or i > 400 and (x := rng.random() * w) < 0:
+            continue
+        tone = [(44, 84, 118), (52, 104, 140), (40, 66, 92)][rng.integers(3)]
+        cv2.ellipse(img, (int(x), int(y)), (17, 8), a, 0, 360, tone, -1, cv2.LINE_AA)
+        cv2.ellipse(img, (int(x), int(y)), (17, 8), a, 0, 360, INK, 2, cv2.LINE_AA)
+    return img
+
+
+def groove(seed=33):
+    """A long stone with a groove down it, polished like the inside of a bowl; 4 feet by 74."""
+    h, w = 1776, 96
+    rng, img = np.random.default_rng(seed), wash(h, w, (146, 156, 160), seed, .3)
+    x = (np.arange(w) + .5) / w * 2 - 1
+    bowl = np.clip(1 - (x / .68) ** 2, 0, 1)
+    shade = np.where(np.abs(x) < .68, .74 + .5 * bowl ** .8 + .1 * x, 1)
+    img *= shade[None, :, None]
+    for side in (.16, .84):
+        line(img, hand((w * side, 0), (w * side, h), rng, 1.5, 40), 3)
+    for at in range(0, h, 148):
+        for a, b in ((0, .16), (.84, 1)):
+            line(img, [(w * a, at), (w * b, at + 2)], 3)
+    return img
+
+
+def doorway(size=(200, 240), seed=35):
+    """A hole in a bank where a door used to hang: two posts, a lintel and the dark."""
+    wide, high = size
+    out = np.zeros((high, wide, 4), np.float32)
+    out[..., 3] = 255
+    out[..., :3] = boards(high, wide, 5, seed, (74, 96, 112))
+    cv2.rectangle(out, (30, 34), (wide - 30, high), (20, 24, 28, 255), -1)
+    cv2.rectangle(out, (30, 34), (wide - 30, high + 8), (*INK, 255), 4, cv2.LINE_AA)
+    return out[..., :3].copy()
+
+
+def blanket(colour, band, seed, size=(200, 240)):
+    """A blanket hung where a door used to hang, with the dark beside it."""
+    wide, high = size
+    img, rng = doorway(size, seed), np.random.default_rng(seed)
+    x = np.arange(wide, dtype=np.float32)
+    fold = 1 + .1 * np.sin(x / wide * 2 * np.pi * 3.2 + seed) + .05 * np.sin(x / wide * 2 * np.pi * 7)
+    cloth = wash(high, wide, colour, seed, .2)
+    for at in (.2, .72):
+        cloth[int(high * at):int(high * at) + 16] = band
+    cloth *= fold[None, :, None]
+    edge = np.array([(22, 22), (wide - 40, 24), (wide - 58, high * .6), (wide - 44, high - 8), (26, high - 14)], np.int32)
+    mask = np.zeros((high, wide), np.uint8)
+    cv2.fillPoly(mask, [edge], 255, cv2.LINE_AA)
+    img = img * (1 - mask[..., None] / 255.) + cloth * (mask[..., None] / 255.)
+    line(img, edge, 4, closed=True)
+    return img
+
+
+def blue_doorway(seed=48):
+    """The lowest house's doorway: no door, flakes of blue on the hinge side, chalk strokes up the post, the lowest washed off."""
+    img, rng = doorway(seed=seed), np.random.default_rng(seed)
+    for _ in range(26):
+        x, y = rng.choice([8, 176]) + rng.random() * 16, rng.random() * 235
+        cv2.ellipse(img, (int(x), int(y)), (5, 9), rng.random() * 180, 0, 360, (158, 126, 88), -1, cv2.LINE_AA)
+    for i in range(2, 7):
+        line(img, [(176, 210 - i * 26), (194, 208 - i * 26)], 4, (226, 232, 232), .95)
+    return img
+
+
+def hole(n=160):
+    """A hole in a rock, cut out."""
+    rng, out = np.random.default_rng(49), np.zeros((n, n, 4), np.float32)
+    a = np.linspace(0, 2 * np.pi, 16, endpoint=False)
+    r = n * (.4 + rng.normal(0, .025, 16))
+    edge = np.stack([n / 2 + r * np.cos(a), n / 2 + r * np.sin(a) * .8], 1).round().astype(np.int32)
+    cv2.fillPoly(out, [edge], (20, 24, 28, 255), cv2.LINE_AA)
+    cv2.polylines(out, [edge], True, (*INK, 255), 5, cv2.LINE_AA)
+    return out
+
+
+def heap(n=256, seed=50):
+    """Dug earth in a heap."""
+    rng, img = np.random.default_rng(seed), wash(n, n, (84, 112, 136), seed, .4)
+    for _ in range(150):
+        x, y, r, tint = rng.random() * n, rng.random() * n, 3 + rng.random() * 8, 1 + rng.normal(0, .12)
+        cv2.ellipse(img, (int(x), int(y)), (int(r), int(r * .7)), 0, 0, 360, [float(v) * (tint) for v in (74, 98, 118)], -1, cv2.LINE_AA)
+        cv2.ellipse(img, (int(x), int(y)), (int(r), int(r * .7)), 0, 20, 170, INK, 1, cv2.LINE_AA)
+    return img
+
+
+def net(size=(560, 240), seed=37):
+    """A net between two posts: loops on a rope, and a belly that hangs to the ground."""
+    wide, high = size
+    out = np.zeros((high, wide, 4), np.float32)
+    x = np.linspace(0, 1, 60)
+    sag = 10 + 26 * np.sin(np.pi * x)
+    for k in range(-high // 22, wide // 22 + 1):
+        for turn in (1, -1):
+            pts = np.array([(k * 22 + (t if turn > 0 else high - t), t) for t in range(0, high + 1, 8)], np.float32)
+            cv2.polylines(out, [np.round(pts * 8).astype(np.int32)], False, (70, 92, 108, 255), 3, cv2.LINE_AA, 3)
+    top = np.interp(np.arange(wide), x * wide, sag)
+    out[np.arange(high)[:, None] < top[None], 3] = 0
+    rope = np.round(np.stack([x * wide, sag], 1) * 8).astype(np.int32)
+    cv2.polylines(out, [rope], False, (84, 120, 146, 255), 7, cv2.LINE_AA, 3)
+    return out
+
+
+def strapped_door():
+    """A door for riding on: a bare one on its back, two straps nailed across."""
+    img = np.rot90(painted_door((104, 130, 150), 47)).copy()
+    h, w = img.shape[:2]
+    for at in (.34, .6):
+        y = int(h * at)
+        cv2.rectangle(img, (0, y), (w, y + 20), (38, 48, 62), -1)
+        line(img, [(0, y), (w, y), (w, y + 20), (0, y + 20)], 3, closed=True)
+        for x in (12, w - 13):
+            cv2.circle(img, (x, y + 10), 4, (120, 124, 126), -1, cv2.LINE_AA)
+    return img
+
+
+def heather(n=160, seed=54):
+    """A bush of heather, gone brown with a little purple left."""
+    rng, img = np.random.default_rng(seed), wash(n, n, (74, 86, 98), seed, .4)
+    for _ in range(700):
+        x, y = rng.random() * n, rng.random() * n
+        tone = [(104, 78, 112), (92, 84, 104), (70, 92, 88), (58, 72, 84)][rng.integers(4)]
+        line(img, [(x, y), (x + rng.normal(0, 3), y - 7)], 3, tone, .9)
+    return img
+
+
+def painted_door(colour, seed, knocker=False, size=(320, 150)):
+    """A house door lying on its long side: boards, two ledges and somebody's paint, some of it gone."""
+    wide, high = size
+    rng, img = np.random.default_rng(seed), boards(high, wide, 5, seed, across=True)
+    worn = np.clip((noise(high, wide, 36, seed + 1, 3) - .36) * 12, 0, 1)[..., None] * .86
+    img = img * (1 - worn) + np.array(colour, np.float32) * (img.mean(2, keepdims=True) / img.mean()) * worn
+    for at in (.16, .78):
+        x = wide * at
+        cv2.rectangle(img, (int(x), 8), (int(x) + 22, high - 8), [float(v) * .8 for v in colour], -1)
+        line(img, [(x, 8), (x + 22, 8), (x + 22, high - 8), (x, high - 8)], 3, closed=True)
+    if knocker:
+        at = (round(wide * .5), round(high * .5))
+        cv2.circle(img, at, 15, INK, 11, cv2.LINE_AA)
+        cv2.circle(img, at, 15, (84, 186, 222), 6, cv2.LINE_AA)
+    return rim(img, 6)
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     args.add_argument("world", type=Path)
@@ -542,6 +745,29 @@ def main():
         "plaster": lambda: plaster(400, 3),
         "slate": lambda: np.pad(np.full((160, 100, 3), (74, 68, 62), np.float32), ((10, 10), (10, 10), (0, 0)), constant_values=110),
         "crate": lambda: under(piece(places, "beast_ship_hold", 10.9, -.6, 13.9, 2.1), .5),
+        "turf": lambda: turf(384, 30),
+        "peat": lambda: peat(256, 768, 32),
+        "slab": lambda: slab(160, 300, 34),
+        "step": lambda: under(slab(160, 372, 34), .43, (110, 122, 128)),
+        "carved-slab": lambda: under(carved_slab(), .525, (110, 122, 128)),
+        "groove": groove,
+        "doorway": doorway,
+        "blanket-red": lambda: blanket((84, 88, 134), (150, 176, 190), 36),
+        "blanket-grey": lambda: blanket((132, 138, 136), (78, 84, 122), 40),
+        "blue-doorway": blue_doorway,
+        "blanket-low": lambda: blanket((84, 116, 146), (78, 84, 122), 51, (300, 200)),
+        "hole": hole,
+        "heap": heap,
+        "post-stone": lambda: wash(64, 64, (140, 150, 156), 53, .3),
+        "net": net,
+        "door-red": lambda: painted_door((78, 82, 140), 44),
+        "door-green": lambda: painted_door((98, 122, 96), 45),
+        "door-blue": lambda: painted_door((146, 118, 84), 46, True),
+        "door-bare": lambda: painted_door((104, 130, 150), 47),
+        "door-strapped": strapped_door,
+        "heather": heather,
+        "embers": lambda: wash(64, 64, (60, 140, 240), 42, .9),
+        "soup": lambda: rim(wash(64, 64, (70, 116, 150), 43, .3), 6),
         "sea": lambda: sea(960, 18),
     }
     for name in args.only or draw:

@@ -1,5 +1,6 @@
 ---
 place: funeral_road
+hour: morning
 title: First light
 title_ru: Первый свет
 matters: "Wenna wants the water off her uncle's mill, the King's voice wants it off eleven houses, and the frost will not wait. The player hears each cost from whoever pays it, and has a say in the gate."

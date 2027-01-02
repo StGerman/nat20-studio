@@ -1,5 +1,6 @@
 ---
 place: goblin_hollow
+hour: night
 title: Supper
 title_ru: Ужин
 matters: "The water is rising on forty people, and the soup is for everybody. The King's voice wants the company up the hill, Pim wants four to carry a door, and the player can choose one, or stay and eat."

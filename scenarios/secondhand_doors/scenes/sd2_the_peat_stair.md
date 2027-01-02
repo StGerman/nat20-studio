@@ -1,5 +1,6 @@
 ---
 place: peat_stair
+hour: night
 title: The peat stair
 title_ru: Торфяная лестница
 matters: "Everybody on the stair wants the iron bar, and each has a fair reason. The player can give it up, talk, bluff or fight, and an old carving is there for anyone who stops to look."

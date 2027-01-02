@@ -1,5 +1,6 @@
 ---
 place: funeral_road
+hour: night
 title: The dry hour
 title_ru: Сухой час
 matters: "Della wants her boards and the hoard she is sure is under the hill, while the hollow's doors come down the drain on her. The player chooses what to reach for first, with people in harm's way."
