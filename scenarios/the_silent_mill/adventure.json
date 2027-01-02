@@ -51,6 +51,7 @@
             "matters": "Osric Hale wants Wenna home and his own loan safe, and talks over Bertil Pell whenever money comes up. There is a wage to haggle for, a reeve to see through, and a frightened miller worth listening to.",
             "beat": "social",
             "target_minutes": 10,
+            "hour": "morning",
             "prose": "prose/s1_village_green.md",
             "npcs": ["osric_hale", "bertil_pell"],
             "checks": [
@@ -139,7 +140,7 @@
         {
             "id": "s5_mill_cellar",
             "place": "mill_cellar",
-            "anchors_used": [{ "anchor": "cellar_stairs" }, { "anchor": "stairs_foot" }, { "anchor": "stairs_landing" }, { "anchor": "stairs_top" }, { "anchor": "millstone" }, { "anchor": "grain_chute" }, { "anchor": "back_door" }, { "anchor": "flour_bins" }, { "anchor": "hatch_ladder" }],
+            "anchors_used": [{ "anchor": "cellar_stairs" }, { "anchor": "stairs_foot" }, { "anchor": "stairs_landing" }, { "anchor": "stairs_top" }, { "anchor": "millstone" }, { "anchor": "grain_chute" }, { "anchor": "back_door" }, { "anchor": "flour_bins" }, { "anchor": "grain_bins" }, { "anchor": "hatch_ladder" }],
             "title": "The mill cellar",
             "matters": "Gritch wants grain or gold for a tribute he dares not miss, and Wenna Thorne is tied within his reach. He names a price, so paying and fighting each cost something, and she knows this cellar well.",
             "beat": "fight",
@@ -161,6 +162,7 @@
             "matters": "Wendford answers what the party did: Osric with the purse, Bertil with an unpaid millstone, the green with a question about any prisoner. The player gets thanks or blame face to face, and decides where the money goes.",
             "beat": "narrative",
             "target_minutes": 10,
+            "hour": "evening",
             "prose": "prose/s6_wrap_up.md",
             "npcs": ["osric_hale", "bertil_pell", "wenna_thorne"],
             "exits": []
@@ -173,6 +175,7 @@
         "cold_hearth": "холодный очаг",
         "flour_barrels": "бочки с мукой",
         "flour_bins": "лари с мукой",
+        "grain_bins": "лари с зерном",
         "fork_ditch": "канава у развилки",
         "fork_stile": "перелаз у развилки",
         "fork_stone": "камень у развилки",

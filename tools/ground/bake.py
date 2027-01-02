@@ -9,11 +9,20 @@ no shadow and nothing that stands: the app draws those. The same files always gi
 picture, and no tile repeats: grass is quilted from two painted swatches, and every stone is a
 polygon of its own.
 
-What a ground file says: `seed`, `base` (`grass` or `earth`) and `areas`, drawn in order:
+What a ground file says: `seed`, `base` (`grass`, `earth`, or `dark` for a room, which is clear
+past its floor: the app puts the room's own dark there) and `areas`, drawn in
+order:
   earth   `outline_ft`; `stones` from 0 (none) to 1 (paved); `worn_ft`, the paths feet have swept
   road    `line_ft`, `width_ft`
   water   `line_ft`, `width_ft`
   chain   `line_ft`, an iron chain lying there, link by link
+  ditch   `line_ft`, `width_ft`, a wet ditch
+  boards  `outline_ft`, a floor of boards that run north, `board_ft` wide
+  flour   `outline_ft`, `share` of it white
+  floor   `outline_ft`, `stones`: beaten earth in a room, straight to its walls
+  pit     `at_ft`, `radius_ft`: a dark hole, or `water` standing in it
+  leaves  `line_ft`, `width_ft`, fallen leaves, thickest along the line
+  cut     `outline_ft`, that piece of the place's painted `plan`, laid where it is
 Points are [east, north] in feet, as in the place record.
 
 Needs numpy, opencv-python, scipy and shapely.
@@ -34,6 +43,10 @@ SWATCHES = Path(__file__).parent / "swatches"
 EARTH = (158, 184, 201)  # colours are BGR, as OpenCV keeps them
 GRASS = (167, 186, 186)
 IRON = (112, 118, 124)
+DARK = (15, 19, 23)
+BOARD = (120, 146, 164)
+FLOUR = (222, 232, 238)
+LEAVES = ((92, 138, 184), (84, 122, 160), (110, 156, 190), (96, 134, 142), (80, 108, 170))
 INK = (58, 68, 80)
 STONES = np.array(
     [[158, 182, 199], [172, 194, 208], [146, 170, 189], [165, 180, 188],
@@ -107,6 +120,7 @@ class Sheet:
         self.w = round((frame["east_ft"] - frame["west_ft"]) * self.k)
         self.h = round((frame["north_ft"] - frame["south_ft"]) * self.k)
         self.img = np.zeros((self.h, self.w, 3), np.float32)
+        self.floor_is = None  # of a room: where its floor is, from 0 to 1
 
     def px(self, points):
         p = np.asarray(points, np.float64)
@@ -127,6 +141,8 @@ class Sheet:
 
     def lay(self, layer, mask):
         self.img = self.img * (1 - mask[..., None]) + layer * mask[..., None]
+        if self.floor_is is not None:
+            self.floor_is = np.maximum(self.floor_is, mask)
 
     def grass(self):
         swatches = []
@@ -199,7 +215,9 @@ class Sheet:
         """A painted strip, `<name>.webp`, laid along a line: its left edge on the line's left."""
         strip = cv2.imread(str(SWATCHES / f"{name}.webp"), cv2.IMREAD_UNCHANGED).astype(np.float32)
         strip = np.concatenate([strip, strip[::-1]])  # mirrored, so that its ends meet
-        line, width = np.asarray(area["line_ft"], np.float64), area["width_ft"]
+        period = strip.shape[0]
+        strip = np.concatenate([strip, strip[:1]])  # and once more its first row, to blend the last one into
+        line, width = smooth(np.asarray(area["line_ft"], np.float64)), area["width_ft"]
         yy, xx = np.mgrid[0:self.h, 0:self.w]
         east = self.frame["west_ft"] + (xx + .5) / self.k
         north = self.frame["north_ft"] - (yy + .5) / self.k
@@ -217,7 +235,7 @@ class Sheet:
             done += length
         per_ft = strip.shape[1] / width
         u = (across / width + .5) * strip.shape[1]
-        v = np.mod(-far * per_ft, strip.shape[0])
+        v = np.mod(-far * per_ft, period)
         got = cv2.remap(strip, u.astype(np.float32), v.astype(np.float32), cv2.INTER_AREA,
                         borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
         self.lay(got[..., :3], got[..., 3] / 255 * (best <= width / 2))
@@ -234,6 +252,120 @@ class Sheet:
             for colour, weight in ((INK, .11), (IRON, .05)):
                 cv2.ellipse(self.img, at, half, turn, 0, 360, colour,
                             max(1, round(weight * self.k)), cv2.LINE_AA, 4)
+
+
+    def ditch(self, area, n):
+        """A wet ditch: trodden edges, dark sides and a thread of water."""
+        line = np.round(self.px(area["line_ft"]) * 8).astype(np.int32)
+        for share, colour, strength in ((1, EARTH, .7), (.68, (96, 112, 120), .75), (.3, (150, 152, 142), .8)):
+            mask = np.zeros((self.h, self.w), np.uint8)
+            cv2.polylines(mask, [line], False, 255, max(1, round(area["width_ft"] * share * self.k)), cv2.LINE_AA, 3)
+            soft = cv2.GaussianBlur(mask, (0, 0), .12 * area["width_ft"] * self.k).astype(np.float32) / 255
+            soft = np.clip((soft + (self.noise(1.1, 100 * n + 17) - .5) * .5 - .25) * 5, 0, 1)
+            self.lay(self.wash(colour, 100 * n + 18), soft * strength)
+
+    def floor(self, area, n):
+        """Beaten earth up to a room's walls, with flat stones showing through it."""
+        salt, mask = 100 * n, self.outline(area)
+        self.lay(self.wash((150, 172, 186), salt + 1), mask)
+        cloud = self.noise(7, salt + 11)
+        keep = np.clip((cloud - np.quantile(cloud, 1 - area["stones"])) * 9, 0, 1)
+        self.stones(area, np.where(mask > .5, 5.0, -5.0), keep, salt)
+
+    def leaves(self, area, n):
+        """Fallen leaves, so that a tree is seen from straight above too."""
+        rng, line = np.random.default_rng(self.seed * 1000 + n), LineString(area["line_ft"])
+        half = area["width_ft"] / 2
+        for _ in range(int((line.length + half) * half * 9)):
+            at = np.array(line.interpolate(rng.random(), normalized=True).coords[0])
+            turn, far = rng.random() * 2 * math.pi, half * abs(rng.normal(0, .5))
+            x, y = self.px(at + far * np.array([math.cos(turn), math.sin(turn)]))
+            size, a = self.k * (.2 + .16 * rng.random()), rng.random() * math.pi
+            tip, side = np.array([math.cos(a), math.sin(a)]) * size, np.array([-math.sin(a), math.cos(a)]) * size * .45
+            p = np.round((np.array([x, y]) + [tip, side, -tip * .8, -side]) * 8).astype(np.int32)
+            colour = np.array(LEAVES[rng.integers(len(LEAVES))]) * (1 + rng.normal(0, .08))
+            cv2.fillPoly(self.img, [p], [float(v) for v in colour], cv2.LINE_AA, 3)
+            cv2.polylines(self.img, [p], True, INK, 1, cv2.LINE_AA, 3)
+
+    def pit(self, area, n):
+        x, y = self.px(area["at_ft"])
+        yy, xx = np.mgrid[0:self.h, 0:self.w]
+        far = np.hypot(xx - x, yy - y) / self.k / area["radius_ft"]
+        deep = (96, 104, 98) if area.get("water") else (26, 32, 38)
+        tone = 1 - .45 * np.clip((yy - y) / self.k / area["radius_ft"] * -.5 + .5, 0, 1)
+        self.lay(self.wash(deep, 100 * n + 1) * tone[..., None], np.clip((1 - far) * 12, 0, 1))
+
+    def outline(self, area, soft_ft=.05):
+        mask = np.zeros((self.h, self.w), np.uint8)
+        cv2.fillPoly(mask, [np.round(self.px(area["outline_ft"]) * 8).astype(np.int32)], 255, cv2.LINE_AA, 3)
+        return cv2.GaussianBlur(mask, (0, 0), max(.3, soft_ft * self.k)).astype(np.float32) / 255
+
+    def boards(self, area, n):
+        rng, wide = np.random.default_rng(self.seed * 1000 + n), area.get("board_ft", .9)
+        big = cv2.resize(self.wash(BOARD, 100 * n + 1), None, fx=2, fy=2)
+        k, ink = self.k * 2, np.zeros(big.shape[:2], np.uint8)
+        pts = np.array(area["outline_ft"], np.float64)
+        (west, south), (east, north) = pts.min(0), pts.max(0)
+
+        def x(at):
+            return (at - self.frame["west_ft"]) * k
+
+        def y(at):
+            return (self.frame["north_ft"] - at) * k
+
+        def stroke(a, b, weight):
+            t = np.linspace(0, 1, 9)[:, None]
+            p = np.array(a) * (1 - t) + np.array(b) * t
+            p[1:-1, 0] += rng.normal(0, .018 * k, 7)
+            cv2.polylines(ink, [np.round(p * 8).astype(np.int32)], False, weight, max(1, round(k * .03)), cv2.LINE_AA, 3)
+
+        for i in range(int((east - west) / wide) + 1):
+            a, b = west + i * wide, min(west + (i + 1) * wide, east)
+            low = south - rng.random() * 9
+            while low < north:
+                top = low + 7 + 6 * rng.random()
+                spot = big[int(max(0, y(top))):int(max(0, y(low))), int(x(a)):int(x(b))]
+                spot *= np.float32((1 + rng.normal(0, .05)) * (1 + rng.normal(0, .012, 3)))
+                stroke((x(a), y(low)), (x(b), y(low)), 210)
+                for nail in (.25, .75):
+                    for end in (low + .22, top - .22):
+                        cv2.circle(ink, (int(x(a + (b - a) * nail)), int(y(end))), max(1, round(k * .03)), 200, -1, cv2.LINE_AA)
+                for _ in range(5):
+                    gx, gy, long = a + (b - a) * (.15 + .7 * rng.random()), low + (top - low) * rng.random(), 1 + 3 * rng.random()
+                    stroke((x(gx), y(gy)), (x(gx), y(min(gy + long, top))), 70)
+                low = top
+            stroke((x(a), y(south)), (x(a), y(north)), 235)
+        line = (ink.astype(np.float32) / 255 * .7)[..., None]
+        big = big * (1 - line) + np.array(INK, np.float32) * line
+        self.lay(cv2.resize(big, (self.w, self.h), interpolation=cv2.INTER_AREA), self.outline(area))
+
+    def flour(self, area, n):
+        """Spilt flour: thick in some places, a dust in others, and swept by feet."""
+        cloud = self.noise(5, 100 * n + 3, 5)
+        thick = np.clip((cloud - np.quantile(cloud, 1 - area["share"])) * 5, 0, .8)
+        speck = np.clip(self.noise(.35, 100 * n + 4, 3) * 1.7 - .25, 0, 1)
+        self.lay(np.ones_like(self.img) * np.array(FLOUR, np.float32), thick * speck * self.outline(area, .8))
+
+    def cut(self, area, places, record):
+        """A piece of the place's own painted plan, at its own spot."""
+        plan = next(p for p in record["plans"] if p["file"] == area["plan"])
+        art, f = cv2.imread(str(places / "plans" / plan["file"])).astype(np.float32), plan["frame_ft"]
+        yy, xx = np.mgrid[0:self.h, 0:self.w].astype(np.float32)
+        east = self.frame["west_ft"] + (xx + .5) / self.k
+        north = self.frame["north_ft"] - (yy + .5) / self.k
+        u = (east - f["west_ft"]) / (f["east_ft"] - f["west_ft"]) * art.shape[1] - .5
+        v = (f["north_ft"] - north) / (f["north_ft"] - f["south_ft"]) * art.shape[0] - .5
+        got = cv2.remap(art, u.astype(np.float32), v.astype(np.float32), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+        self.lay(got * area.get("tone", 1), self.outline(area, area.get("soft_ft", .05)))
+
+
+def smooth(line, times=4):
+    """A line with its corners rounded off (Chaikin, 1974); a straight one stays as it is."""
+    for _ in range(times if len(line) > 2 else 0):
+        a, b = line[:-1], line[1:]
+        cut = np.stack([a * .75 + b * .25, a * .25 + b * .75], 1).reshape(-1, 2)
+        line = np.concatenate([line[:1], cut[1:-1], line[-1:]])
+    return line
 
 
 def cells(box, rng):
@@ -311,12 +443,16 @@ def main():
     args.add_argument("--out", type=Path, help="write it here instead")
     args = args.parse_args()
     places = args.world / "places"
-    model = json.loads((places / f"{args.place}.json").read_text())["model"]
+    record = json.loads((places / f"{args.place}.json").read_text())
+    model = record["model"]
     target = places / "ground" / model["ground"]
     says = json.loads(target.with_suffix(".json").read_text())
     sheet = Sheet(model["frame_ft"], says["seed"], args.scale)
     if says["base"] == "grass":
         sheet.grass()
+    elif says["base"] == "dark":
+        sheet.img[:] = DARK
+        sheet.floor_is = np.zeros((sheet.h, sheet.w), np.float32)
     else:
         sheet.img = sheet.wash(EARTH, 1)
     for n, area in enumerate(says["areas"]):
@@ -327,10 +463,15 @@ def main():
                 sheet.along(area, strip)
             case "chain":
                 sheet.chain(area)
+            case "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" as kind:
+                getattr(sheet, kind)(area, n + 1)
+            case "cut":
+                sheet.cut(area, places, record)
             case other:
                 raise SystemExit(f"areas.{n}: no such kind as {other}")
     out = args.out or target
-    cv2.imwrite(str(out), np.clip(sheet.img, 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 82])
+    img = sheet.img if sheet.floor_is is None else np.dstack([sheet.img, np.minimum(sheet.floor_is, 1) * 255])
+    cv2.imwrite(str(out), np.clip(img, 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 82])
     print(f"{out}: {sheet.w} by {sheet.h}, {out.stat().st_size // 1024} KB")
 
 

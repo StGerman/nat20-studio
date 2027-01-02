@@ -75,6 +75,15 @@
             }
         },
         {
+            "id": "grain_bins",
+            "name": "the grain bins",
+            "position_ft": {
+                "x_ft": -32.0,
+                "y_ft": 24.0,
+                "z_ft": 0.0
+            }
+        },
+        {
             "id": "hatch_ladder",
             "name": "the ladder under the storeroom hatch",
             "position_ft": {
