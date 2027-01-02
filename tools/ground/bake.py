@@ -292,6 +292,34 @@ class Sheet:
         edge = cv2.morphologyEx((pool > .5).astype(np.float32), cv2.MORPH_GRADIENT, np.ones((3, 3)))
         self.lay(np.ones_like(self.img) * np.array(INK, np.float32), cv2.GaussianBlur(edge, (0, 0), 1) * mask * .8)
 
+    def peat(self, area, n):
+        """The floor of a peat cut: black, in long spade marks, with moss sliding back over its edges."""
+        depth = self.inside_ft(area["outline_ft"], 100 * n + 3)
+        mask = np.clip(depth * 2 + .5, 0, 1)
+        self.lay(self.wash((54, 66, 80), 100 * n + 1), mask)
+        rows = np.mgrid[0:self.h, 0:self.w][0] / self.k + (self.noise(6, 100 * n + 5) - .5) * 1.2
+        cut = np.clip(1 - np.abs(np.mod(rows, 1.7) - .85) / .07, 0, 1) * (self.noise(4, 100 * n + 6) > .42)
+        self.lay(np.ones_like(self.img) * np.array((30, 38, 48), np.float32), cut * mask * .8)
+
+    def hole(self, area, n):
+        """A square hole, dark to its edge."""
+        self.lay(self.wash((24, 30, 36), 100 * n + 1), self.outline(area))
+
+    def pool(self, area, n):
+        """Dark standing water, with an inked edge; an outline of more than four corners is rounded."""
+        if len(area["outline_ft"]) > 4:
+            edge = np.asarray(area["outline_ft"], np.float64)
+            for _ in range(3):
+                after = np.roll(edge, -1, 0)
+                edge = np.stack([edge * .75 + after * .25, edge * .25 + after * .75], 1).reshape(-1, 2)
+            area = {**area, "outline_ft": edge}
+        mask = self.outline(area)
+        self.lay(self.wash((104, 104, 94), 100 * n + 1), mask)
+        line = [np.round(self.px(area["outline_ft"]) * 8).astype(np.int32)]
+        edge = np.zeros((self.h, self.w), np.uint8)
+        cv2.polylines(edge, line, True, 255, max(1, round(.12 * self.k)), cv2.LINE_AA, 3)
+        self.lay(np.ones_like(self.img) * np.array(INK, np.float32), edge.astype(np.float32) / 255 * .8)
+
     def straw(self, area, n):
         """Loose straws over what is there, more of them the larger the `share`."""
         rng, pts = np.random.default_rng(self.seed * 1000 + n), np.array(area["outline_ft"], np.float64)
@@ -498,7 +526,7 @@ def main():
                 sheet.along(area, strip)
             case "chain":
                 sheet.chain(area)
-            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" | "straw" | "mud" as kind:
+            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" | "straw" | "mud" | "peat" | "pool" | "hole" as kind:
                 getattr(sheet, kind)(area, n + 1)
             case "cut":
                 sheet.cut(area, places, record)

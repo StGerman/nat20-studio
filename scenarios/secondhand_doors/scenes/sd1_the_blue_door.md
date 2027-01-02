@@ -1,5 +1,6 @@
 ---
 place: mill_yard
+hour: evening
 title: The blue door
 title_ru: Синяя дверь
 matters: "Mott wants the mill's cellar door for a dam uphill, Pim wants Mott's iron bar, and Wenna wants the mill dry. The player can pay, refuse, take on a debt or go and see who is asking."
