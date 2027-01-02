@@ -119,6 +119,6 @@ What stays true once the company has reached Wendford green.
 
 In a pack seated by role a companion's prompt carries both notes of the route played. At any other table with a made hero it carries the *after* note alone, and at a table with no made hero neither. A paper the company reads aloud is a block of `>` lines in the scene, and an *until the green* note that sets it off repeats it word for word.
 
-`pack load` checks all of the above with no model and then, once for each route with a level 1 hero of that trade, loads every scene in order with the party and those who join.
+`pack load` checks all of the above with no model and then, once for each route with a level 1 hero of that trade, loads every scene in order with the party and those who join. For a pack with `then` it also reads the pack that follows: when that pack's text names a person of the world between backticks, it must have a line that names, the same way, each deed this pack's endings write and that person remembers (`remembers` in the world's `npcs.json`). A deed with no such line would come back as nothing, so the load fails and says which person and which deed.
 
 A pack committed to this repo carries only our own text or CC-BY text (Rule 7). A private pack built from a published adventure stays outside the repo.
