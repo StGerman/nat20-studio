@@ -5,6 +5,7 @@ title_ru: Пора кормить
 matters: "The mate sits on the last full bin because it is for the voyage, and the girl wants the hold fed tonight. The player decides whose stores go, and who goes within reach of the pens."
 beat: fight
 target_minutes: 25
+hour: night
 here: [ships_mate, quarantine_clerk, loras_girl]
 later: [lora]
 light: dim

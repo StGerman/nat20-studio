@@ -5,6 +5,7 @@ title_ru: Длинная верёвка
 matters: "Orm will not leave Amos's bed for money, and Nan has known since the first morning that he is not her father. The player can bring father and daughter into one room and hear what each has kept back."
 beat: social
 target_minutes: 25
+hour: night
 here: [orm, nan]
 later: [amos, knight, captain, greta, una]
 light: dim
