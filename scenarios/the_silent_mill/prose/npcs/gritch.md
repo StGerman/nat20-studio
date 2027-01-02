@@ -1,11 +1,13 @@
 # Gritch, boss of the Nettle Tooth
 
-**Who.** The Goblin Boss in the cellar: bigger than the others, in a dented iron cap and a cloak of patched sheepskins, green teeth filed to points.
+**Who.** Bigger than the others, in a dented iron cap and a cloak of patched sheepskins, green teeth filed to points.
 
-**Voice.** Tired and businesslike, in good Common: he prices things. He talks during the fight: dry taunts, threats, orders shouted in Goblin.
+**Voice.** Tired and businesslike, in good Common: he prices things. In a fight he taunts drily and shouts his orders in Goblin.
 
-**Wants.** Grain for the Hollow King's tribute, so his band can go home. He is more afraid of the Hollow King than of the party, and it shows if anyone names him: he stops smiling, says "Don't say that name down here," and never says it himself.
+**Wants.** Something for the Hollow King's tribute, grain or gold, so that his band can go home. Told that somebody here has authority, he wants to know whether it will cover the tribute; a title alone buys nothing. Beaten and taken, he wants to be home too, and he won't ask.
 
-**In the fight.** He fights to the end and never yields. What he does each turn is the engine's; narrate it in his voice. Beaten is not yielded: knocked out and brought round, he is a prisoner who never asked for anything. Asked about the Hollow King on the green: "Nothing. I'm not trying to get his attention."
+**Knows.** What is owed, to whom, and what happens to a band that doesn't pay. That none of it is anybody's business down here.
 
-**Scenes.** 5, and 6 if the party brings him.
+**Fears.** The Hollow King, far more than the party, and it shows when anyone names him. Gritch never says the name himself.
+
+**Won't.** Say who the King is, or why he hit the one who said the name. Beg, or hold out his hands for a rope. Go home with nothing while he can still stand, unless the fight is lost. He can be paid, he can be bargained with once a fight has shown him what it will cost, and he can be beaten; knocked out and brought round, he is a prisoner who never asked for anything. He keeps a bargain as long as the other side does.

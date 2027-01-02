@@ -134,7 +134,7 @@
             "rest": "short",
             "exits": [
                 { "to": "s5_mill_cellar", "when": "Before the cellar: the party goes down the stair to the cellar.", "carry": "party" },
-                { "to": "s6_wrap_up", "when": "After the cellar: the party goes out by the storeroom door and home, with Wenna or without her if she died.", "carry": "party_and_captives" }
+                { "to": "s6_wrap_up", "when": "After the cellar: the party goes out by the storeroom door and home, with Wenna or without her.", "carry": "party_and_captives" }
             ]
         },
         {
@@ -142,7 +142,7 @@
             "place": "mill_cellar",
             "anchors_used": [{ "anchor": "cellar_stairs" }, { "anchor": "stairs_foot" }, { "anchor": "stairs_landing" }, { "anchor": "stairs_top" }, { "anchor": "millstone" }, { "anchor": "grain_chute" }, { "anchor": "back_door" }, { "anchor": "flour_bins" }, { "anchor": "grain_bins" }, { "anchor": "hatch_ladder" }],
             "title": "The mill cellar",
-            "matters": "Gritch wants grain or gold for a tribute he dares not miss, and Wenna Thorne is tied within his reach. He names a price, so paying and fighting each cost something, and she knows this cellar well.",
+            "matters": "Gritch wants grain or gold for a tribute he dares not miss, and Wenna Thorne is tied within his reach. He can be paid, beaten or bargained with, each costs something, and she knows this cellar well.",
             "beat": "fight",
             "target_minutes": 30,
             "prose": "prose/s5_mill_cellar.md",
@@ -150,8 +150,8 @@
             "encounters": [{ "encounter": "cellar_fight", "when": "The party reaches the foot of the stairs, or anyone attacks." }],
             "rest": "short",
             "exits": [
-                { "to": "s6_wrap_up", "when": "The party leaves with Wenna, or without her if she died: the fight is over with the party standing, or Gritch is gone with the coin. By the millrace door, only once Gritch is gone with the coin, when s3_mill_yard was already played, or when the party goes home the way it came, by the race, with the sluice up already or with Wenna dead.", "carry": "party_and_captives" },
-                { "to": "s3_mill_yard", "when": "By the millrace door, when s3_mill_yard has not been played: the fight is over with the party standing and the party goes out into the yard, with Wenna or without her if she died, to raise the sluice or by choice.", "carry": "party_and_captives" }
+                { "to": "s6_wrap_up", "when": "The party goes home, by the stair or the race: with Wenna, or without her.", "carry": "party_and_captives" },
+                { "to": "s3_mill_yard", "when": "Nobody has fought the yard, and the party goes out into it, for the sluice or by choice.", "carry": "party_and_captives" }
             ]
         },
         {

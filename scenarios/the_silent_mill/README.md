@@ -10,7 +10,7 @@ Everything in this folder is for the DM. Players see only what the DM narrates a
 |---|---|---|
 | 1. The village green | Social: the reeve's request; Insight and Persuasion unlock details | 10 min |
 | 2. The mill road | Exploration: tracks and a snare, a chance to spot the lookouts | 10 min |
-| 3. The mill yard | Fight: Goblin Warriors and Wolves; one goblin may surrender | 25 min |
+| 3. The mill yard | Fight: Goblin Warriors and Wolves; goblins may give up, run or come to terms | 25 min |
 | 4. The captured goblin | Social: the interrogation, a short rest | 10 min |
 | 5. The mill cellar | Fight: the Goblin Boss and his band, rats from the grain chute | 30 min |
 | 6. Back on the green | Narrative: reward, epilogue, a hook | 5 min |

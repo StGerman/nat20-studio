@@ -6,7 +6,7 @@ An adventure is a scenario pack: a folder the game loads from any path (decision
 <pack>/
   adventure.json   the skeleton: format_version, scenes in order, exits, NPCs, check hints,
                    target times, the prose files it uses (schema: scenarios/adventure.schema.json)
-  prose/           Markdown the DM reads as written; prose/npcs/ has one file per named NPC
+  prose/           Markdown the Narrator reads and plays from (never reads out, **Read aloud** aside); prose/npcs/ has one file per named NPC
   scenes/          the engine's scene files, one per scene (contract-typed, protocol §2.1)
   README.md        credits, licence, scene list
 ```
@@ -50,6 +50,8 @@ later: [snitt]
 on_end:
   - when: surrender
     remember: snitt_yielded
+  - when: ran
+    remember: yard_goblin_got_away
   - when: won
     remember: yard_to_the_end
 ---
@@ -61,8 +63,9 @@ on_end:
 - Four goblin warriors (`goblin_warrior`): two at the woodpile (`woodpile`), two at the mill door (`mill_door`).
 ```
 
-- The header holds only what the engine or another scene reads later. `place`, `title` and `matters` are required; `matters` is one or two sentences on what the people here want and what the player can get out of the scene, never an outcome, and a scene in `adventure.json` or `campaign.json` has it in its entry. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, `light` (`bright`, `dim` or `darkness`; absent is bright, API-80), `hour` (`morning`, `day`, `evening` or `night`: the light the place is drawn in; absent is day, and where the world's clock runs, the clock says it; CON-159), `endings`, the written endings that give story XP, each `{ id, xp, remember? }` with the deed it writes (API-79; the engine's `end_scene` names one; a hand-written scene file lists them the same way, and its prose says what each is under **The ways out**, MAP-94), `finds`, the magic things lying in the scene, each `{ item, at }` with an item id and a place anchor (MAP-73: the Narrator lays it there when somebody finds it, and the prose says how it is found), and `enter`, the place anchor the party comes in by (the place's first door or edge without it). `company` and `closes` are for a pack seated by role, below.
+- The header holds only what the engine or another scene reads later. `place`, `title` and `matters` are required; `matters` is one or two sentences on what the people here want and what the player can get out of the scene, never an outcome, and a scene in `adventure.json` or `campaign.json` has it in its entry. `here` lists the people who stand at the opening and `later` those who may come or whom a creature may come to be; `on_end` is what the world remembers of the scene's fight: `surrender` (a foe gave up), `ran` (a foe got away), `agreed` (the two sides came to terms) and `won` (to the end: nobody gave up, ran or made a deal), and the first line that holds is the one written; `checks` holds a check a deed or coin hangs on, in the engine's scene-file type. Optional: `title_ru`, `beat`, `target_minutes`, `rest`, `light` (`bright`, `dim` or `darkness`; absent is bright, API-80), `hour` (`morning`, `day`, `evening` or `night`: the light the place is drawn in; absent is day, and where the world's clock runs, the clock says it; CON-159), `endings`, the written endings that give story XP, each `{ id, xp, remember? }` with the deed it writes (API-79; the engine's `end_scene` names one; a hand-written scene file lists them the same way, and its prose says what each is under **The ways out**, MAP-94), `finds`, the magic things lying in the scene, each `{ item, at }` with an item id and a place anchor (MAP-73: the Narrator lays it there when somebody finds it, and the prose says how it is found), and `enter`, the place anchor the party comes in by (the place's first door or edge without it). `company` and `closes` are for a pack seated by role, below.
 - **Read aloud** is 80 words at most: where the characters stand, who is there, what is happening now that needs them. The player acts within half a phone screen. How they came here is one clause; the other lines and details go under What the characters can notice or Running it, and play when somebody looks, asks or acts. A second opening for another way in has 80 words of its own.
+- **What people want, in place of what they say** (decision 0182). For each person the page in `prose/npcs/` says who they are, how they talk, what they want, know, fear and won't do. For the place, the scene says what can be found. For itself it says `matters`, the ways on, and the secrets with the moment each may come out. The Narrator makes the words. Write a person's words only where another scene or a roll hangs on them (an oath, a password, a promise), and no order of steps, except around a tool call that needs one. A foe has wants too: the scene says what would make them give up, run or come to terms, never that they will not. *The Silent Mill* is written so; older packs keep the lines they have.
 - Everything else is sentences: who stands where ("Who is here", with the creature-list entry and the anchor in backticks), how a fight starts and can end, where the scene leads (the next scene's id in backticks). The Narrator places the creatures and names each fight's terms; the engine writes every deed. A person of `here` stands under their own id as the creature's handle, as a scene creature that is a person does, so the seat's person card finds them.
 - A scene that can hold one of several kinds of creature lists them in the header's `stands`: up to three variants, each a name and at most two entries of `stat_blocks`, or none for an empty place (API-98):
 
@@ -119,6 +122,6 @@ What stays true once the company has reached Wendford green.
 
 In a pack seated by role a companion's prompt carries both notes of the route played. At any other table with a made hero it carries the *after* note alone, and at a table with no made hero neither. A paper the company reads aloud is a block of `>` lines in the scene, and an *until the green* note that sets it off repeats it word for word.
 
-`pack load` checks all of the above with no model and then, once for each route with a level 1 hero of that trade, loads every scene in order with the party and those who join.
+`pack load` checks all of the above with no model and then, once for each route with a level 1 hero of that trade, loads every scene in order with the party and those who join. For a pack with `then` it also reads the pack that follows: when that pack's text names a person of the world between backticks, it must have a line that names, the same way, each deed this pack's endings write and that person remembers (`remembers` in the world's `npcs.json`). A deed with no such line would come back as nothing, so the load fails and says which person and which deed.
 
 A pack committed to this repo carries only our own text or CC-BY text (Rule 7). A private pack built from a published adventure stays outside the repo.
