@@ -220,6 +220,15 @@
                 },
                 {
                     "when": {
+                        "kind": "ran",
+                        "who": [
+                            "boss"
+                        ]
+                    },
+                    "remember": "gritch_got_away"
+                },
+                {
+                    "when": {
                         "kind": "surrender",
                         "yielded": [
                             "boss",

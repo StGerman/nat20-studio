@@ -1567,6 +1567,14 @@
                     "told": true
                 },
                 {
+                    "deed": "gritch_got_away",
+                    "you": "Your company fought Gritch in the cellar, and he got away.",
+                    "company": "Your company fought Gritch in the cellar, and he got away.",
+                    "you_ru": "Твой отряд дрался с Гритчем в подвале, но Гритч ушёл.",
+                    "company_ru": "Твой отряд дрался с Гритчем в подвале, но Гритч ушёл.",
+                    "told": true
+                },
+                {
                     "deed": "made_terms_with_gritch",
                     "you": "Your company made terms with Gritch in the cellar.",
                     "company": "Your company made terms with Gritch in the cellar.",
@@ -1707,6 +1715,13 @@
                     "company": "Your company beat him and let him go.",
                     "you_ru": "Твой отряд побил его и отпустил.",
                     "company_ru": "Твой отряд побил его и отпустил."
+                },
+                {
+                    "deed": "gritch_got_away",
+                    "you": "Your company fought him in the mill cellar, and he got away.",
+                    "company": "Your company fought him in the mill cellar, and he got away.",
+                    "you_ru": "Твой отряд дрался с ним в подвале мельницы, но уйти ему удалось.",
+                    "company_ru": "Твой отряд дрался с ним в подвале мельницы, но уйти ему удалось."
                 },
                 {
                     "deed": "pim_drowned",

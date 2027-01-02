@@ -10,4 +10,4 @@
 
 **Fears.** The Hollow King, far more than the party, and it shows when anyone names him. Gritch never says the name himself.
 
-**Won't.** Say who the King is, or why he hit the one who said the name. Beg, or hold out his hands for a rope. Go home with nothing while he can still stand. He can be paid, he can be bargained with once a fight has shown him what it will cost, and he can be beaten; knocked out and brought round, he is a prisoner who never asked for anything. He keeps a bargain as long as the other side does.
+**Won't.** Say who the King is, or why he hit the one who said the name. Beg, or hold out his hands for a rope. Go home with nothing while he can still stand, unless the fight is lost. He can be paid, he can be bargained with once a fight has shown him what it will cost, and he can be beaten; knocked out and brought round, he is a prisoner who never asked for anything. He keeps a bargain as long as the other side does.

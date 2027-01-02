@@ -45,7 +45,7 @@ In the biggest, a woman stands in water to her shins with a wet door in her arms
 - Ebba (`ebba`) is the voice. She's at the top of the hill and isn't placed here.
 - Mott (`mott`) went by half an hour ago. He's at the frame, and the blue door is in, low down at the sill, where the last gap was. The bar is with whoever has it.
 - If the blue door never reached the frame, nothing shines there. Pim has hidden it at the top end of the drain and means to bring it home down through it. "They'd have it off me at the fire."
-- Gritch (`gritch`), if `bought_wenna_from_gritch`, `let_gritch_go` or the company brought him: see below.
+- Gritch (`gritch`), if `bought_wenna_from_gritch`, `made_terms_with_gritch`, `let_gritch_go`, `gritch_got_away` or the company brought him: see below.
 
 **Running it**
 
@@ -66,7 +66,7 @@ In the biggest, a woman stands in water to her shins with a wet door in her arms
 
 **If it happened**
 
-- Gritch home, by `bought_wenna_from_gritch`: he's asleep on the top bed in the blue house with his iron cap on his chest, for the first time in a week. The debt is paid, and this is Ebba's last night. Gritch home with nothing, by `let_gritch_go`: he's at the fire, asking which sacks are spoken for.
+- Gritch home, by `bought_wenna_from_gritch`: he's asleep on the top bed in the blue house with his iron cap on his chest, for the first time in a week. The debt is paid, and this is Ebba's last night. Gritch home with nothing, by `let_gritch_go` or `gritch_got_away`: he's at the fire, asking which sacks are spoken for.
 - Ask Gritch why he hit a man for saying the name. He looks to see where Pim is. "My sister's in there. You try sitting under a hill for a month, with the water going in at your own front door." Her name is Ebba. The boy has been told she's working. He gives no name to anybody who only wants to hear it: they have to have asked him straight.
 - If `killed_gritch`: the cook asks if he said anything. Whatever they tell her, she fills the bowl.
 - If `yard_to_the_end`: there are four bowls on the shelf that nobody takes down.
