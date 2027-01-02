@@ -286,9 +286,9 @@ class Sheet:
     def mud(self, area, n):
         """Wet mud at low water, with water standing in its hollows."""
         mask, cloud = self.outline(area), self.noise(9, 100 * n + 5)
-        self.lay(self.wash((112, 134, 148), 100 * n + 1), mask)
+        self.lay(self.wash((120, 134, 140), 100 * n + 1), mask)
         pool = np.clip((cloud - np.quantile(cloud[mask > .5], .72)) * 40, 0, 1)
-        self.lay(self.wash((146, 138, 120), 100 * n + 2), pool * mask)
+        self.lay(self.wash((126, 136, 132), 100 * n + 2), pool * mask)
         edge = cv2.morphologyEx((pool > .5).astype(np.float32), cv2.MORPH_GRADIENT, np.ones((3, 3)))
         self.lay(np.ones_like(self.img) * np.array(INK, np.float32), cv2.GaussianBlur(edge, (0, 0), 1) * mask * .8)
 
