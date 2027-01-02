@@ -13,7 +13,7 @@ The record's `model` says what stands in the place in feet, with the record's ow
 
 - `frame_ft`: what the map shows, at most 110 feet wide. `ground`: the sheet in `ground/`.
 - `solids`: a `house` (walls to `wall_ft`, the roof's ridge at `ridge_ft` along the footprint's first edge), a `line` (a hedge, a fence, a wall), a `box` (a woodpile, a table) and a `board` (a gate's leaf, a wheel). One that stands for an anchor names it in `anchor` and takes its footprint and height; the others carry their own.
-- `lamps`: what burns by night. `around`: the land past the edge (`meadow`, `wood`, `water`, `indoors`) and where a road or water runs on.
+- `lamps`: what burns by night. `around`: the land past the edge (`meadow`, `wood`, `water`, `indoors`) and where a road or water runs on. `indoors` with water along all four edges is a ship's hold, as in `beast_ship_hold.json`: the sea goes on round it, always dark, and the lamps burn.
 
 A model shows what the place's text and its anchors hold and nothing a player could ask about that they don't. What a hero can hide behind is an anchor first. `nat20-dev pack load` refuses a solid that leaves the frame or stands on another anchor's point.
 

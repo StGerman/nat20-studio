@@ -16,6 +16,7 @@ order:
   road    `line_ft`, `width_ft`
   water   `line_ft`, `width_ft`
   sea     `outline_ft`, open water up to a straight edge
+  foam    `line_ft`, `width_ft`: the swell breaking along a hull, in broken strokes either side of the line
   chain   `line_ft`, an iron chain lying there, link by link
   ditch   `line_ft`, `width_ft`, a wet ditch
   boards  `outline_ft`, a floor of boards that run north, `board_ft` wide
@@ -50,6 +51,7 @@ IRON = (112, 118, 124)
 DARK = (15, 19, 23)
 BOARD = (120, 146, 164)
 FLOUR = (222, 232, 238)
+FOAM = (214, 222, 218)
 LEAVES = ((92, 138, 184), (84, 122, 160), (110, 156, 190), (96, 134, 142), (80, 108, 170))
 INK = (58, 68, 80)
 STONES = np.array(
@@ -250,6 +252,25 @@ class Sheet:
         tile = cv2.resize(tile, (size, size), interpolation=cv2.INTER_AREA)
         copies = (self.h // size + 1, self.w // size + 1, 1)
         self.lay(np.tile(tile, copies)[:self.h, :self.w], self.outline(area))
+
+    def foam(self, area, n):
+        """White water along a hull: short strokes that follow it, closest and thickest at the planks."""
+        rng, line = np.random.default_rng(self.seed * 1000 + n), LineString(area["line_ft"])
+        ink = np.zeros((self.h, self.w), np.uint8)
+        for _ in range(int(line.length * 1.5)):
+            off = abs(rng.normal(0, .42)) * area["width_ft"] * rng.choice((-1, 1))
+            at, long = rng.random() * line.length, (1 + 2.6 * rng.random()) * (1 - .4 * min(abs(off) / area["width_ft"], 1))
+            bow, p = rng.normal(0, .16), []
+            for t in np.linspace(0, 1, 9):
+                here = min(at + t * long, line.length - .02)
+                (ax, ay), (bx, by) = line.interpolate(here).coords[0], line.interpolate(here + .02).coords[0]
+                size = max(math.hypot(bx - ax, by - ay), 1e-6)
+                out = off + bow * math.sin(math.pi * t) * long / 2
+                p.append((ax + (by - ay) / size * out, ay - (bx - ax) / size * out))
+            weight = .05 + .09 * rng.random() * (1 - .6 * min(abs(off) / area["width_ft"], 1))
+            cv2.polylines(ink, [np.round(self.px(p) * 8).astype(np.int32)], False, int(110 + 120 * rng.random()),
+                          max(1, round(weight * self.k)), cv2.LINE_AA, 3)
+        self.lay(np.full_like(self.img, FOAM), ink.astype(np.float32) / 255 * .5)
 
     def chain(self, area):
         """Iron links along a line, one flat, the next on its edge."""
@@ -498,7 +519,7 @@ def main():
                 sheet.along(area, strip)
             case "chain":
                 sheet.chain(area)
-            case "sea" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" | "straw" | "mud" as kind:
+            case "sea" | "foam" | "ditch" | "boards" | "flour" | "floor" | "leaves" | "pit" | "straw" | "mud" as kind:
                 getattr(sheet, kind)(area, n + 1)
             case "cut":
                 sheet.cut(area, places, record)
