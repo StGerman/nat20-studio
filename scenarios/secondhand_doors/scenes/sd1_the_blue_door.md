@@ -27,9 +27,9 @@ endings:
 
 **Read aloud.** Nightfall, in the mill yard. A good oak door comes down the lane out of the hills: blue paint, a little brass knocker, a pair of muddy boots underneath. Somebody on the other side knocks.
 
-"I've told you twice," says the door. "Go round."
+"I've told you twice, Pim," says the door. "Go round."
 
-Behind it comes a handcart stacked with doors, and four goblins at the shafts. The boots stop at the gate.
+A goblin boy comes round it. Behind them four more are pulling a handcart stacked with doors. The boots stop at the gate.
 
 "Evening. Which of you can give me leave to take the cellar door off your mill?"
 
@@ -50,6 +50,7 @@ Behind it comes a handcart stacked with doors, and four goblins at the shafts. T
 **Running it**
 
 - The question is who pays for what Gritch owes. Mott hasn't come to fight. His hands are four tired people with a cart.
+- **They'll offer to come and see the dam.** People do, and early. It suits Mott, but he's here to be paid and he wants his answer first: before anybody is through the gate he has held out the stick and said what he'll take. The bar is on the sill by then. If they're on their way out already, that's when Pim goes for it, behind everybody's back but one. Ask that one what they do.
 - He stands the blue door against the trough (`water_trough`) and says it straight out: he collects for the Hollow King. There's a watch kept on the water up there, and whoever keeps it has to eat. The Nettle Tooth are behind, so their own front door has gone into the dam, and it isn't enough. "We've a dam up there made of doors, with one gap left in it. Stop that, and the King can turn the water west before the frost locks the water gate."
 - Where does west go? If nobody asks, Wenna does, with her hand flat on the race door. Then she answers herself. "It goes where the Wend goes. That's in at this door." Mott looks in through the crack at the cellar. "Ah. I understood the mill was Gritch's."
 - So both halves are on the table early: with the door or without it, he means to turn the water on this mill at dawn. Without it forty people get wet tonight. He says that too, if he's asked what the door is for. "I've eleven houses under that water."
@@ -57,7 +58,7 @@ Behind it comes a handcart stacked with doors, and four goblins at the shafts. T
 - What he'll take: 20 gold pieces, or Wendford's grain to that worth, or a sound door, or the new Nettle Tooth in person, uphill, to tell the King about it themselves. Paid in coin or grain, he leaves the race door on its hinges and cuts Pim's blue door off the account. "You'll have it back tomorrow. I want the lend of it for one night." The boy nods. The water still goes west at dawn. `remember` who paid, and in what.
 - **The hinges.** While they talk, he kneels at the race door. At each answer that isn't one, a hinge comes off, whole, without a splinter, and he lays it on the sill. After the second: "Shall I leave you the screws?" Ask the player. Answer a question first. If nothing is settled by then, the third comes off and two of his hands carry the door to the cart. Wenna puts her bedding in the hole.
 - If somebody stops him with a hand on the door, he stops. "Then I'll tell the King you said no." He stands up and brushes his knees.
-- **Pim and the iron.** For the last hinge Mott drives the bar's teeth in under the iron and leaves it standing there, because he needs both hands for the door. To be paid, he leans it on the sill. Pim has been waiting for that. Show it before it happens: the boy's hand on the rim of the trough, then on the sill. Give the company one chance. If nobody stops him, he has it and he's through the gap in the hedge (`hedge_gap`) and away uphill with it (`give` it from Mott to Pim). Mott looks at the sill, where it was. "That's the only one there is. Nothing else moves the gate."
+- **Pim and the iron.** For the last hinge Mott drives the bar's teeth in under the iron and leaves it standing there, because he needs both hands for the door. To be paid, he leans it on the sill. Pim has been waiting for that. Show it before it happens: the boy's hand on the rim of the trough, then on the sill. Give the company one chance: one check, DC 13 Dexterity (Acrobatics) or Strength (Athletics), by whoever is nearest. If it goes well, they have the boy by the collar, with the bar in his fist. If it goes badly, they have his cap. If nobody tries, or it goes badly, he has it and he's through the gap in the hedge (`hedge_gap`) and away uphill with it (`give` it from Mott to Pim). Mott looks at the sill, where it was. "That's the only one there is. Nothing else moves the gate."
 - If somebody catches the boy, they're holding the iron too, for a moment, with everybody looking. Mott holds out his hand for it. Ask what they do. Empty-handed, Pim says one thing, "That's our door," and goes uphill by himself.
 - If nobody says where they're going, Wenna does: "Well? Are you going up there, or are you helping me carry sacks?" Ask the player. Close on `stayed_at_the_mill` or `kept_the_iron_home` only on an answer.
 - Pim had meant to sell it. Della's deposit is in his pocket, 2 gold pieces, and a receipt. If he's caught and asked, he shows it: "Received by Pim on account of one toothed iron bar. Della."
@@ -81,7 +82,7 @@ Behind it comes a handcart stacked with doors, and four goblins at the shafts. T
 
 The scene is over as soon as one of these has happened.
 
-- `after_pim`: they go up after the boy, with the iron or for it. Or they go up by themselves to see this King, which is the same road. On to `sd2_the_peat_stair`.
+- `after_pim`: Mott has said what he'll take, the boy has made his grab, and they go up: after him, with the iron, or to see this King for themselves. It's all the same road. On to `sd2_the_peat_stair`.
 - `took_the_tally`: they take the stick, as the new Nettle Tooth, and go up with Mott and the cart. On to `sd2_the_peat_stair`.
 - `stayed_at_the_mill`: they stay, and Mott has the iron, or will have it from Pim by midnight. Let them get ready. Before dawn the water slides in under the race door, or through the hole where it was, and comes up the cellar stair a step at a time. Every Blade gets one good thing done: sacks up the ladder, a chain of hands, the stone levered onto its edge. The wheel jerks round once the wrong way and stops. In the morning show what stands dry on the cobbles, and who comes up from Wendford to claim it. No next scene: close the adventure.
 - `kept_the_iron_home`: they keep the bar and stay with it. Mott sits down on the cart shaft. "Then it stays as it is," he says, and a while later he goes home. Nothing comes in under the race door. In the grey light people start coming down the lane with their bedding on their heads, about forty of them, and the boy in front, with no door. They stop at the gate and look for somebody to ask. Let the company answer. No next scene: close the adventure.

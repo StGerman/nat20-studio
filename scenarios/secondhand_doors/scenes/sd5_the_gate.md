@@ -6,8 +6,8 @@ matters: "Wenna wants the water off her uncle's mill, the King's voice wants it 
 beat: narrative
 target_minutes: 20
 enter: ramp_head
-here: [ebba]
-later: [mott, della, pim, wenna_thorne, osric_hale, gritch]
+here: [ebba, mott]
+later: [della, pim, wenna_thorne, osric_hale, gritch]
 endings:
   - id: gate_to_the_mill
     xp: 150
@@ -39,10 +39,10 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
 
 **Who is here**
 
-- Wenna (`wenna_thorne`) on the gate stone (`gate_stone`). If she's dead or never came home, it's Osric (`osric_hale`) sitting there, in his good coat. If `killed_osric_hale` as well, nobody is: see `adventure.md`, If somebody dies.
+- Wenna (`wenna_thorne`) on the gate stone (`gate_stone`). Place her as the scene opens. If she's dead or never came home, it's Osric (`osric_hale`) sitting there, in his good coat. If `killed_osric_hale` as well, nobody is: see `adventure.md`, If somebody dies.
 - Mott (`mott`) beside her with his jacket off. If `lost_the_bar`, and nobody has got it back since, the iron is in the teeth already, with his hand on it, and she's the only reason it hasn't moved. Otherwise it's with whoever brought it up.
 - Ebba (`ebba`) in the hole (`kings_hole`), behind the blanket. Nobody can see her.
-- Della (`della`) comes up the ramp behind the company. Pim (`pim`) too, if he lives: if he was in the drain, he's grey and wet through and wrapped in whatever they put round him, and one of the big carriers has him on their back. He talks in short pieces. Nobody lets him stand in the frost for long.
+- Della (`della`) comes up the ramp behind the company after the first answer. Place them both then. Pim (`pim`) comes with her, if he lives: if he was in the drain, he's grey and wet through and wrapped in whatever they put round him, and one of the big carriers has him on their back. He talks in short pieces. Nobody lets him stand in the frost for long.
 - The people of the hollow, told in words. Nobody is angry. They've been up all night.
 
 **Running it**
@@ -58,11 +58,13 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
   - West, all the way over: the mill cellar fills, with Wendford's winter grain in it. The wheel stands in ice till spring. The hollow dries out.
   - As it stands: the hollow goes under by noon. Forty people need a winter somewhere else.
   - Either way it freezes there, and nobody can shift it till the thaw.
+  - Mott counts the notches off with his thumb, for whoever is going to lean on the bar. "First one's the hollow. Third's the mill. Mind you don't stop at the middle."
   - If `bought_wenna_from_gritch` or `turned_the_mill_down`, the grain is up here already and the cellar holds only the millstone. West drowns the stone. In the middle, it's the stone that has to come up today. Wenna asks what Wendford eats this winter. In the closing lines the sacks come down the hill, and nobody sleeps on Wendford's grain.
 - **The middle notch.** Ask, and Mott says, "Oh, that one doesn't hold. It jumps out by morning." Put the rubbing beside what they saw on the stair, and the two halves make one picture. Where the broken thumb joins there's one more man than in either half. His pole is in the middle notch. There are waves on both sides of him, and he's sitting down. In the middle the water goes both ways. Because it's running, it never freezes, and because it never freezes, the stone never sets, and somebody has to sit with a hand on it. That's what the seat was for. Somebody who works it out without the pictures, from what Mott says, has it just the same.
 - What the middle costs, out loud as well, and each by its owner. Wenna: half the water, so the wheel turns till about New Year, and the cellar's wet by tomorrow night. All the grain has to come up today. One of the people on the kerb: they'd have to do the carrying, then. The voice: ten houses stay dry, and the lowest doesn't, and that's the blue one. Mott, last: a hand on that stone every night till the thaw. "One night asleep, and it slips back, and the whole pool comes down on us."
 - Who sits? It has to be somebody who wants to. `remember` them by name. If it's a Blade, the first night is tonight, after the ride home. Gritch owes the turn and says no, whoever he gave his word to. "I fall asleep. Ask her." Ebba says she's in here now. Pim, if he's alive, says he could do it, he'd want a door on it. Anybody from Wendford could be asked, and nobody has. A Blade who offers gets one question from Mott, and he means it. "Where will you be in January?"
-- **The King.** Up here there's no hill in the way, and she's too tired to go on making it thick. Say that first: it's a voice you'd hear through a kitchen wall. Mott gives the order again over his shoulder. The hole coughs. "Has the boy eaten?"
+- **The grain.** Somebody will want to get it out of the cellar before the water's turned. On foot it's an hour, and the frost hasn't got an hour. But the water has to go round by the west side, and the groove goes straight down. Mott looks from one to the other. "You'd be there first," he says. "Some of you." So it's the stone first and then the door: nobody rides before the company has said how the gate is left. He has his hand up for it: "Which way do I leave it?" Whoever rides then has time for one good thing each in the cellar before the water's on the stair.
+- **The King** asks about the boy before the bar goes in, whatever has been settled. Don't turn the stone without it. Up here there's no hill in the way, and she's too tired to go on making it thick. Say that first: it's a voice you'd hear through a kitchen wall. Mott gives the order again over his shoulder. The hole coughs. "Has the boy eaten?"
   - If Pim is there, he goes quite still. Anybody who knows may tell him, or stop him: give them that turn. Then he gets down, and goes round the kerb holding on to it, and lifts the blanket. "You said you were working," he says. "I am working." She has one hand flat on the stone. "Is that my scarf?" And then, if he was in the drain: "Why is your hair wet?" She doesn't take the hand off the stone. She holds out the other one. Nobody answers for him.
   - If `pim_drowned`, nobody on the hill answers her. They look at the company. She asks again.
 - **One order.** Whoever is at the hole is the King. A Blade who gets in beside her, or puts their mouth to it, can give one, and the strongest people in the hills will jump to it. An order can clear the hill, or have the iron fetched, or the gate turned. It can't put anybody in the seat. After one, Mott says, "That's not the voice." He doesn't ask whose it is. He asks who's sitting tonight, then.
@@ -73,7 +75,7 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
   - If nobody settles it and the company has the iron, it freezes as it stands.
 - The gate turns under the bar, with somebody's weight on it. No roll.
 - **The fight asks:** who has the bar when the frost shuts? A fight is the company's doing or Mott's hands', over that one thing. Four goblins (`goblin_warrior`) come to help him. It's over when the gate has moved, or when somebody lets go of the iron, or when two of them are down: nobody up here came to die for a door. **If the party falls:** Mott turns it west, and sits down on the kerb with his head in his hands.
-- **Home.** When the stone's turned, or frozen where it stood, there's the groove, and a door with straps on, and nobody up here can do anything more for anybody before breakfast. It holds four if they hold on to each other. Two miles in the time it takes to say so, over the lip, past the landing, with the burn in flood beside them or the burn dry and a sledge of somebody's bedding coming behind. At the bottom the hedge comes up fast. "Lean!" somebody has to say. Ask which way, and say what's on each side: the gap in the hedge on the left, the burn on the right. Then tell them where they stop: in the mill yard, dry or dripping. Then play the way out.
+- **Home.** When the stone's turned, or frozen where it stood, and not before, there's the groove, and a door with straps on, and nobody up here can do anything more for anybody before breakfast. It holds four if they hold on to each other. Two miles in the time it takes to say so, over the lip, past the landing, with the burn in flood beside them or the burn dry and a sledge of somebody's bedding coming behind. The ride is told in words: nobody is moved in the engine for it. At the bottom the hedge comes up fast. "Lean!" somebody has to say. Ask which way, and say what's on each side: the gap in the hedge on the left, the burn on the right. To make the gap takes one check, DC 10 Dexterity (Acrobatics), by whoever has the front strap. If it goes well they stop in the mill yard, dry. If it goes badly, or they lean right, they stop in the mill yard by way of the burn. If water is coming, ask each of them what they save, and let it be saved. Then play the way out.
 
 **If it happened**
 
@@ -89,7 +91,7 @@ If Wenna is dead or never came home, it's Osric sitting there, in his good coat,
 
 **The ways out**
 
-Close with the one that names where the water goes. If they walked away from it, with the iron or without, it's still one of these: with the iron gone it stays as it stands, without it Mott turns it. Somebody tells them so before they're over the edge. No next scene after any of them: this is the end of the quest.
+Close with the one that names where the water goes. If they walked away from it, with the iron or without, it's still one of these: with the iron gone it stays as it stands, without it Mott turns it. Somebody tells them so before they're over the edge. No next scene after any of them: this is the end of the quest. What's written under the ending is the last thing the table hears, and all of it is told, down to the last line: what the riders saved, the mill, and then the blue door.
 
 - `gate_to_the_mill`: the water goes west. The groove lands them in the yard just behind it. The wheel jerks round once, the wrong way, and stops. Wenna hangs her lantern on it. Up in the hollow Pim has hung the blue door, or whichever one he got, and shut it with himself inside. His mother comes home and stands there. She knocks. "Who is it?" he says.
 - `gate_to_the_hollow`: it stays. The wheel's turning when they come into the yard, if anybody ever set it going, and behind them people come down the lane all morning with their lives on their heads. Pim has brought his door. He stands it across a corner of the storeroom, and goes in, and comes out again, and knocks, and goes in.

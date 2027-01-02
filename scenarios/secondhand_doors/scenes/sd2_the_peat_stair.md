@@ -56,12 +56,14 @@ If the iron isn't with Pim, read this instead: The way up into the hills is a st
   - The company has it: the four are talking to them already.
   - Mott has it and they came with him: he unhooks it from his belt when the four stand up. "You're the Nettle Tooth. Would you hold this?"
   - Mott has it and they came alone: he's level with the landing on the hauling track, and can't leave the cart. He holds it out across the groove to the nearest Blade. "Would you hold this?"
+- **Nobody walks past this one.** The four want an answer about the iron, and they sit, or stand, across the whole stair until they've had it. Mott won't carry it through them himself. Somebody who says they have the iron, and hasn't, is asked to show it.
+- **The sledge** comes down once, in the middle of the talk. First the shout from far up, then the hiss. Everybody on the stair leans in together, whichever side they're on, and it goes by. Then somebody has to start again.
 - A hand for Pim gets his heel out. He shows them the hollow under the step for it. Then he's over the bank and gone. "There's soup," he says.
 - The lanterns come up one step at a time: to the foot of the loose slab, then to the company's boots. "Will you give it here?" Ask the player. Answer a question first.
-- What can settle it without blows: giving it up. The bar put in one keeper's hands before all of them, if it's a keeper they'd have: Mott, or whoever carries the stick, for the walk up to the King. An empty step and a good enough story about which way it went. Money doesn't. They'd sooner have doors.
+- What can settle it without blows: giving it up. The bar put in one keeper's hands before all of them, if it's a keeper they'd have: Mott, or whoever carries the stick, for the walk up to the King. An empty step and a good enough story about which way it went: one check, DC 13 Charisma (Deception), by whoever tells it. If it goes well, two lanterns go down and two go up, and the way is clear. If it goes badly, one of them puts her foot on the loose step, and it rings. Money doesn't. They'd sooner have doors.
 - Start the fight when somebody strikes, or when the lanterns have reached their boots and the answer is no. Give it these ends. They yield when two of them are down. It's over when the iron is with them: when a Blade lets go of it, or the Blade who has it goes down. Then they're off up the hauling track with it and nobody is hit again. And it's over when the company has got up past the landing with the iron and the others are behind it.
 - Beasts go where their people go. When the four give up, somebody whistles.
-- Afterwards there's time for the carved slab, and for whoever yielded. They sit down on the stair. One of them asks if it's true that the King wants the water sent down to the valley. "There's people down there as well, then," she says, when she's had an answer.
+- Afterwards there's time for the carved slab, and for whoever yielded. If they don't stop for it, somebody's boot takes the leaves off it on the way past. They sit down on the stair. One of them asks if it's true that the King wants the water sent down to the valley. "There's people down there as well, then," she says, when she's had an answer.
 - From the stair head (`stair_head`) they can see down into the hollow: a dozen little lights and a great deal of wet. Up on the right, against the sky, is a frame with doors standing in it.
 
 **If it happened**
@@ -73,7 +75,7 @@ If the iron isn't with Pim, read this instead: The way up into the hills is a st
 
 **The ways out**
 
-The scene is over as soon as one of these has happened.
+The scene is over as soon as one of these has happened, and not before the four have asked for the iron and been answered.
 
 - `kept_the_bar`: they come up off the stair with the iron, in their own hands or in those of somebody they picked. If it's Mott who has it, by their leave, it's this one. On to `sd3_the_hollow`.
 - `lost_the_bar`: they go on without it. It's gone up the hill ahead of them. Say so. On to `sd3_the_hollow`.
