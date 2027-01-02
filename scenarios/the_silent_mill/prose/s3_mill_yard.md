@@ -1,8 +1,8 @@
 # Scene 3: the mill yard
 
-**Read aloud.** The mill gate stands open on a cobbled yard: a woodpile, an empty kennel with its chain run out, a stone trough, the wheel hanging still above the water. The mill door is ajar. Then the heap of grey sacks by the kennel lifts its head. It is three wolves, and they get up one after another. Two goblins lying flat on the woodpile reach for their bows, one of them shouting, and two more answer from the mill door.
+**Read aloud.** The mill gate stands open on a cobbled yard: a woodpile, an empty kennel with its chain run out, a stone trough, and the great wheel in its race, dripping and not turning. The mill door is ajar. Then a heap of grey sacks by the kennel puts up its ears, and three wolves are on their feet. On top of the woodpile two goblins kneel up with bows in their hands, one of them yelling a warning, and two more goblins yell back from the mill door.
 
-If `party_ambushes` is set, replace everything from "Then the heap" with: "By the kennel lies what looks like a heap of grey sacks, and it is breathing. Nobody has seen you yet. A goblin on the woodpile is picking its green teeth with a splinter."
+If `party_ambushes` is set, replace everything from "Then a heap" with: "By the kennel lies what looks like a heap of grey sacks, and it is breathing. Nobody has seen you yet. A goblin on the woodpile is picking its green teeth with a splinter."
 
 If the party comes up from the cellar, read this instead: Daylight, and the smell of wet wood. The yard's band has heard the fight below and turned to the mill door: three wolves up by the kennel, two goblins crouched behind the woodpile with arrows on the string, two more on either side of the door.
 

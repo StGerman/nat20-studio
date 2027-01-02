@@ -1,6 +1,6 @@
 # Scene 5: the mill cellar
 
-**Read aloud.** The stairs come down into a low cellar lit by one lantern. There a girl in a flour-white apron kneels at a hand mill, her wrists roped to an old millstone with enough slack to turn the handle. Two wolves stand in front of her, and two goblins have arrows on the string. Behind them one in a dented iron cap looks you over as a miller weighs a sack, and names his price: your purse, and the girl walks.
+**Read aloud.** The stairs come down into a low cellar lit by one lantern. A girl in a floury apron is on her knees at a hand mill, roped by the wrists to an old millstone; she sees you and jerks at the rope. The two wolves in front of her have their heads down. Two goblins have arrows on the string, and a third stands by a low door at the back. The one in a dented iron cap looks you over and names his price: your purse, and the girl walks.
 
 If the party broke in by the millrace door, read this instead: The bar splits, and you stoop through a low door into a cellar lit by one lantern. A few steps away a girl in a flour-white apron has stopped grinding at a hand mill, her wrists roped to an old millstone. A goblin stumbles back from you. Past her are two more with arrows on the string, two wolves, and one in a dented iron cap, who names his price: your purse, and the girl walks.
 
