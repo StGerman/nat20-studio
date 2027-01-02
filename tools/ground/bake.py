@@ -294,9 +294,8 @@ class Sheet:
 
     def peat(self, area, n):
         """The floor of a peat cut: black, in long spade marks, with moss sliding back over its edges."""
-        depth = self.inside_ft(area["outline_ft"], 100 * n + 3)
-        mask = np.clip(depth * 2 + .5, 0, 1)
-        self.lay(self.wash((54, 66, 80), 100 * n + 1), mask)
+        mask = np.clip((self.outline(area, .8) + (self.noise(1.6, 100 * n + 3) - .5) * .7 - .5) * 6 + .5, 0, 1)
+        self.lay(self.wash((58, 74, 92), 100 * n + 1), mask)
         rows = np.mgrid[0:self.h, 0:self.w][0] / self.k + (self.noise(6, 100 * n + 5) - .5) * 1.2
         cut = np.clip(1 - np.abs(np.mod(rows, 1.7) - .85) / .07, 0, 1) * (self.noise(4, 100 * n + 6) > .42)
         self.lay(np.ones_like(self.img) * np.array((30, 38, 48), np.float32), cut * mask * .8)
