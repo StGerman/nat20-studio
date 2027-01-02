@@ -635,6 +635,17 @@
       "minimum": 1,
       "maximum": 9007199254740991
     },
+    "offer": {
+      "description": "adventure.json only (CON-73 in nat20-table): offers the pack to a player who chooses a new story in the app. A pack without it opens from the command line only.",
+      "type": "object",
+      "properties": {
+        "order": { "type": "integer", "minimum": 1, "description": "Its place among the offered packs." },
+        "line": { "type": "string", "minLength": 1, "description": "One sentence about it, which gives nothing away." },
+        "line_ru": { "type": "string", "minLength": 1, "description": "The same in Russian." }
+      },
+      "required": ["order", "line", "line_ru"],
+      "additionalProperties": false
+    },
     "site": {
       "description": "adventure.json only (ENG-44, decision 0075): the world map and the place on it where a pack with no campaign is played. The game passes it in new_session, so the pack's scene deeds go into that world's memory and a later campaign on the map reads them. The place's pack_slot must be this pack's id.",
       "type": "object",

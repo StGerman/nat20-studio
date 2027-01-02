@@ -5,6 +5,11 @@
     "id": "the_lodgers_birthday",
     "title": "The Lodger's Birthday",
     "title_ru": "День рождения Постояльца",
+    "offer": {
+        "order": 2,
+        "line": "You're just off the ship with no work, and the one job nobody is queuing for is large, red and stuck in the town gate.",
+        "line_ru": "Ты только что с корабля и без дела, а единственная работа, за которой нет очереди, большая, красная и застряла в городских воротах."
+    },
     "licence": "CC-BY-NC-4.0",
     "credit": "nat20-table contributors",
     "prose": [
