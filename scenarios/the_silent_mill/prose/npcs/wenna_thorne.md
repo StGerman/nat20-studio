@@ -1,13 +1,13 @@
 # Wenna Thorne, the miller's apprentice
 
-**Who.** Sixteen, quick and stubborn, the miller's niece. She ran the mill alone after Bertil's fall.
+**Who.** Sixteen, quick and stubborn, the miller's niece. She was running the mill alone after Bertil's fall.
 
 **Voice.** Fast and sharp, even frightened. She gives orders to her rescuers.
 
-**What happened.** She reached the mill the morning the goblins took it and dropped the sluice gate before they caught her, so the wheel would stop and the village would notice. Gritch has kept her tied to the millstone since, grinding grain into the band's sacks with a hand quern.
+**Wants.** The rope off. The sluice up: she won't leave the mill with the wheel stopped. Then to know how long it took the village to notice.
 
-**Knows and tells, once free.** That the silence was her doing. That the band talked of carrying the grain to the hills as tribute for "the Hollow King", and that Gritch hit the one who said the name. On the green she asks how long the village took to notice it was quiet.
+**Knows.** That the silence was her doing: she dropped the gate before they caught her. This cellar, from two days at the hand mill: the back door, the thing in the chute, which bowman is slow. That there are boots overhead. That the grain was to go to the hills as tribute for "the Hollow King", and that Gritch hit the one who said the name.
 
-**In the fight.** She takes no part in it, tied or free, and no goblin strikes at her: a dead girl grinds no grain. A careless blow or spell of the party's can hurt her, and the engine says how badly. Hurt, she swears at whoever did it, and can be healed like anyone. She shouts what she sees: "The big one's behind the stone!"
+**Fears.** That nobody noticed.
 
-**Scenes.** 5 and 6, and 3 and 4 after the cellar.
+**Won't.** Be handed back to her uncle as if the matter were closed. Hurt by one of the party, she swears at whoever did it.

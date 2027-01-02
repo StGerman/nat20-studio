@@ -1,6 +1,6 @@
 {
     "id": "s5_mill_cellar",
-    "description": "The Silent Mill, Scene 5 (Fight 2, between Low and Moderate, 30 min): the Goblin Boss, three Goblin Warriors and two Wolves in the mill cellar, the miller's apprentice tied to the millstone (neutral, and no part of the fight), the party coming down the stairs. A warned boss has a fourth Goblin Warrior at the back door. Two Giant Rats come out of the grain chute on round 3 unless a party member is Bloodied or down. The fight ends when a side is down; nobody flees.",
+    "description": "The Silent Mill, Scene 5 (Fight 2, between Low and Moderate, 30 min): the Goblin Boss, three Goblin Warriors and two Wolves in the mill cellar, the miller's apprentice tied to the millstone (neutral, and no part of the fight), the party coming down the stairs. A warned boss has a fourth Goblin Warrior at the back door. Two Giant Rats come out of the grain chute on round 3 unless a party member is Bloodied or down. The fight ends when a side is down, has given up or gone, or has come to terms.",
     "anchors": [
         {
             "id": "cellar_stairs",
@@ -212,6 +212,31 @@
                 "rat_2"
             ],
             "on_end": [
+                {
+                    "when": {
+                        "kind": "agreed"
+                    },
+                    "remember": "made_terms_with_gritch"
+                },
+                {
+                    "when": {
+                        "kind": "surrender",
+                        "yielded": [
+                            "boss",
+                            "goblin_5",
+                            "goblin_6",
+                            "goblin_7",
+                            "goblin_8"
+                        ]
+                    },
+                    "remember": "fought_gritch_for_wenna"
+                },
+                {
+                    "when": {
+                        "kind": "ran"
+                    },
+                    "remember": "fought_gritch_for_wenna"
+                },
                 {
                     "when": {
                         "kind": "won"

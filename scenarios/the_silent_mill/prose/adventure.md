@@ -1,27 +1,23 @@
 # The Silent Mill
 
-A one-shot for four level 2 characters, about 90 minutes of play: a social hook, a road with a trap and a chance at surprise, a fight in the mill yard, an interrogation, a fight in the cellar, and an epilogue. The setting is in the shared lore (`the_wend_valley.md`).
-
-## What the party learns on the green
-
-The wheel of Pell's mill stopped turning two days ago: the reeve of Wendford says that much as the party arrives. Asked what is wrong, what he wants of the company or who went up, or when the party turns for the lane without asking, he tells the rest: the miller's apprentice, Wenna Thorne, had gone up to run it alone and hasn't come back, and he asks the party to find her. Nobody speaks of her before then, and the narration never does.
+A one-shot for four level 2 characters, about 90 minutes: a request on a village green, a watched lane, a yard and a cellar held by goblins, and the way home. The setting is in the shared lore (`the_wend_valley.md`).
 
 ## The truth (DM only)
 
 - The Nettle Tooth goblins came down from the hills four days ago. The Hollow King wants tribute, and their boss, Gritch, has nothing to pay with. A mill full of grain will do.
-- They took the mill the morning Wenna arrived. Before they caught her she dropped the sluice gate, so the wheel would stop and the village would notice. The silence is her message.
-- Gritch keeps her tied to the millstone in the cellar, grinding grain by hand into the band's sacks, and as a hostage if the village comes. Four goblins and three wolves hold the yard. Gritch, three more goblins and two wolves are in the cellar. Giant rats nest in the grain chute.
-- The reeve, Osric Hale, lent the miller money from his own purse for a new millstone this spring. He wants Wenna back, and he wants his loan safe; he isn't proud of the second part.
+- They took the mill the morning Wenna Thorne, the miller's apprentice, came up to run it alone. Before they caught her she dropped the sluice gate, so the wheel would stop and the village would notice. The silence is her message. That was two days ago.
+- Gritch keeps her tied to the millstone in the cellar, grinding grain by hand into the band's sacks, and as a hostage if the village comes. Four goblins and three wolves hold the yard; Gritch, three more goblins and two wolves are in the cellar; giant rats nest in the grain chute.
+- The reeve, Osric Hale, paid for the miller's new millstone from his own purse this spring. He wants Wenna back, and he wants his loan safe, and he isn't proud of the second part.
 
 ## Running this pack
 
-- The scene files hold every check, DC, hazard, fight and spawn. When a player tries something one of the scene's check hints covers, ask for that check; otherwise use the SRD DC ladder through the engine. You never decide a success yourself.
-- Wenna is a person in the engine from the cellar on, tied with Gritch's rope until somebody unties her there. The goblins want her hands for the quern and never strike at her, but a blow or a spell of the party's that takes in her place can hurt her, and she can die of it. Her wounds are the engine's: say only what it shows.
-- No goblin flees a fight. A goblin may surrender in the yard when the yard's surrender condition holds. In the cellar the band fights to the end, and Gritch never yields.
-- The reward: the reeve pays from the common chest, and the village feeds the party. Carry any agreement from Scene 1. In Scene 6 pay accepted sums with `give`. The rescue can go ahead without a contract. No goblin here carries a coin of its own: what a search finds on a body is what the party gave or threw, and it can be taken back.
-- Keep each scene near its target time. If a talk runs long, let an NPC close it.
-- If the party fights the band to the last in both fights, the adventure still works: Scene 4 becomes a search of the storeroom, and the boss is not warned.
+- Everybody here wants something, and each person's page says what. Play them from that, in their own words: no line in this pack has to be said.
+- Nobody on the green speaks of Wenna until somebody asks what is wrong, what the company is wanted for or who went up, and neither do you.
+- The scene files hold the checks, the snare, the fights and the spawns. For anything else, use the SRD's ladder.
+- The goblins are people. Each wants to live, and each is more afraid of going home with nothing than of the party. In a fight they may give up, run or come to terms when what happens there gives them cause. The wolves are beasts and never do.
+- Wenna is the engine's from the cellar on, tied with Gritch's rope until somebody unties her. No goblin strikes at her, since they want her hands. A blow or a spell of the party's that takes in her place can hurt her, and she can die of it: say so, in a clause, before such a thing is spent. Bring her along by naming her in `party`, untied.
+- No goblin carries a coin of its own. What a search finds is what the party gave, and it can be taken back.
 
 ## Tone
 
-Grounded and a little warm. The village is frightened but decent; the goblins are dangerous, greedy and now and then funny. Describe the mill as a working place gone quiet: dust, flour, the smell of wet wood, the river louder than it should be without the wheel.
+Grounded and a little warm. The village is frightened but decent; the goblins are dangerous, greedy and now and then funny. The mill is a working place gone quiet: dust, flour, wet wood, the river louder than it should be without the wheel.

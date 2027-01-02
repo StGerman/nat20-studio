@@ -276,6 +276,21 @@
                     "told": true
                 },
                 {
+                    "deed": "made_terms_with_gritch",
+                    "you": "Your company made terms with Gritch for Wenna.",
+                    "company": "Your company made terms with Gritch for Wenna.",
+                    "you_ru": "Твой отряд договорился с Гритчем о Венне.",
+                    "company_ru": "Твой отряд договорился с Гритчем о Венне.",
+                    "told": true
+                },
+                {
+                    "deed": "left_wenna_at_the_mill",
+                    "you": "Your company came back from the mill without Wenna.",
+                    "company": "Your company came back from the mill without Wenna.",
+                    "you_ru": "Твой отряд вернулся с мельницы без Венны.",
+                    "company_ru": "Твой отряд вернулся с мельницы без Венны."
+                },
+                {
                     "deed": "killed_wenna_thorne",
                     "you": "Wenna died, and you were there.",
                     "company": "Wenna died, and your company was there.",
@@ -1549,6 +1564,22 @@
                     "company": "Your company fought Gritch in the cellar.",
                     "you_ru": "Твой отряд дрался с Гритчем в подвале.",
                     "company_ru": "Твой отряд дрался с Гритчем в подвале.",
+                    "told": true
+                },
+                {
+                    "deed": "made_terms_with_gritch",
+                    "you": "Your company made terms with Gritch in the cellar.",
+                    "company": "Your company made terms with Gritch in the cellar.",
+                    "you_ru": "Твой отряд договорился с Гритчем в подвале.",
+                    "company_ru": "Твой отряд договорился с Гритчем в подвале.",
+                    "told": true
+                },
+                {
+                    "deed": "left_wenna_at_the_mill",
+                    "you": "Your company left her in the cellar and went home.",
+                    "company": "Your company left her in the cellar and went home.",
+                    "you_ru": "Твой отряд оставил её в подвале и ушёл.",
+                    "company_ru": "Твой отряд оставил её в подвале и ушёл.",
                     "told": true
                 },
                 {

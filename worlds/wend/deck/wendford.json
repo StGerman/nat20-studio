@@ -330,6 +330,7 @@
             ],
             "unless": [
                 "bought_wenna_from_gritch",
+                "made_terms_with_gritch",
                 "killed_wenna_thorne"
             ],
             "once": true,

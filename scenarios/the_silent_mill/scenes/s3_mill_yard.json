@@ -1,6 +1,6 @@
 {
     "id": "s3_mill_yard",
-    "description": "The Silent Mill, Scene 3 (Fight 1, Low, 25 min): four Goblin Warriors by the woodpile and the mill door and three Wolves by the kennel, against the party at the yard gate. The goblins roll initiative with Disadvantage if the party spotted the lookouts. When at most one of them still stands, the DM may let a goblin surrender: it is carried into Scene 4 as the prisoner.",
+    "description": "The Silent Mill, Scene 3 (Fight 1, Low, 25 min): four Goblin Warriors by the woodpile and the mill door and three Wolves by the kennel, against the party at the yard gate. The goblins roll initiative with Disadvantage if the party spotted the lookouts. When at most one of them still stands, the last goblin may surrender, and any of them may earlier, one by one: the first one spared is the prisoner of Scene 4.",
     "anchors": [
         {
             "id": "yard_gate",
@@ -239,6 +239,18 @@
                         ]
                     },
                     "remember": "snitt_yielded"
+                },
+                {
+                    "when": {
+                        "kind": "ran",
+                        "who": [
+                            "goblin_1",
+                            "goblin_2",
+                            "goblin_3",
+                            "goblin_4"
+                        ]
+                    },
+                    "remember": "yard_goblin_got_away"
                 },
                 {
                     "when": {

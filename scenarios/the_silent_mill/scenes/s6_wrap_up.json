@@ -1,6 +1,6 @@
 {
     "id": "s6_wrap_up",
-    "description": "The Silent Mill, Scene 6 (narrative, 5 min): back on the village green with the apprentice. Osric carries the common chest, 40 GP, and pays only on accepted terms. The wheel turns again, and the epilogue leaves a hook for a next session. The same green as Scene 1.",
+    "description": "The Silent Mill, Scene 6 (narrative, 5 min): back on the village green, with the apprentice if the party brought her. Osric carries the common chest, 40 GP, and pays only on accepted terms. The wheel turns again, and the epilogue leaves a hook for a next session. The same green as Scene 1.",
     "anchors": [
         {
             "id": "green_well",
@@ -112,7 +112,8 @@
                     "z_ft": 0.0
                 }
             },
-            "npc": "wenna_thorne"
+            "npc": "wenna_thorne",
+            "with": "wenna_thorne"
         }
     ],
     "party_start": [
@@ -124,6 +125,7 @@
     "on_load": [
         "wenna_saved"
     ],
+    "on_load_with": "wenna_thorne",
     "on_load_unless": [
         "killed_wenna_thorne"
     ],
@@ -165,6 +167,7 @@
         },
         { "id": "promised_gritch_his_freedom", "xp": 50, "remember": "promised_gritch_his_freedom" },
         { "id": "left_gritch_bound", "xp": 50, "remember": "left_gritch_bound" },
-        { "id": "let_gritch_go", "xp": 50, "remember": "let_gritch_go" }
+        { "id": "let_gritch_go", "xp": 50, "remember": "let_gritch_go" },
+        { "id": "left_wenna_at_the_mill", "xp": 50, "remember": "left_wenna_at_the_mill" }
     ]
 }
