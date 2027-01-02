@@ -127,6 +127,17 @@
             }
         },
         {
+            "id": "grain_bins",
+            "name": "the grain bins",
+            "name_ru": "лари с зерном",
+            "kind": "prop",
+            "position_ft": {"x_ft": -32.0, "y_ft": 24.0, "z_ft": 0.0},
+            "footprint_ft": [[-34.0, 18.0], [-30.0, 18.0], [-30.0, 30.0], [-34.0, 30.0]],
+            "solid": true,
+            "cover": "half",
+            "height_ft": 4.0
+        },
+        {
             "id": "flour_bins",
             "name": "the flour bins",
             "name_ru": "лари с мукой",
@@ -211,5 +222,56 @@
             "theme": "dark",
             "frame_ft": {"west_ft": -45.0, "east_ft": 45.0, "south_ft": -20.0, "north_ft": 47.5}
         }
-    ]
+    ],
+    "model": {
+        "frame_ft": {"west_ft": -45, "east_ft": 45, "south_ft": -20, "north_ft": 47.5},
+        "ground": "mill-cellar.webp",
+        "solids": [
+            {"shape": "box", "footprint_ft": [[-36.5, 42], [36.5, 42], [36.5, 43.5], [-36.5, 43.5]], "height_ft": 7, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[-36.5, -2.7], [-35, -2.7], [-35, 42], [-36.5, 42]], "height_ft": 7, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[35, -2.7], [36.5, -2.7], [36.5, 42], [35, 42]], "height_ft": 7, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[-36.5, -4.2], [-3.1, -4.2], [-3.1, -2.7], [-36.5, -2.7]], "height_ft": 1.2, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[8.1, -4.2], [36.5, -4.2], [36.5, -2.7], [8.1, -2.7]], "height_ft": 1.2, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[-3.1, -14.3], [-2, -14.3], [-2, -2.7], [-3.1, -2.7]], "height_ft": 1.2, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[7, -14.3], [8.1, -14.3], [8.1, -2.7], [7, -2.7]], "height_ft": 1.2, "skin": "rubble"},
+            {"shape": "box", "footprint_ft": [[-3.1, -15.4], [8.1, -15.4], [8.1, -14.3], [-3.1, -14.3]], "height_ft": 1.2, "skin": "rubble"},
+            {"shape": "board", "anchor": "back_door", "from_ft": [-34.85, 33.4], "to_ft": [-34.85, 36.6], "height_ft": 4.5, "thick_ft": 0.2, "skin": "door"},
+            {"shape": "box", "footprint_ft": [[3.0, 35.0], [2.77, 36.15], [0.65, 35.27], [0.7, 35.0]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[2.77, 36.15], [2.12, 37.12], [0.49, 35.49], [0.65, 35.27]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[2.12, 37.12], [1.15, 37.77], [0.27, 35.65], [0.49, 35.49]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[1.15, 37.77], [0.0, 38.0], [0.0, 35.7], [0.27, 35.65]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[0.0, 38.0], [-1.15, 37.77], [-0.27, 35.65], [0.0, 35.7]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-1.15, 37.77], [-2.12, 37.12], [-0.49, 35.49], [-0.27, 35.65]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-2.12, 37.12], [-2.77, 36.15], [-0.65, 35.27], [-0.49, 35.49]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-2.77, 36.15], [-3.0, 35.0], [-0.7, 35.0], [-0.65, 35.27]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-3.0, 35.0], [-2.77, 33.85], [-0.65, 34.73], [-0.7, 35.0]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-2.77, 33.85], [-2.12, 32.88], [-0.49, 34.51], [-0.65, 34.73]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-2.12, 32.88], [-1.15, 32.23], [-0.27, 34.35], [-0.49, 34.51]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-1.15, 32.23], [-0.0, 32.0], [-0.0, 34.3], [-0.27, 34.35]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[-0.0, 32.0], [1.15, 32.23], [0.27, 34.35], [-0.0, 34.3]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[1.15, 32.23], [2.12, 32.88], [0.49, 34.51], [0.27, 34.35]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[2.12, 32.88], [2.77, 33.85], [0.65, 34.73], [0.49, 34.51]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[2.77, 33.85], [3.0, 35.0], [0.7, 35.0], [0.65, 34.73]], "height_ft": 1.3, "skin": "kerb_stone", "top": "kerb_stone"},
+            {"shape": "box", "footprint_ft": [[0.45, 35.0], [2.3, 35.0], [2.12, 35.88], [1.63, 36.63], [0.32, 35.32]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[0.32, 35.32], [1.63, 36.63], [0.88, 37.12], [0.0, 37.3], [0.0, 35.45]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[0.0, 35.45], [0.0, 37.3], [-0.88, 37.12], [-1.63, 36.63], [-0.32, 35.32]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[-0.32, 35.32], [-1.63, 36.63], [-2.12, 35.88], [-2.3, 35.0], [-0.45, 35.0]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[-0.45, 35.0], [-2.3, 35.0], [-2.12, 34.12], [-1.63, 33.37], [-0.32, 34.68]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[-0.32, 34.68], [-1.63, 33.37], [-0.88, 32.88], [-0.0, 32.7], [-0.0, 34.55]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[-0.0, 34.55], [-0.0, 32.7], [0.88, 32.88], [1.63, 33.37], [0.32, 34.68]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "footprint_ft": [[0.32, 34.68], [1.63, 33.37], [2.12, 34.12], [2.3, 35.0], [0.45, 35.0]], "height_ft": 3, "skin": "millstone"},
+            {"shape": "box", "anchor": "flour_bins", "skin": "planks", "top": "flour_bin"},
+            {"shape": "box", "anchor": "grain_chute", "skin": "planks", "top": "planks"},
+            {"shape": "box", "anchor": "grain_bins", "skin": "planks", "top": "grain_bins"},
+            {"shape": "board", "anchor": "hatch_ladder", "from_ft": [-21, -2.2], "to_ft": [-19, -2.2], "height_ft": 7.5, "skin": "ladder"},
+            {"shape": "box", "footprint_ft": [[4.1, 32.7], [5.1, 32.7], [5.1, 33.7], [4.1, 33.7]], "height_ft": 1.3, "skin": "lantern", "top": "iron"},
+            {"shape": "box", "footprint_ft": [[4.8, 33.4], [4.4, 33.4], [4.4, 33.0], [4.8, 33.0]], "height_ft": 1.7, "skin": "iron"}
+        ],
+        "lamps": [
+            {"at_ft": {"x_ft": 4.6, "y_ft": 33.2, "z_ft": 2.6}, "reach_ft": 55}
+        ],
+        "around": {
+            "land": "indoors"
+        }
+    }
 }

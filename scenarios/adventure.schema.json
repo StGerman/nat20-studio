@@ -386,6 +386,11 @@
                   "narrative"
                 ]
               },
+              "hour": {
+                "description": "The light the place is drawn in; absent is day (CON-159).",
+                "type": "string",
+                "enum": ["morning", "day", "evening", "night"]
+              },
               "target_minutes": {
                 "description": "The scene's share of the run (scope §3). Required for a scene with a hand-written file; a text scene may leave it out.",
                 "type": "integer",

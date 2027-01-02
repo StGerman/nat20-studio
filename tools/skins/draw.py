@@ -1,0 +1,348 @@
+#!/usr/bin/env python3
+"""Draws the plain skins of a world's models (nat20-table MAP-101), so that no model is paid for them.
+
+    python3 tools/skins/draw.py worlds/wend [--only barrel sack]
+
+A stone wall, staves, sackcloth, a bin's lid and the like are drawn from noise and ink, in the brush
+of `tools/ground/bake.py`. A cottage's wall, a door, a cart's wheel and a hedge with blackberries on it
+are cut from or drawn over the painted skins that lie beside them. The same call always gives the same
+pictures. What they are laid on is `skins.json`'s business.
+
+Needs what `tools/ground/bake.py` needs.
+"""
+
+import argparse
+import math
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from shapely.geometry import Polygon
+
+sys.path.insert(0, str(Path(__file__).parent.parent / "ground"))
+from bake import INK, STONES, noise, pen, wobble  # noqa: E402
+
+WOOD = (112, 138, 158)  # colours are BGR, as OpenCV keeps them
+CLOTH = (158, 182, 196)
+GRAIN = (92, 158, 196)
+FLOUR = (214, 226, 232)
+IRON = (74, 78, 84)
+DARK = (36, 42, 50)
+MOSS = (74, 112, 104)
+
+
+def wash(h, w, colour, seed, deep=.16):
+    """One colour laid by a brush."""
+    tone = 1 + deep * (noise(h, w, w / 2.5, seed, 4) - .5) + deep * .6 * (noise(h, w, w / 14, seed + 1, 3) - .5)
+    return np.array(colour, np.float32) * tone[..., None]
+
+
+def line(img, points, weight, colour=INK, strength=.8, closed=False):
+    """A stroke of ink."""
+    ink = np.zeros(img.shape[:2], np.uint8)
+    at = [np.round(np.asarray(points, np.float64) * 8).astype(np.int32)]
+    cv2.polylines(ink, at, closed, 255, max(1, round(weight)), cv2.LINE_AA, 3)
+    a = (ink.astype(np.float32) / 255 * strength)[..., None]
+    img[:] = img * (1 - a) + np.array(colour, np.float32) * a
+
+
+def hand(a, b, rng, off=1.5, n=9):
+    """A straight line as a hand draws it."""
+    t = np.linspace(0, 1, n)[:, None]
+    return np.array(a) * (1 - t) + np.array(b) * t + rng.normal(0, off, (n, 2)) * np.sin(math.pi * t) ** .5
+
+
+def grains(img, mask, colour, size, rng, share=.9):
+    """Grain or meal: small seeds in heaps."""
+    h, w = img.shape[:2]
+    for _ in range(int(mask.sum() / size ** 2 * share)):
+        x, y = rng.random() * w, rng.random() * h
+        if mask[int(y), int(x)] < .5:
+            continue
+        tone = np.array(colour, np.float32) * (1 + rng.normal(0, .12))
+        cv2.ellipse(img, (int(x), int(y)), (max(1, round(size * .6)), max(1, round(size * .36))), rng.random() * 180, 0, 360,
+                    [float(v) for v in tone], -1, cv2.LINE_AA)
+
+
+def rubble(h, w, wide_ft, seed, tone=1.0):
+    """A wall of rough stones in courses, `wide_ft` across; its two ends meet."""
+    rng, k = np.random.default_rng(seed), w / wide_ft * 2
+    img = wash(h * 2, w * 2, np.array((104, 118, 128)) * tone, seed)
+    ink, low = np.zeros((h * 2, w * 2), np.uint8), 0.0
+    while low < h * 2 / k:
+        high, at = .5 + .35 * rng.random(), rng.random()
+        end = at + wide_ft
+        while end - at > .3:
+            long = min(.7 + 1.3 * rng.random(), end - at)
+            if end - at - long < .5:
+                long = end - at
+            dent = rng.random(4) * .09
+            shape = Polygon([(at + dent[0], low), (at + long - dent[1], low + dent[2] * .5),
+                             (at + long - dent[2], low + high), (at + dent[3], low + high - dent[0] * .5)])
+            soft = .13
+            stone = shape.buffer(-.035 - soft).buffer(soft, quad_segs=5)
+            at += long
+            if stone.is_empty or stone.geom_type != "Polygon":
+                continue
+            ring = wobble(stone, rng) * k
+            colour = STONES.mean(0) + (STONES[rng.integers(len(STONES))] - STONES.mean(0)) * .9
+            colour = [float(v) for v in colour * .92 * tone * (1 + rng.normal(0, .06))]
+            turn = rng.bit_generator.state
+            for over in (0, -w * 2):  # a stone over the edge goes on at the other end
+                rng.bit_generator.state = turn
+                p = np.round((ring + (over, 0)) * 8).astype(np.int32)
+                cv2.fillPoly(img, [p], colour, cv2.LINE_AA, 3)
+                pen(ink, p, rng, k / 34)
+        low += high
+    img *= (1 + .2 * (noise(h * 2, w * 2, k * .5, seed + 5, 4) - .5))[..., None]
+    a = (ink.astype(np.float32) / 255 * .75)[..., None]
+    return cv2.resize(img * (1 - a) + np.array(INK, np.float32) * a, (w, h), interpolation=cv2.INTER_AREA)
+
+
+def stones_up(courses, wide, seed):
+    """A strip of dressed stones one over the other, every second course jointed in its middle; it goes round a well."""
+    rng, h = np.random.default_rng(seed), 112 * courses
+    img, ink = wash(h, wide, (100, 112, 120), seed), np.zeros((h, wide), np.uint8)
+    for i in range(courses):
+        for a, b in ((0, wide),) if i % 2 == 0 else ((-wide / 2, wide / 2), (wide / 2, wide * 1.5)):
+            stone = Polygon([(a + 5, 112 * i + 5), (b - 5, 112 * i + 5), (b - 5, 112 * i + 107), (a + 5, 112 * i + 107)])
+            p = np.round(wobble(stone.buffer(-14).buffer(14), rng) * 8).astype(np.int32)
+            colour = (STONES.mean(0) + (STONES[rng.integers(len(STONES))] - STONES.mean(0)) * .6) * .95
+            cv2.fillPoly(img, [p], [float(v) for v in colour], cv2.LINE_AA, 3)
+            pen(ink, p, rng, 1.8)
+    img *= (1 + .2 * (noise(h, wide, 40, seed + 5, 4) - .5))[..., None]
+    a = (ink.astype(np.float32) / 255 * .75)[..., None]
+    return img * (1 - a) + np.array(INK, np.float32) * a
+
+
+def boards(h, w, n, seed, colour=WOOD, across=False):
+    """`n` boards side by side, with their grain."""
+    if across:
+        return boards(w, h, n, seed, colour).transpose(1, 0, 2).copy()
+    rng, img = np.random.default_rng(seed), wash(h, w, colour, seed)
+    for i in range(n):
+        a, b = round(w * i / n), round(w * (i + 1) / n)
+        img[:, a:b] *= 1 + rng.normal(0, .06)
+        for _ in range(4):
+            x = a + (b - a) * (.12 + .76 * rng.random())
+            y = rng.random() * h * .6
+            line(img, hand((x, y), (x + rng.normal(0, 2), y + h * (.2 + .4 * rng.random())), rng, 1.2), w / 260, strength=.35)
+        if i:
+            line(img, hand((a, 0), (a, h), rng, .7), w / 130)
+    return img
+
+
+def rim(img, weight, strength=.85):
+    h, w = img.shape[:2]
+    d = weight / 2
+    line(img, [(d, d), (w - d, d), (w - d, h - d), (d, h - d)], weight, strength=strength, closed=True)
+    return img
+
+
+def box_top(h, w, fill, seed):
+    """An open bin from above: a frame of boards with what it holds inside."""
+    rng, img, edge = np.random.default_rng(seed), boards(h, w, 3, seed), round(min(h, w) * .13)
+    inside = np.zeros((h, w), np.float32)
+    inside[edge:h - edge, edge:w - edge] = 1
+    img = img * (1 - inside[..., None]) + np.array(fill, np.float32) * .82 * inside[..., None]
+    if fill is FLOUR:
+        heap = wash(h, w, FLOUR, seed + 1, .22)
+        img = img * (1 - inside[..., None]) + heap * inside[..., None]
+    else:
+        grains(img, inside, fill, min(h, w) / 46, rng, 1.4)
+    shade = np.clip(1 - .5 * np.exp(-(np.arange(h)[:, None] - edge) / (edge * .9)), 0, 1) * np.ones((h, w))
+    img *= np.where(inside > 0, shade, 1)[..., None]
+    for d in (0, edge):
+        line(img, [(d, d), (w - d, d), (w - d, h - d), (d, h - d)], w / 110, closed=True)
+    return img
+
+
+def round_top(n, seed, kind):
+    """A barrel's lid, or a sack's open mouth, seen from above."""
+    rng = np.random.default_rng(seed)
+    y, x = np.mgrid[0:n, 0:n]
+    far = np.hypot(x - n / 2, y - n / 2) / (n / 2)
+    if kind == "barrel":
+        img = boards(n, n, 5, seed, (104, 128, 148))
+        img[far > .86] = np.array(IRON, np.float32)
+        for r in (.86, .99):
+            cv2.circle(img, (n // 2, n // 2), round(n / 2 * r), INK, max(1, n // 90), cv2.LINE_AA)
+        return img
+    img = wash(n, n, CLOTH, seed)
+    wave = .62 + .05 * np.sin(np.arctan2(y - n / 2, x - n / 2) * 5 + 1)
+    for _ in range(26):
+        a = rng.random() * 2 * math.pi
+        r0, r1 = .68 + .08 * rng.random(), .82 + .16 * rng.random()
+        p = [(n / 2 * (1 + r * math.cos(a)), n / 2 * (1 + r * math.sin(a))) for r in (r0, r1)]
+        line(img, hand(*p, rng, 1), n / 150, strength=.5)
+    mouth = (far < wave).astype(np.float32)
+    img = img * (1 - mouth[..., None]) + np.array(GRAIN, np.float32) * .8 * mouth[..., None]
+    grains(img, mouth, GRAIN, n / 44, rng, 1.5)
+    edge = [(n / 2 * (1 + r * math.cos(a)), n / 2 * (1 + r * math.sin(a))) for a in np.linspace(0, 2 * math.pi, 60)
+            for r in (.62 + .05 * math.sin(a * 5 + 1),)]
+    line(img, edge, n / 90, closed=True)
+    return img
+
+
+def barrel(seed):
+    """One stave of a barrel, with its two hoops."""
+    img = boards(384, 64, 1, seed, (100, 126, 148))
+    for at in (.1, .3, .7, .9):
+        a, b = round(384 * (at - .025)), round(384 * (at + .025))
+        img[a:b] = wash(b - a, 64, IRON, seed + 3, .3)
+        for y in (a, b):
+            line(img, [(0, y), (64, y)], 2)
+    line(img, [(1, 0), (1, 384)], 2)
+    line(img, [(63, 0), (63, 384)], 2)
+    return img
+
+
+def sack(seed):
+    """A strip of a full sack's side."""
+    rng, img = np.random.default_rng(seed), wash(320, 128, CLOTH, seed, .22)
+    for _ in range(7):
+        x, y = rng.random() * 128, rng.random() * 220
+        line(img, hand((x, y), (x + rng.normal(0, 22), y + 40 + 60 * rng.random()), rng, 4), 2, strength=.42)
+    line(img, hand((0, 6), (128, 6), rng, 2), 4)
+    img *= np.linspace(1.06, .78, 320)[:, None, None]
+    return img
+
+
+def hearth_top(seed):
+    """A cold hearth from above: a kerb of stones round old ash."""
+    img = rubble(256, 512, 4.6, seed)
+    inside = np.zeros((256, 512), np.float32)
+    inside[62:194, 92:420] = 1
+    soft = cv2.GaussianBlur(inside, (0, 0), 2)[..., None]
+    img = img * (1 - soft) + wash(256, 512, (78, 84, 88), seed + 2, .7) * soft
+    line(img, [(92, 62), (420, 62), (420, 194), (92, 194)], 5, closed=True)
+    rng = np.random.default_rng(seed)
+    for _ in range(5):
+        x, y = 150 + 210 * rng.random(), 90 + 76 * rng.random()
+        line(img, hand((x, y), (x + rng.normal(0, 50), y + rng.normal(0, 16)), rng, 2), 13, DARK, .9)
+    return img
+
+
+def millstone(seed):
+    """Dressed stone with its furrows, four feet across."""
+    rng, img = np.random.default_rng(seed), wash(512, 512, (150, 162, 168), seed, .2)
+    img *= (1 + .14 * (noise(512, 512, 9, seed + 2) - .5))[..., None]
+    for _ in range(70):
+        x, y, a = rng.random() * 512, rng.random() * 512, rng.random() * math.pi
+        line(img, hand((x, y), (x + 26 * math.cos(a), y + 26 * math.sin(a)), rng, 1), 2, strength=.32)
+    return img
+
+
+def boundary(seed):
+    """An old stone, mossy on top; whatever was cut on it can't be read."""
+    rng, img = np.random.default_rng(seed), wash(384, 256, (150, 160, 166), seed, .3)
+    moss = np.clip((noise(384, 256, 60, seed + 3, 4) + np.linspace(.3, -.45, 384)[:, None] - .5) * 5, 0, 1)[..., None]
+    img = img * (1 - moss * .85) + wash(384, 256, MOSS, seed + 4, .5) * moss * .85
+    for _ in range(9):
+        x, y = 50 + rng.random() * 150, 130 + rng.random() * 170
+        line(img, hand((x, y), (x + rng.normal(0, 18), y + rng.normal(0, 18)), rng, 2), 3, strength=.3)
+    return rim(img, 5)
+
+
+def moss_top(seed):
+    img = wash(256, 256, (140, 152, 158), seed, .3)
+    moss = np.clip((noise(256, 256, 70, seed + 3, 4) - .32) * 5, 0, 1)[..., None]
+    return rim(img * (1 - moss * .9) + wash(256, 256, MOSS, seed + 4, .5) * moss * .9, 5)
+
+
+def lantern():
+    """A lantern's side: an iron frame round a flame."""
+    img = np.full((256, 192, 3), IRON, np.float32)
+    y, x = np.mgrid[0:256, 0:192]
+    glow = np.exp(-(((x - 96) / 50) ** 2 + ((y - 150) / 62) ** 2))[..., None]
+    lit = np.array((70, 150, 236), np.float32) * (1 - glow) + np.array((176, 236, 255), np.float32) * glow
+    img[44:226, 26:166] = lit[44:226, 26:166]
+    line(img, [(96, 44), (96, 226)], 7, IRON, 1)
+    return rim(img, 6)
+
+
+def ladder(planks):
+    """Two rails and their rungs; what is between them is clear."""
+    wood, mask = cv2.resize(planks, (256, 1024)), np.zeros((1024, 256), np.uint8)
+    for x in (30, 226):
+        cv2.line(mask, (x, 0), (x, 1023), 255, 34)
+    for y in range(70, 1024, 128):
+        cv2.line(mask, (30, y), (226, y), 255, 24)
+    ring = cv2.dilate(mask, np.ones((7, 7), np.uint8)) - mask
+    out = wood.astype(np.float32)
+    out[ring > 0] = INK
+    return np.dstack([out, np.maximum(mask, ring)])
+
+
+def bramble(hedge, seed):
+    """The painted hedge with blackberries on it, black and a few still red."""
+    big, rng = cv2.resize(hedge, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC), np.random.default_rng(seed)
+    h, w = big.shape[:2]
+    for _ in range(150):
+        x, y = 20 + rng.random() * (w - 40), h * (.07 + .7 * rng.random())
+        if big[int(y), int(x), 3] < 200:
+            continue
+        colour = (52, 50, 158) if rng.random() < .22 else (46, 32, 46)
+        for _ in range(rng.integers(1, 4)):
+            bx, by = int(x + rng.normal(0, 13)), int(y + rng.normal(0, 10))
+            cv2.circle(big, (bx, by), 8, (26, 22, 28, 255), -1, cv2.LINE_AA)
+            for a in range(6):
+                at = (bx + round(3.6 * math.cos(a)), by + round(3.6 * math.sin(a)))
+                cv2.circle(big, at, 3, (*colour, 255), -1, cv2.LINE_AA)
+            cv2.circle(big, (bx - 3, by - 3), 1, (206, 196, 206, 255), -1, cv2.LINE_AA)
+    return cv2.resize(big, (w * 3 // 4, h * 3 // 4), interpolation=cv2.INTER_AREA)
+
+
+def wheel(mill_wheel):
+    """The mill's wheel without its paddles is a cart's."""
+    n = mill_wheel.shape[0]
+    y, x = np.mgrid[0:n, 0:n]
+    out = mill_wheel.copy()
+    out[np.hypot(x - n / 2, y - n / 2) > n * .445, 3] = 0
+    edge = round(n * .05)
+    return cv2.resize(out[edge:n - edge, edge:n - edge], (256, 256), interpolation=cv2.INTER_AREA)
+
+
+def main():
+    args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    args.add_argument("world", type=Path)
+    args.add_argument("--only", nargs="*", help="these alone")
+    args = args.parse_args()
+    folder = args.world / "places" / "skins"
+    got = {p.stem: cv2.imread(str(p), cv2.IMREAD_UNCHANGED) for p in folder.glob("*.webp")}
+    wall = got["mill-wall"]
+    draw = {
+        "rubble": lambda: rubble(512, 1024, 16, 3),
+        "kerb": lambda: rubble(128, 256, 4, 5, 1.06),
+        "kerb-stone": lambda: stones_up(1, 112, 13),
+        "well-stone": lambda: stones_up(4, 112, 14),
+        "board-wall": lambda: boards(512, 1024, 18, 15, (98, 120, 134)),
+        "beam": lambda: boards(64, 512, 1, 16, (92, 108, 120), across=True),
+        "barrel": lambda: barrel(1),
+        "barrel-top": lambda: round_top(256, 2, "barrel"),
+        "sack": lambda: sack(3),
+        "sack-top": lambda: round_top(256, 4, "sack"),
+        "grain-bins": lambda: np.concatenate([box_top(256, 320, GRAIN, 5 + i) for i in range(3)]),
+        "flour-bin": lambda: box_top(256, 480, FLOUR, 6),
+        "hearth-top": lambda: hearth_top(7),
+        "millstone": lambda: millstone(8),
+        "boundary-stone": lambda: boundary(9),
+        "moss": lambda: moss_top(10),
+        "lantern": lantern,
+        "iron": lambda: rim(wash(64, 64, IRON, 11, .4), 3),
+        "ladder": lambda: ladder(got["planks"]),
+        "bramble": lambda: bramble(got["hedge"], 12),
+        "cart-wheel": lambda: wheel(got["mill-wheel"]),
+        "cottage-wall": lambda: wall[:, 818:1578],
+        "cottage-side": lambda: wall[:, 200:840],
+        "door": lambda: cv2.resize(wall[138:350, 1172:1302], None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC),
+    }
+    for name in args.only or draw:
+        out = folder / f"{name}.webp"
+        cv2.imwrite(str(out), np.clip(draw[name](), 0, 255).astype(np.uint8), [cv2.IMWRITE_WEBP_QUALITY, 86])
+        print(f"{out}: {out.stat().st_size // 1024} KB")
+
+
+if __name__ == "__main__":
+    main()
